@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / web
+node_modules/
+web/dist/
+web/dev-dist/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Claude yerel ayarları
+.claude/settings.local.json

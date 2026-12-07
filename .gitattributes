@@ -1,0 +1,5 @@
+# Depoda her metin dosyası LF; sha256 ve Python/TS fixture'ları platformdan bağımsız kalsın.
+* text=auto eol=lf
+
+# Ham veri indirildiği gibi saklanır: git hiçbir dönüşüm yapmaz.
+data/raw/** -text
