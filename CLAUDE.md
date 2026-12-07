@@ -12,6 +12,8 @@ Başvuru tarihi: **4 Ocak 2027**. Dil: kullanıcıyla ve belgelerde **Türkçe**
 - Yazarın/eserin dönemi belirsizse **etiket uydurma**; kullanıcıya sor. Etiketler danışman öğretmenle doğrulanır.
 - `data/authors.csv` içinde `dönem_onay` sütunu `evet` olmayan yazarlar derleme **girmez**; dışlananlar raporlanır.
 - Ölüm yılları ve kaynakları yazılı olmalı (`ölüm_kaynağı`).
+- 8 Ara 2026: kullanıcı belirsiz kalan dönem seçimlerini Claude'a devretti. Claude'un seçtiği etiketler
+  `not` sütununda "Claude seçti" diye işaretlenir ve gerekçesi yazılır; raporda ayrıca belirtilir.
 
 ## Telif ve veri
 - Yalnız kamu malı metinler: FSEK md. 27 → ölümü izleyen yıldan itibaren 70 yıl. Kural tek fonksiyonda ve testli.
