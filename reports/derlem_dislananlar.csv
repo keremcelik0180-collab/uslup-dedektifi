@@ -1,13 +1,5 @@
 eser_id,neden
-ask_i_memnu,ölüm yılının kaynağı doğrulanmamış
-ask_i_memnu,dönem etiketi danışman onaylı değil (bekliyor)
 ask_i_memnu,sadeleştirilmiş baskı olabilir (bilinmiyor)
-os_bomba,ölüm yılının kaynağı doğrulanmamış
-os_bomba,dönem etiketi danışman onaylı değil (bekliyor)
 os_bomba,sadeleştirilmiş baskı olabilir (bilinmiyor)
-os_kesik_biyik,ölüm yılının kaynağı doğrulanmamış
-os_kesik_biyik,dönem etiketi danışman onaylı değil (bekliyor)
 os_kesik_biyik,sadeleştirilmiş baskı olabilir (bilinmiyor)
-os_kasagi,ölüm yılının kaynağı doğrulanmamış
-os_kasagi,dönem etiketi danışman onaylı değil (bekliyor)
 os_kasagi,sadeleştirilmiş baskı olabilir (bilinmiyor)
