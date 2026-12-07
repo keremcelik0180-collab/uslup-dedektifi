@@ -116,6 +116,7 @@ Kritik yol: **danışman onayı**. Etiketler 14 Aralık'a kadar dönmezse Aşama
 - **R2 — Edisyon karışıklığı (büyük şişirme riski):** Aynı dönemin metinleri aynı yayınevinden/transkripsiyondan geliyorsa model dönemi değil **yayıncıyı** öğrenir (şapka kullanımı, noktalama, imla). **Sadeleştirilmiş** baskılar Arapça/Farsça oranını tamamen bozar → yalnızca aslına sadık transkripsiyonlar alınır, edisyon her eser için kaydedilir.
 - **R3 — Dönem = yazar karışması:** Az yazar varken model yazarı tanıyıp dönemi "doğru" bulabilir. LOAO bunu engeller; ama sonuç yazar sayısı küçük olduğu için yüksek varyanslı olacak — raporda güven aralığıyla dürüstçe verilecek.
 - **R4 — Dönemler arası geçen yazarlar:** Etiket yazara mı esere mi verilecek? (S3)
+- **R6 — Kaynak kıtlığı (7 Ara tespiti):** Vikikaynak'ta Tanzimat düzyazısı yok denecek kadar az; Servet-i Fünun'dan yalnız Aşk-ı Memnu'nun ilk 3 bölümü var. Ömer Seyfettin (70+ hikâye) ve Ahmet Haşim (deneme) bol. Pilot için ikinci bir kaynak gerekli (bkz. S7).
 - **R5 — Transkripsiyon telifi:** Eski metnin kendisi kamu malı olsa da modern bir yayıncının sadeleştirmesi/işlemesi ayrı hak doğurabilir; bu yüzden lisansı açık kaynak (Vikikaynak vb.) tercih.
 
 ## 5. Açık sorular — onaydan önce cevabın gerekli
@@ -145,4 +146,5 @@ Kritik yol: **danışman onayı**. Etiketler 14 Aralık'a kadar dönmezse Aşama
 - **S3 — Etiket birimi:** Dönem etiketi yazara mı (yazarın ait olduğu topluluk) yoksa esere mi (yayın yılı + topluluk) verilsin? Benim önerim: **esere**, ama yazar ana dönemi dışında kalan eserler pilotta hariç.
 - **S4 — Fecr-i Âti:** Telif ve az yazar nedeniyle ayrı sınıf olarak tutulamayabilir. Seçenekler: (a) yine de sınıf olarak tut, düşük güvenle raporla; (b) ilk sürümde çıkar; (c) Servet-i Fünun ile birleştir. Danışmanın görüşü?
 - **S5 — Tür:** Pilotta yalnızca kurmaca düzyazı (roman/hikâye) mı? Makale/deneme karıştırılırsa tür, dönemden daha güçlü sinyal verebilir. Önerim: ilk sürüm **yalnız roman + hikâye**.
+- **S7 — İkinci kaynak:** Tanzimat/Servet-i Fünun metinleri nereden gelecek? Seçenekler: (a) senin/danışmanının elindeki aslına sadık baskılardan elle girilen metin (`kaynak=elle`); (b) Kültür Bakanlığı e-kitapları (lisans belirsiz → ham metin repoya konmaz, yalnız özellikler); (c) Internet Archive taramaları (OCR kalitesi düşük olabilir).
 - **S6 — Ortam kurulumu:** Python 3.12, Node LTS ve git'i `winget` ile kurmamı onaylıyor musun?
