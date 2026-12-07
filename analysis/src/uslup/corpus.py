@@ -2,8 +2,9 @@
 
     python -m uslup.corpus build [--tarih YYYY-AA-GG] [--tur roman hikâye] [--min-kelime 60]
 
-Girdi : data/authors.csv, data/works.csv, data/processed/<eser_id>.txt
-Çıktı : data/corpus.csv
+Girdi : data/authors.csv, data/works.csv, data/processed/<eser_id>.txt, data/yerel/processed/<eser_id>.txt
+Çıktı : data/yerel/corpus_tam.csv       (TÜM pasajlar; eğitim bunu kullanır; git dışı)
+        data/corpus.csv                 (yalnız paylaşımı 'açık' eserler; yayımlanan açık derlem)
         reports/derlem_ozeti.csv        (yazar × dönem: eser, pasaj, kelime)
         reports/derlem_dislananlar.csv  (eser_id, neden)
         reports/derlem_yinelenenler.csv (yinelenen/neredeyse yinelenen pasaj çiftleri)
@@ -25,7 +26,7 @@ from pathlib import Path
 
 from .metadata import exclusion_reasons, load_authors, load_works
 from .normalize import split_paragraphs
-from .paths import DATA_DIR, REPORTS_DIR
+from .paths import DATA_DIR, REPORTS_DIR, processed_path
 from .segment import DEFAULT_MIN_WORDS, find_duplicates, make_passages, word_count
 
 CORPUS_COLUMNS = ("pasaj_id", "eser_id", "yazar", "eser", "yıl", "dönem", "tür", "kaynak_url", "paragraf")
@@ -36,6 +37,7 @@ MIN_AUTHORS_PER_PERIOD = 3
 @dataclass
 class BuildResult:
     rows: list[dict[str, str]]
+    open_works: set[str]
     excluded: list[tuple[str, str]]
     duplicates: list[dict[str, str]]
     warnings: list[str]
@@ -46,11 +48,12 @@ def build(data_dir: Path, on: date, genres: tuple[str, ...], min_words: int) -> 
     works = load_works(data_dir / "works.csv", authors)
     rows: list[dict[str, str]] = []
     excluded: list[tuple[str, str]] = []
+    open_works = {w.eser_id for w in works.values() if w.paylasim == "açık"}
 
     for w in works.values():
         a = authors[w.yazar_id]
         reasons = exclusion_reasons(w, a, on, genres)
-        processed = data_dir / "processed" / f"{w.eser_id}.txt"
+        processed = processed_path(data_dir, w)
         if not processed.exists():
             reasons.append("işlenmiş metin yok (sources fetch/prepare çalıştırılmadı)")
         if reasons:
@@ -88,7 +91,7 @@ def build(data_dir: Path, on: date, genres: tuple[str, ...], min_words: int) -> 
         if len(names) < MIN_AUTHORS_PER_PERIOD:
             warnings.append(f"{period}: yalnız {len(names)} yazar; yazara göre gruplu değerlendirme "
                             f"için en az {MIN_AUTHORS_PER_PERIOD} gerekli")
-    return BuildResult(rows, excluded, duplicates, warnings)
+    return BuildResult(rows, open_works, excluded, duplicates, warnings)
 
 
 def _write_csv(path: Path, columns: tuple[str, ...], rows: list[dict[str, str]]) -> None:
@@ -113,7 +116,8 @@ def summary_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 
 
 def write_outputs(res: BuildResult, data_dir: Path, reports_dir: Path) -> None:
-    _write_csv(data_dir / "corpus.csv", CORPUS_COLUMNS, res.rows)
+    _write_csv(data_dir / "yerel" / "corpus_tam.csv", CORPUS_COLUMNS, res.rows)
+    _write_csv(data_dir / "corpus.csv", CORPUS_COLUMNS, [r for r in res.rows if r["eser_id"] in res.open_works])
     _write_csv(reports_dir / "derlem_ozeti.csv", ("dönem", "yazar", "eser", "pasaj", "kelime"),
                summary_rows(res.rows))
     _write_csv(reports_dir / "derlem_dislananlar.csv", ("eser_id", "neden"),

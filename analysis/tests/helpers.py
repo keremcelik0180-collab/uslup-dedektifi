@@ -18,7 +18,7 @@ def author(yazar_id, **kw):
 def work(eser_id, yazar_id, **kw):
     row = {"eser_id": eser_id, "yazar_id": yazar_id, "eser": eser_id.title(), "yıl": "1880", "tür": "roman",
            "kaynak": "elle", "kaynak_kimlik": "", "kaynak_url": f"https://example.org/{eser_id}",
-           "edisyon": "test", "lisans": "kamu malı", "sadeleştirilmiş": "hayır", "not": ""}
+           "edisyon": "test", "lisans": "kamu malı", "paylaşım": "açık", "sadeleştirilmiş": "hayır", "not": ""}
     row.update(kw)
     return row
 
@@ -35,8 +35,11 @@ def make_data_dir(tmp: Path, authors, works, texts: dict[str, str]) -> Path:
     (data / "processed").mkdir(parents=True, exist_ok=True)
     write_csv(data / "authors.csv", AUTHOR_COLUMNS, authors)
     write_csv(data / "works.csv", WORK_COLUMNS, works)
+    sharing = {w["eser_id"]: w["paylaşım"] for w in works}
     for eser_id, text in texts.items():
-        (data / "processed" / f"{eser_id}.txt").write_text(text, encoding="utf-8")
+        base = data / "yerel" if sharing.get(eser_id) == "yerel" else data
+        (base / "processed").mkdir(parents=True, exist_ok=True)
+        (base / "processed" / f"{eser_id}.txt").write_text(text, encoding="utf-8")
     return data
 
 

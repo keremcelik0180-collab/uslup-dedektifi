@@ -7,6 +7,8 @@ Kaynaklar:
 - vikikaynak: `kaynak_kimlik` = " | " ile ayrılmış sayfa başlıkları (sırayla birleştirilir).
   Her sayfanın revizyon kimliği manifest'e yazılır; derlem aynı sürümle yeniden üretilebilir.
 - elle: data/raw/elle/<eser_id>.txt (UTF-8 düz metin) elle konur; fetch onu indirmez.
+- pdf : data/yerel/raw/pdf/<eser_id>.pdf elle konur; `kaynak_kimlik` = roman metninin sayfaları
+  ("s24-34"). Ham dosyanın sha256'sı ilk prepare'de manifest'e yazılır.
 
 Telif koruması: ölüm yılı kayıtlı değilse veya yazar kamu malı değilse fetch İNDİRMEZ.
 """
@@ -28,7 +30,8 @@ from pathlib import Path
 from .copyright import is_public_domain
 from .metadata import Work, load_authors, load_works
 from .normalize import normalize_text
-from .paths import DATA_DIR
+from .paths import DATA_DIR, processed_path, raw_path
+from .pdftext import pages_to_text, parse_page_spec
 from .wikitext import wikitext_to_text
 
 API = "https://tr.wikisource.org/w/api.php"
@@ -90,11 +93,6 @@ def _save_manifest(path: Path, rows: dict[str, dict[str, str]]) -> None:
             w.writerow(rows[k])
 
 
-def raw_path(data_dir: Path, work: Work) -> Path:
-    ext = "json" if work.kaynak == "vikikaynak" else "txt"
-    return data_dir / "raw" / work.kaynak / f"{work.eser_id}.{ext}"
-
-
 def cmd_fetch(data_dir: Path, only: set[str] | None, today: date) -> int:
     authors = load_authors(data_dir / "authors.csv")
     works = load_works(data_dir / "works.csv", authors)
@@ -136,15 +134,22 @@ def raw_to_text(work: Work, raw: Path) -> str:
     if work.kaynak == "vikikaynak":
         pages = json.loads(raw.read_text(encoding="utf-8"))
         return "\n\n".join(wikitext_to_text(p["wikitext"]) for p in pages)
+    if work.kaynak == "pdf":
+        from pypdf import PdfReader
+
+        reader = PdfReader(raw)
+        wanted = parse_page_spec(work.kaynak_kimlik)
+        if not wanted:
+            raise ValueError(f"{work.eser_id}: kaynak_kimlik'te sayfa aralığı yok (ör. s24-34)")
+        return pages_to_text([reader.pages[n - 1].extract_text() or "" for n in wanted])
     return raw.read_text(encoding="utf-8")
 
 
 def cmd_prepare(data_dir: Path, only: set[str] | None) -> int:
     authors = load_authors(data_dir / "authors.csv")
     works = load_works(data_dir / "works.csv", authors)
-    manifest = _load_manifest(data_dir / "raw" / "manifest.csv")
-    out_dir = data_dir / "processed"
-    out_dir.mkdir(parents=True, exist_ok=True)
+    manifest_path = data_dir / "raw" / "manifest.csv"
+    manifest = _load_manifest(manifest_path)
     status = 0
     for w in works.values():
         if only and w.eser_id not in only:
@@ -159,8 +164,17 @@ def cmd_prepare(data_dir: Path, only: set[str] | None) -> int:
                   file=sys.stderr)
             status = 1
             continue
+        if not m:  # elle konmuş dosya: ilk görüldüğü hâli kaydedilir
+            manifest[w.eser_id] = {
+                "eser_id": w.eser_id, "dosya": raw.relative_to(data_dir).as_posix(), "sha256": _sha256(raw),
+                "indirilme": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "revizyonlar": "",
+            }
+            manifest_path.parent.mkdir(parents=True, exist_ok=True)
+            _save_manifest(manifest_path, manifest)
         text = normalize_text(raw_to_text(w, raw))
-        (out_dir / f"{w.eser_id}.txt").write_text(text + "\n", encoding="utf-8", newline="\n")
+        out = processed_path(data_dir, w)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(text + "\n", encoding="utf-8", newline="\n")
         print(f"hazır   {w.eser_id}")
     return status
 

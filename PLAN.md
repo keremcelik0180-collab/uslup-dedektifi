@@ -117,6 +117,7 @@ Kritik yol: **danışman onayı**. Etiketler 14 Aralık'a kadar dönmezse Aşama
 - **R3 — Dönem = yazar karışması:** Az yazar varken model yazarı tanıyıp dönemi "doğru" bulabilir. LOAO bunu engeller; ama sonuç yazar sayısı küçük olduğu için yüksek varyanslı olacak — raporda güven aralığıyla dürüstçe verilecek.
 - **R4 — Dönemler arası geçen yazarlar:** Etiket yazara mı esere mi verilecek? (S3)
 - **R6 — Kaynak kıtlığı (7 Ara tespiti):** Vikikaynak'ta Tanzimat düzyazısı yok denecek kadar az; Servet-i Fünun'dan yalnız Aşk-ı Memnu'nun ilk 3 bölümü var. Ömer Seyfettin (70+ hikâye) ve Ahmet Haşim (deneme) bol. Pilot için ikinci bir kaynak gerekli (bkz. S7).
+  *8 Ara güncellemesi:* Gönderilen 6 PDF'ten 4'ü sadeleştirilmiş (İntibah, Mai ve Siyah, Araba Sevdası, Sergüzeşt) → dışarıda. Felâtun Bey (Ötüken) ve Eylül (Can) orijinal dilde ama yalnız tanıtım bölümleri (~2.300 + ~1.500 kelime). Yayınevi baskıları `data/yerel/` altında, git dışında tutuluyor.
 - **R5 — Transkripsiyon telifi:** Eski metnin kendisi kamu malı olsa da modern bir yayıncının sadeleştirmesi/işlemesi ayrı hak doğurabilir; bu yüzden lisansı açık kaynak (Vikikaynak vb.) tercih.
 
 ## 5. Açık sorular — onaydan önce cevabın gerekli

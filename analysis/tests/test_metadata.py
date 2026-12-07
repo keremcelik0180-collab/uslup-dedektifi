@@ -39,6 +39,13 @@ def test_duplicate_ids_raise(tmp_path):
         _load(tmp_path, [author("nk")], [work("e1", "nk"), work("e1", "nk")])
 
 
+def test_pdf_source_must_be_local(tmp_path):
+    with pytest.raises(SchemaError):
+        _load(tmp_path, [author("nk")], [work("e1", "nk", kaynak="pdf", paylaşım="açık")])
+    _, w = _load(tmp_path, [author("nk")], [work("e1", "nk", kaynak="pdf", paylaşım="yerel")])
+    assert w["e1"].paylasim == "yerel"
+
+
 def test_eligible_work_has_no_reasons(tmp_path):
     a, w = _load(tmp_path, [author("nk")], [work("e1", "nk")])
     assert exclusion_reasons(w["e1"], a["nk"], ON, ("roman",)) == []

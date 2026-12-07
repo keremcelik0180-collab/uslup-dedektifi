@@ -10,6 +10,14 @@ node_modules/
 web/dist/
 web/dev-dist/
 
+# Yayınevi baskılarından gelen metinler: yalnız bu bilgisayarda (bkz. works.csv 'paylaşım')
+data/yerel/
+
+# Kök dizine bırakılan belgeler (ödevler, kitap PDF'leri) yanlışlıkla yayımlanmasın
+/*.docx
+/*.doc
+/*.pdf
+
 # Editör / işletim sistemi
 .vscode/
 .idea/

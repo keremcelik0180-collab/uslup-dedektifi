@@ -38,6 +38,20 @@ def test_end_to_end(tmp_path):
     assert (reports / "derlem_ozeti.csv").read_text(encoding="utf-8").startswith("dönem,yazar,eser,pasaj,kelime")
 
 
+def test_local_works_used_but_not_published(tmp_path):
+    authors = [author("a1"), author("a2")]
+    works = [work("acik", "a1"), work("kapali", "a2", kaynak="pdf", paylaşım="yerel")]
+    data = make_data_dir(tmp_path, authors, works, {"acik": _text("a", 1), "kapali": _text("k", 1)})
+    res = build(data, ON, ("roman",), 60)
+    write_outputs(res, data, tmp_path / "reports")
+    with (data / "corpus.csv").open(encoding="utf-8") as f:
+        public = [r["eser_id"] for r in csv.DictReader(f)]
+    with (data / "yerel" / "corpus_tam.csv").open(encoding="utf-8") as f:
+        full = [r["eser_id"] for r in csv.DictReader(f)]
+    assert public == ["acik"]
+    assert sorted(full) == ["acik", "kapali"]
+
+
 def test_cross_work_duplicate_removes_both(tmp_path):
     shared = paragraph("ortak", 80)
     authors = [author("a1"), author("a2")]

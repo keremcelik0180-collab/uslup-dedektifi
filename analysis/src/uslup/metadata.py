@@ -19,12 +19,15 @@ PERIODS = ("Tanzimat", "Servet-i Fünun", "Fecr-i Âti", "Millî Edebiyat", "Erk
 APPROVAL_VALUES = ("evet", "hayır", "bekliyor")
 GENRES = ("roman", "hikâye", "deneme", "makale", "gezi", "anı", "oyun", "mektup")
 SIMPLIFIED_VALUES = ("evet", "hayır", "bilinmiyor")
-SOURCES = ("vikikaynak", "elle")
+SOURCES = ("vikikaynak", "elle", "pdf")
+# açık: metin repoda yayımlanabilir. yerel: yalnız bu bilgisayarda (data/yerel/, git dışı) tutulur;
+# eğitimde kullanılır ama metni repoya girmez (ör. yayınevinin "dijital ortamda yayımlanamaz" notu).
+SHARING = ("açık", "yerel")
 
 AUTHOR_COLUMNS = ("yazar_id", "yazar", "doğum", "ölüm", "ölüm_kaynağı", "dönem", "dönem_onay", "not")
 WORK_COLUMNS = (
     "eser_id", "yazar_id", "eser", "yıl", "tür", "kaynak", "kaynak_kimlik",
-    "kaynak_url", "edisyon", "lisans", "sadeleştirilmiş", "not",
+    "kaynak_url", "edisyon", "lisans", "paylaşım", "sadeleştirilmiş", "not",
 )
 # ölüm_kaynağı bu değerdeyse ölüm yılı henüz doğrulanmamış sayılır.
 UNVERIFIED = "doğrulanacak"
@@ -58,6 +61,7 @@ class Work:
     kaynak_url: str
     edisyon: str
     lisans: str
+    paylasim: str
     sadelestirilmis: str
     not_: str
 
@@ -120,10 +124,14 @@ def load_works(path: Path, authors: dict[str, Author]) -> dict[str, Work]:
         _check_choice(r["tür"], GENRES, where)
         _check_choice(r["kaynak"], SOURCES, where)
         _check_choice(r["sadeleştirilmiş"], SIMPLIFIED_VALUES, where)
+        _check_choice(r["paylaşım"], SHARING, where)
+        if r["kaynak"] == "pdf" and r["paylaşım"] != "yerel":
+            raise SchemaError(f"{where}: pdf kaynaklı eser 'yerel' olmalı (yayınevi baskısı)")
         works[r["eser_id"]] = Work(
             eser_id=r["eser_id"], yazar_id=r["yazar_id"], eser=r["eser"], yil=_opt_int(r["yıl"], where),
             tur=r["tür"], kaynak=r["kaynak"], kaynak_kimlik=r["kaynak_kimlik"], kaynak_url=r["kaynak_url"],
-            edisyon=r["edisyon"], lisans=r["lisans"], sadelestirilmis=r["sadeleştirilmiş"], not_=r["not"],
+            edisyon=r["edisyon"], lisans=r["lisans"], paylasim=r["paylaşım"],
+            sadelestirilmis=r["sadeleştirilmiş"], not_=r["not"],
         )
     return works
 
