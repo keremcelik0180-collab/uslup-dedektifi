@@ -232,7 +232,7 @@ def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
 
 
 def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: pd.DataFrame,
-                  args: argparse.Namespace, edition: dict | None = None) -> Path:
+                  args: argparse.Namespace, edition: dict | None = None, pair: dict | None = None) -> Path:
     REPORTS.mkdir(exist_ok=True)
     labels = sorted(pred["gercek"].unique())
     pred.to_csv(REPORTS / "degerlendirme_tahminler.csv", index=False, encoding="utf-8", lineterminator="\n")
@@ -274,6 +274,8 @@ def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: 
     ]
     if edition is not None:
         lines += _edition_section(edition, md)
+    if pair is not None:
+        lines += _pair_section(pair, md)
     out = REPORTS / "degerlendirme.md"
     out.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return out
@@ -293,6 +295,70 @@ def _edition_section(ed: dict, md) -> list[str]:
         + ("; ".join(ed["atlanan"]) or "yok"), "",
     ] + ([md(ed["ozet"]), "", md(ed["yazar"]), ""] if not ed["ozet"].empty else
          ["**Sınanabilir edisyon grubu yok** (en az 2 yazarlı en az 2 grup gerekli); deney bu derlemde yapılamıyor.", ""])
+
+
+# Aynı eserin iki baskısı: (A eser_id, B eser_id). A derlem dışı olabilir (yinelenmesin diye `dışla`).
+EDITION_PAIRS = (("eylul", "eylul_tdk"),)
+
+
+def run_edition_pair(ds: Dataset, seed: int, a_id: str, b_id: str) -> dict | None:
+    from .edition_pair import align, feature_differences, load_pair, pair_features, paired_passages
+
+    works = pd.read_csv(DATA_DIR / "works.csv", dtype=str, keep_default_na=False).set_index("eser_id")
+    paths = [DATA_DIR / ("yerel" if works.loc[e, "paylaşım"] == "yerel" else "") / "processed" / f"{e}.txt"
+             for e in (a_id, b_id)]
+    if not all(x.exists() for x in paths):
+        return None
+    a_text, b_text = load_pair(*paths)
+    al = align(a_text, b_text)
+    pairs = paired_passages(a_text, b_text, al)
+    ids = list(feature_ids())
+    author_id = works.loc[b_id, "yazar_id"]
+    same_author = set(works.index[works["yazar_id"] == author_id])
+    train = ds.df[~ds.df["eser_id"].isin(same_author)].copy()   # yazarın hiçbir eseri eğitime girmez
+    lex = fold_lexicon(origin_lexicon(), lexicon_provenance(), set(train["eser_id"]))
+    train[list(ORIGIN_FEATURES)] = origin_columns(train["paragraf"], lex)
+    fa, fb = pair_features(pairs, lex)
+    model = feature_model(seed).fit(train[ids], train["dönem"], groups=train["yazar"])
+    pa, pb = model.predict(fa[ids]), model.predict(fb[ids])
+    names = (f"{a_id} ({_short_edition(works.loc[a_id, 'edisyon'])})",
+             f"{b_id} ({_short_edition(works.loc[b_id, 'edisyon'])})")
+    diffs = feature_differences(fa[ids], fb[ids], ds.df[ids].std(ddof=1), *names)
+    n_changed = sum(max(len(x.split()), len(y.split())) for kind, x, y in al.changes)
+    preds = pd.DataFrame({"pasaj": range(1, len(pairs) + 1), names[0]: pa, names[1]: pb, "ayni": pa == pb})
+    return {"adlar": names, "gercek": ds.df.loc[ds.df["eser_id"] == b_id, "dönem"].iloc[0]
+            if (ds.df["eser_id"] == b_id).any() else "",
+            "a_kelime": len(al.a), "degisen_kelime": n_changed, "degisiklikler": al.changes,
+            "pasaj": len(pairs), "farklar": diffs, "tahminler": preds}
+
+
+def _short_edition(edisyon: str) -> str:
+    return edisyon.split(",")[0].split("(")[0].strip()
+
+
+def _pair_section(pr: dict, md) -> list[str]:
+    a, b = pr["adlar"]
+    preds = pr["tahminler"]
+    counts = pd.DataFrame({a: preds[a].value_counts(), b: preds[b].value_counts()}).fillna(0).astype(int)
+    diffs = pr["farklar"]
+    diffs.to_csv(REPORTS / "edisyon_cift_ozellik.csv", encoding="utf-8", lineterminator="\n", float_format="%.4f")
+    preds.to_csv(REPORTS / "edisyon_cift_tahmin.csv", index=False, encoding="utf-8", lineterminator="\n")
+    ch = pd.DataFrame(pr["degisiklikler"], columns=["tür", a, b])
+    ch.to_csv(REPORTS / "edisyon_cift_degisiklikler.csv", index=False, encoding="utf-8", lineterminator="\n")
+    return [
+        "## Şişirme kontrolü — aynı metnin iki baskısı (Faz B-3)", "",
+        f"`{a}` ↔ `{b}`: aynı sayfalar kelime düzeyinde hizalandı (`uslup/edition_pair.py`). "
+        f"A: {pr['a_kelime']} kelime; farklı kelime grubu: {len(ch)} "
+        f"(yaklaşık {pr['degisen_kelime']} kelime, %{100 * pr['degisen_kelime'] / pr['a_kelime']:.1f}). "
+        "Ayrıntı: `reports/edisyon_cift_degisiklikler.csv`.", "",
+        "İlk 15 değişiklik:", "", md(ch.head(15)), "",
+        f"**Özellik farkı** ({pr['pasaj']} eşli pasaj; etki = ortalama eşli fark / derlem pasajları arası standart "
+        "sapma; |etki| ≥ 0,5 = baskı farkı pasajlar arası olağan farkın yarısı kadar):", "",
+        md(diffs.drop(columns=["mutlak_etki"]).head(12).reset_index().rename(columns={"index": "özellik"})), "",
+        f"**Dönem tahmini** (ana LR, yazarın eserleri eğitim dışı; gerçek dönem: {pr['gercek']}). "
+        f"İki baskıda aynı tahmin: {int(preds['ayni'].sum())}/{len(preds)} pasaj.", "",
+        md(counts.reset_index().rename(columns={"index": "tahmin"})), "",
+    ]
 
 
 def run_edition_check(ds: Dataset) -> dict:
@@ -322,7 +388,8 @@ def main(argv: list[str] | None = None) -> int:
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", ConvergenceWarning)
         edition = run_edition_check(ds)
-    out = write_reports(ds, pred, summary, coef, args, edition)
+        pair = next((r for r in (run_edition_pair(ds, args.tohum, a, b) for a, b in EDITION_PAIRS) if r), None)
+    out = write_reports(ds, pred, summary, coef, args, edition, pair)
     print(summary.drop(columns=["açıklama"]).to_string(index=False, float_format=lambda v: f"{v:.3f}"))
     print("edisyon tahmini:")
     print(edition["ozet"].to_string(index=False, float_format=lambda v: f"{v:.3f}")

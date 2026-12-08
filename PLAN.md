@@ -93,6 +93,8 @@ Analizler **şimdi** sabitleniyor (sonuçlara bakıp seçilmesin diye):
    - **Duyarlılık:** YZ çevrimyazısı (Mai ve Siyah) çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca;
      yazar başına tavan 30 / 60 / sınırsız.
    - Felâtun Bey'in iki yayınevi baskısı (Ötüken / Can) aynı sayfalar: özellik farkı = saf edisyon etkisi.
+     ✅ (8 Ara) Felâtun Bey yerine **Eylül Can ↔ TDK** yapıldı (`uslup/edition_pair.py`; kelime hizalama, eşli
+     pasajlar, etki büyüklüğü, yazar hariç eğitilmiş LR ile tahmin uyuşması). `EDITION_PAIRS`'e çift eklenebilir.
 4. **Açıklama:** her tahmin için en etkili 3 özellik (standartlaştırılmış değer × katsayı) ve Türkçe cümle
    şablonu (`shared/features.json` açıklamalarından).
 5. **Grafikler** (`reports/`): karışıklık matrisi, özellik katsayıları, dönemlere göre 4–5 temel özelliğin dağılımı
@@ -183,6 +185,7 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Değerlendirme yalnız ≥ 2 yazarlı dönemler; derlem 20 Ara'da dondurulur |
 | 8 Ara | Mai ve Siyah 1 (Opus 5.5) §4 kontrolünü geçti (%0,55). Mai ve Siyah 2 (Sonnet 5.5) geçemedi (%1,7) ama **kullanıcı %1 kuralını bu eser için kaldırdı** → derlemde; sınırlılık + duyarlılık analizi. `works.csv`'ye genel amaçlı `dışla` sütunu eklendi (şu an boş) |
 | 8 Ara | Edisyon tahmini: dönem artığıyla Can baskısı tanınamıyor (duyarlılık 0,17; yazar oylaması 3/5 = çoğunluk tabanı) → YKY/Can için dönemden bağımsız edisyon izi yok. YZ çevrimyazısı (tek yazar) bu deneyle sınanamıyor → duyarlılık analizi ve şapka/izafet ablation'ı şart |
+| 8 Ara | Eylül iki baskı: Can metni TDK'ya göre kelimelerin ~%6,5'inde farklı; bir kısmı **kelime değişikliği** ("pederine"→"babasına", "irzâ"→"razı", "kenâr-ı vahdet"→"hâlî çöl") — Can'ın "dile müdahale etmedik" notuna rağmen kısmi sadeleştirme. En büyük özellik farkı noktalamada (noktalı virgül etki 0,70, virgül −0,56). Dönem tahmini 9 pasajın 8'inde iki baskıda aynı. **Açık soru:** Araba Sevdası (Can) derlemde kalsın mı? |
 | 8 Ara | Mai ve Siyah 3 (Opus 5.5): §4 kontrolü %1,7; kullanıcı derlemde kalmasını onayladı (2. kısımla aynı istisna). Köken sözlüğü sürüm 4 |
 | 8 Ara | Eylül: TDK 2024 baskısı (1901 ilk baskı esas, müdahalesiz, sözlük dipnotlu) tam metin derleme girdi; Can'ın 7 sayfalık parçası yinelenmesin diye `dışla`. Sonuç: edisyon tahmininde Can tek yazara indi → YKY dışında sınanabilir grup kalmadı. Köken sözlüğü sürüm 3 |
 | 8 Ara | Köken sözlüğü adayları güncel derlemin 9 eserinden yeniden üretildi (dondurmadan önce, sonuçlara bakılmadan; sözlük sürüm notu) |

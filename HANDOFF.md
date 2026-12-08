@@ -64,7 +64,7 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   770 girdi; yazar başına ≤ 60 pasaj, tohum 2027): LR makro-F1 0,416 [%95 GA 0,334–0,501], çoğunluk 0,211,
   noktalamasız LR 0,403, ağaç 0,494, karakter 0,349. Halit Ziya doğru (oy), Mehmet Rauf Erken Cumhuriyet'e gidiyor
   (sade dil), Tanzimat çöküyor (Nabizade %7). Ana model önceden LR olarak belirlendi.
-- **Testler:** pytest 154 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Testler:** pytest 158 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
@@ -90,6 +90,9 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   yok" diyor. Önceki sonuç (bf67b5a):  (`edition.py`, raporda ayrı bölüm): dönem artığıyla Can duyarlılığı 0,17, yazar
   oylaması 3/5 = çoğunluk tabanı → YKY/Can için uyarı yok. Zayıf test (2 Can yazarı, 24 pasaj); YZ çevrimyazısı,
   Anadolu Üniv., Ötüken tek yazarlı → sınanamıyor.
+- **Eylül iki baskı karşılaştırması yapıldı** (raporda bölüm, `reports/edisyon_cift_*.csv`): Can ~%6,5 kelime farklı,
+  bir kısmı sadeleştirme ("pederine"→"babasına"). Noktalama baskıya en duyarlı özellik. Tahmin 8/9 pasajda aynı.
+  **Araba Sevdası da Can baskısı** → kullanıcıya soruldu.
 - **Faz B eksikleri:** grafikler, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
   (YZ çevrimyazısı çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca; tavan 30/60/sınırsız), "eski/yeni" iki sınıflı
   analiz, tahmin başına en etkili 3 özellik açıklaması.

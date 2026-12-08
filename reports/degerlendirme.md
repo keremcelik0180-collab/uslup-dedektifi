@@ -91,3 +91,52 @@ Edisyon × dönem (pasaj sayısı, değerlendirmedeki pasajlar):
 **Sınanamayan gruplar** (yazar dışarıda doğrulama için en az 2 yazar gerekli): Anadolu Üniv.: 1 yazar; Can: 1 yazar; TDK: 1 yazar; YZ çevrimyazısı: 1 yazar; Ötüken: 1 yazar
 
 **Sınanabilir edisyon grubu yok** (en az 2 yazarlı en az 2 grup gerekli); deney bu derlemde yapılamıyor.
+
+## Şişirme kontrolü — aynı metnin iki baskısı (Faz B-3)
+
+`eylul (Can Yayınları)` ↔ `eylul_tdk (Türk Dil Kurumu 2024)`: aynı sayfalar kelime düzeyinde hizalandı (`uslup/edition_pair.py`). A: 1472 kelime; farklı kelime grubu: 64 (yaklaşık 96 kelime, %6.5). Ayrıntı: `reports/edisyon_cift_degisiklikler.csv`.
+
+İlk 15 değişiklik:
+
+| tür | eylul (Can Yayınları) | eylul_tdk (Türk Dil Kurumu 2024) |
+|---|---|---|
+| A'da yok |  | de |
+| değişti | hudaretin | hadâretin |
+| değişti | ratıp nefhatta | ratib nefahatta |
+| değişti | bir-iki | bir iki |
+| A'da yok |  | doğru |
+| değişti | Babasına | Pederine |
+| değişti | razı | irzâ |
+| değişti | taşocağında" | "taş ocağında" |
+| değişti | men ediyordu. | menediyordu. |
+| B'de yok | o, |  |
+| değişti | hâlî çöl | kenâr-ı vahdet |
+| değişti | men edecek | menedecek |
+| değişti | pür tuğyan, | pür-tuğyan, |
+| değişti | nazar-ı nüfuzuyla pekiyi | nüfuz-ı nazar ile pek iyi |
+| B'de yok | gibi elim |  |
+
+**Özellik farkı** (9 eşli pasaj; etki = ortalama eşli fark / derlem pasajları arası standart sapma; |etki| ≥ 0,5 = baskı farkı pasajlar arası olağan farkın yarısı kadar):
+
+| özellik | eylul (Can Yayınları) | eylul_tdk (Türk Dil Kurumu 2024) | fark | etki |
+|---|---|---|---|---|
+| p_noktali_virgul | 0.795 | 1.647 | 0.853 | 0.698 |
+| p_virgul | 9.168 | 6.996 | -2.172 | -0.563 |
+| fw_ile | 0.000 | 0.333 | 0.333 | 0.406 |
+| p_tirnak | 5.734 | 4.486 | -1.248 | -0.397 |
+| fw_de_da | 0.578 | 1.127 | 0.548 | 0.353 |
+| fw_pek | 0.200 | 0.344 | 0.144 | 0.336 |
+| p_iki_nokta | 0.491 | 0.743 | 0.252 | 0.190 |
+| ek_izafet | 0.756 | 1.162 | 0.406 | 0.178 |
+| p_unlem | 0.884 | 0.617 | -0.267 | -0.174 |
+| mattr | 0.908 | 0.903 | -0.005 | -0.128 |
+| fw_gibi | 1.116 | 1.015 | -0.101 | -0.118 |
+| p_uc_nokta | 1.313 | 1.093 | -0.220 | -0.115 |
+
+**Dönem tahmini** (ana LR, yazarın eserleri eğitim dışı; gerçek dönem: Servet-i Fünun). İki baskıda aynı tahmin: 8/9 pasaj.
+
+| tahmin | eylul (Can Yayınları) | eylul_tdk (Türk Dil Kurumu 2024) |
+|---|---|---|
+| Erken Cumhuriyet | 5 | 5 |
+| Servet-i Fünun | 4 | 3 |
+| Tanzimat | 0 | 1 |
