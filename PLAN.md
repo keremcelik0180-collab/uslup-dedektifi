@@ -31,7 +31,7 @@ yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; 
 | Tanzimat | Ahmet Mithat | Felâtun Bey (parça) | 2.300 | kısa |
 | Tanzimat | Recaizade | Araba Sevdası (parça) | 1.700 | kısa |
 | Tanzimat | Nabizade Nazım | Karabibik | 7.200 | |
-| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1. kısım | 23.500 | YZ çevrimyazısı (§4) |
+| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–2. kısım | 47.000 | YZ çevrimyazısı (§4; 2. kısım %1,7 hatalı, kullanıcı kararıyla) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (parça) | 1.500 | çok kısa |
 | Millî Edebiyat | Ahmet Hikmet | Çağlayanlar | 26.000 | tek yazar → değerlendirme dışı |
 | Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver | 105.600 | |
@@ -135,8 +135,11 @@ raporda açıkça yazılır. Koşullar:
 
 - `works.csv` `edisyon` alanında çevrimyazıyı yapan model ve tarih yazılır.
 - Her çevrimyazı tarama ile **en az 5 rastgele sayfada** kelime kelime karşılaştırılır; hata oranı `not`
-  sütununa yazılır. Hata oranı %1'i aşarsa eser derleme girmez. (Mai ve Siyah 1: 3 sayfa, ~600 kelimede 1 hata;
-  2 sayfa daha kontrol edilecek.)
+  sütununa yazılır. Hata oranı %1'i aşarsa eser derleme girmez (`works.csv` `dışla` sütunu, dışlama raporunda görünür).
+  Sonuçlar (rastgele sayfalar tohum 20261208): **Mai ve Siyah 1** s. 1, 18, 79, 45, 134 → 723 kelimede 4 hata
+  (%0,55) → girer. **Mai ve Siyah 2** s. 149, 171, 222, 234, 278 → 834 kelimede 14 hata (%1,7; metinde 434 `[?]`
+  işareti) → kural gereği girmemeliydi; **kullanıcı kararıyla istisna yapılıp derleme alındı** (§7). Raporda
+  sınırlılık olarak yazılır; duyarlılık analizi her iki YZ çevrimyazısını da çıkararak yapılır.
 - Sadeleştirme, kelime değiştirme yok: Arapça/Farsça kelimeler ve izafetler korunur.
 - Duyarlılık analizi (Faz B-3): YZ çevrimyazılı eserler çıkarılınca sonuç raporlanır.
 - Uygulama çalışırken YZ kullanmaz (bu yalnız derlem hazırlığı içindir).
@@ -174,3 +177,5 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Ahmet Hikmet → Millî Edebiyat (Çağlayanlar 1922) |
 | 8 Ara | Mai ve Siyah: kullanıcı Claude Opus 5.5 ile çevrimyazı yaptırdı; §4 protokolü |
 | 8 Ara | Değerlendirme yalnız ≥ 2 yazarlı dönemler; derlem 20 Ara'da dondurulur |
+| 8 Ara | Mai ve Siyah 1 (Opus 5.5) §4 kontrolünü geçti (%0,55). Mai ve Siyah 2 (Sonnet 5.5) geçemedi (%1,7) ama **kullanıcı %1 kuralını bu eser için kaldırdı** → derlemde; sınırlılık + duyarlılık analizi. `works.csv`'ye genel amaçlı `dışla` sütunu eklendi (şu an boş) |
+| 8 Ara | Köken sözlüğü adayları güncel derlemin 9 eserinden yeniden üretildi (dondurmadan önce, sonuçlara bakılmadan; sözlük sürüm notu) |

@@ -27,8 +27,10 @@ SHARING = ("açık", "yerel")
 AUTHOR_COLUMNS = ("yazar_id", "yazar", "doğum", "ölüm", "ölüm_kaynağı", "dönem", "dönem_onay", "not")
 WORK_COLUMNS = (
     "eser_id", "yazar_id", "eser", "yıl", "tür", "kaynak", "kaynak_kimlik",
-    "kaynak_url", "edisyon", "lisans", "paylaşım", "sadeleştirilmiş", "not",
+    "kaynak_url", "edisyon", "lisans", "paylaşım", "sadeleştirilmiş", "not", "dışla",
 )
+# dışla: boş değilse eser derleme girmez; değer gerekçedir ve dışlama raporuna yazılır
+# (ör. YZ çevrimyazısının hata oranı PLAN §4 sınırını aşıyor).
 # ölüm_kaynağı bu değerdeyse ölüm yılı henüz doğrulanmamış sayılır.
 UNVERIFIED = "doğrulanacak"
 
@@ -64,6 +66,7 @@ class Work:
     paylasim: str
     sadelestirilmis: str
     not_: str
+    disla: str = ""
 
 
 def _read_rows(path: Path, expected: tuple[str, ...]) -> list[dict[str, str]]:
@@ -131,7 +134,7 @@ def load_works(path: Path, authors: dict[str, Author]) -> dict[str, Work]:
             eser_id=r["eser_id"], yazar_id=r["yazar_id"], eser=r["eser"], yil=_opt_int(r["yıl"], where),
             tur=r["tür"], kaynak=r["kaynak"], kaynak_kimlik=r["kaynak_kimlik"], kaynak_url=r["kaynak_url"],
             edisyon=r["edisyon"], lisans=r["lisans"], paylasim=r["paylaşım"],
-            sadelestirilmis=r["sadeleştirilmiş"], not_=r["not"],
+            sadelestirilmis=r["sadeleştirilmiş"], not_=r["not"], disla=r["dışla"],
         )
     return works
 
@@ -157,4 +160,6 @@ def exclusion_reasons(work: Work, author: Author, on: date, genres: tuple[str, .
         reasons.append("kaynak_url yok")
     if work.tur not in genres:
         reasons.append(f"tür kapsam dışı ({work.tur})")
+    if work.disla:
+        reasons.append(f"elle dışlandı: {work.disla}")
     return reasons

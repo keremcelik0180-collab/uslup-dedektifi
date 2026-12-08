@@ -13,7 +13,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | Tanzimat | Ahmet Mithat | Felâtun Bey ile Râkım Efendi (Ötüken, ilk bölüm, ~2.300 kelime) | ⚠️ kısa |
 | Tanzimat | Recaizade Mahmut Ekrem | Araba Sevdası (Can, açıklamalı orijinal, 10 sayfa) | ⚠️ kısa |
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv., tam metin) | ✅ |
-| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1. kısım (YZ çevrimyazısı, s. 1–139) | ✅ kalan kısımlar bekleniyor |
+| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–2. kısım (YZ çevrimyazısı, s. 1–279) | ✅ 2. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (Can, ilk 7 sayfa) | ⚠️ çok kısa |
 | Servet-i Fünun | — | **3. yazar yok** | ❌ en acil |
 | Millî Edebiyat | Ahmet Hikmet | Çağlayanlar (KTB 1987, OCR) | ✅ tek yazar → değerlendirme dışı |
@@ -25,7 +25,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 
 | # | Ne | Neden | Alternatif |
 |---|---|---|---|
-| 1 | **Mai ve Siyah'ın kalan kısımları** | Halit Ziya'yı güçlendirir; çevrimyazı hattı hazır | — |
+| 1 | **Mai ve Siyah 3. kısım** (küçük parçalar, yüksek çözünürlük) | Halit Ziya'yı güçlendirir; 2. kısım %1,7 hatalıydı | — |
 | 2 | **Servet-i Fünun 3. yazar:** Safvet Ziya — *Salon Köşelerinde* | Dönem değerlendirmesi 2 yazarla çok kırılgan | Ahmet Hikmet — *Haristan ve Gülistan* (1901) |
 | 3 | **Eylül'den** orta ve son bölümler (30+ sayfa) | Mehmet Rauf'un 9 pasajı var | Mehmet Rauf hikâyeleri |
 | 4 | **Felâtun Bey** ve **Araba Sevdası**'ndan orta/son sayfalar | Tanzimat yazarlarının ikisi çok kısa | Ahmet Mithat — *Hasan Mellah*, *Henüz On Yedi Yaşında* |
@@ -57,7 +57,12 @@ raporda açıkça yazılır ve şu koşullarla kullanılır (ayrıntı: PLAN.md 
 - Her dosya taramayla en az 5 rastgele sayfada karşılaştırılır; hata oranı %1'i aşarsa derleme girmez.
 - Taramanın da gönderilmesi gerekir (karşılaştırma için).
 
-Kontrol edilen: Mai ve Siyah 1. kısım — s. 1, 18, 79 → yaklaşık 600 kelimede 1 hata.
+Kontrol sonuçları:
+- Mai ve Siyah 1. kısım — s. 1, 18, 79, 45, 134 → 723 kelimede 4 hata (%0,55) → **derlemde**.
+- Mai ve Siyah 2. kısım (Claude Sonnet 5.5) — s. 149, 171, 222, 234, 278 → 834 kelimede 14 hata (%1,7) → kural dışı kaldı ama **kullanıcı kararıyla derlemde** (raporda sınırlılık).
+  Metinde 434 `[?]` ve 1 `[okunamadı]` işareti var. Hatalar bunların çevresinde yoğun ama işaretsiz hata da var
+  (ör. s. 171 "yer bilmek" yerine "verebilmek", "sonra Gautier'ler" yerine "sonra gelenleri").
+  Yeniden denenecekse: sayfaları tek tek ve yüksek çözünürlükte vermek, emin olunamayan kelimeyi tahmin etmeden işaretlemek.
 
 ## 5. Kullanılamayanlar (kayıt için)
 

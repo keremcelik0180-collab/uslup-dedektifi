@@ -18,7 +18,8 @@ def author(yazar_id, **kw):
 def work(eser_id, yazar_id, **kw):
     row = {"eser_id": eser_id, "yazar_id": yazar_id, "eser": eser_id.title(), "yıl": "1880", "tür": "roman",
            "kaynak": "elle", "kaynak_kimlik": "", "kaynak_url": f"https://example.org/{eser_id}",
-           "edisyon": "test", "lisans": "kamu malı", "paylaşım": "açık", "sadeleştirilmiş": "hayır", "not": ""}
+           "edisyon": "test", "lisans": "kamu malı", "paylaşım": "açık", "sadeleştirilmiş": "hayır", "not": "",
+           "dışla": ""}
     row.update(kw)
     return row
 

@@ -61,6 +61,7 @@ def test_eligible_work_has_no_reasons(tmp_path):
     ({}, {"lisans": ""}, "lisans"),
     ({}, {"kaynak_url": ""}, "kaynak_url"),
     ({}, {"tür": "makale"}, "tür kapsam dışı"),
+    ({}, {"dışla": "YZ çevrimyazısı hata oranı %1,7"}, "elle dışlandı: YZ"),
 ])
 def test_each_exclusion_rule(tmp_path, akw, wkw, fragment):
     a, w = _load(tmp_path, [author("x", **akw)], [work("e1", "x", **wkw)])

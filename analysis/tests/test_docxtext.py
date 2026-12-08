@@ -2,7 +2,7 @@ import zipfile
 
 import pytest
 
-from uslup.docxtext import docx_to_text, join_page_breaks, parse_para_spec
+from uslup.docxtext import clean_editorial_marks, docx_to_text, join_page_breaks, parse_para_spec
 
 
 def test_parse_para_spec():
@@ -41,3 +41,11 @@ def test_docx_to_text_skips_header_paragraphs(tmp_path):
     with zipfile.ZipFile(p, "w") as z:
         z.writestr("word/document.xml", xml)
     assert docx_to_text(p, "p3-") == "Sofranın etrafında yedi kişi idiler."
+
+
+def test_editorial_marks_cleaned():
+    assert clean_editorial_marks("şemârlarla [?] oraya") == "şemârlarla oraya"
+    assert clean_editorial_marks("bu kelime [okunamadı] ta’zîb") == "bu kelime ta’zîb"
+    assert clean_editorial_marks("olunca[ya] kadar, mühey[yâ]-yı inkişâf") == "oluncaya kadar, müheyyâ-yı inkişâf"
+    assert clean_editorial_marks("te’essüs [?] edemez?") == "te’essüs edemez?"
+    assert clean_editorial_marks("[s. 18] Bir") == "[s. 18] Bir"

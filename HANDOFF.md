@@ -57,13 +57,13 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 - **Bitti:** ortam; derlem altyapısı (5 kaynak türü, kamu malı kuralı, sadeleştirme filtresi, yinelenen ayıklama);
   55 özellik + yazılı spesifikasyon + Python/TS eşdeğerliği; TDK köken sözlüğü (gövde turu dahil, 0 atlanan);
   değerlendirme ilk sürümü + sızıntı testleri.
-- **Derlem (9 eser, 1.569 pasaj):** Tanzimat 3 yazar (Ahmet Mithat, Recaizade — ikisi çok kısa; Nabizade Nazım),
-  Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1. kısım; Mehmet Rauf — 9 pasaj), Millî Edebiyat 1 (Ahmet Hikmet →
+- **Derlem (10 eser, 1.778 pasaj; 8 Ara akşamı Mai ve Siyah 2 eklendi):** Tanzimat 3 yazar (Ahmet Mithat, Recaizade — ikisi çok kısa; Nabizade Nazım),
+  Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–2. kısım; Mehmet Rauf — 9 pasaj), Millî Edebiyat 1 (Ahmet Hikmet →
   değerlendirme dışı), Erken Cumhuriyet 3 (hepsi YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telif nedeniyle dışarıda.
-- **İlk sonuç** (yazar başına ≤ 60 pasaj, tohum 2027, tekrarlanabilir doğrulandı): LR makro-F1 0,397
-  [%95 GA 0,312–0,421], çoğunluk tabanı 0,232, noktalamasız LR 0,400, ağaç 0,365, karakter n-gram 0,336.
+- **Son sonuç** (10 eser, köken sözlüğü sürüm 2 / 782 girdi; yazar başına ≤ 60 pasaj, tohum 2027): LR makro-F1 0,401
+  [%95 GA 0,342–0,437], çoğunluk tabanı 0,232, noktalamasız LR 0,448, ağaç 0,372, karakter n-gram 0,338.
   Erken Cumhuriyet %82–87 doğru; Tanzimat/Servet-i Fünun ayrılamıyor (veri yetersiz).
-- **Testler:** pytest 146 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Testler:** pytest 148 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
@@ -78,13 +78,13 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 
 ## 6. Açık sorunlar / bilinen eksikler
 
-- **YZ çevrimyazısı protokolü eksik:** Mai ve Siyah 1. kısımda 3 sayfa kontrol edildi (s. 1, 18, 79 → 1 hata:
-  s. 18 "yanlış" yerine "yakışmış"); protokol ≥ 5 ister → **2 rastgele sayfa daha**. Tarama:
+- **YZ çevrimyazısı:** §4 kontrolü bitti. Mai ve Siyah 1 (Opus 5.5) %0,55; Mai ve Siyah 2 (Sonnet 5.5) %1,7 →
+  kullanıcı %1 kuralını bu eser için kaldırdı, derlemde (raporda sınırlılık; duyarlılık analizinde ikisi de çıkarılır).
+  `docxtext` `[?]`/`[okunamadı]` işaretlerini siler. `works.csv`'de genel `dışla` sütunu var (şu an boş). Tarama:
   `C:\Users\kerem\Downloads\Mai ve Siyah.pdf` (PDF sayfası n = kitap sayfaları 2n-2 / 2n-1; ör. PDF s.10 = kitap 18–19).
   Render için pymupdf (`pdftoppm` yok; Read aracı PDF açamıyor).
-- **Köken sözlüğü adayları eski:** `koken_adaylar.csv` Karabibik, Çağlayanlar, Çalıkuşu, Mai ve Siyah eklenmeden
-  üretildi; bu eserler aday katkısı yapmıyor. Yenilemek = sözlük sürüm değişikliği (sonuçlara bakarak değil,
-  dondurmadan önce karar verilmeli; TDK sorgusu saatler sürebilir).
+- Köken sözlüğü sürüm 2 (8 Ara): adaylar 10 eserlik derlemden yeniden üretildi (1.468 aday → 782 girdi). Dondurmadan
+  önce yeni eser gelirse yine `lexicon adaylar → getir → kur → features anlik`.
 - **Faz B eksikleri:** grafikler, edisyon tahmini deneyi, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
   (YZ çevrimyazısı çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca; tavan 30/60/sınırsız), "eski/yeni" iki sınıflı
   analiz, tahmin başına en etkili 3 özellik açıklaması.
@@ -132,9 +132,8 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 
 1. **Kullanıcıya sor / onayla:** son mesajda "Faz B ile devam edeyim mi?" soruldu, cevap gelmedi. Kullanıcı
    kitap gönderirse önce onları işle (Faz A önceliklidir; dondurma 20 Ara).
-2. Mai ve Siyah çevrimyazısı: 2 rastgele sayfa daha taramayla karşılaştır, sonucu `works.csv` `not`'una ve
-   `KITAP_LISTESI.md` §4'e yaz.
-3. Köken sözlüğü adaylarının yeni eserlerle yenilenip yenilenmeyeceğine karar ver (kullanıcıya sor; dondurmadan önce).
+2. (bitti) Mai ve Siyah kontrolü ve köken sözlüğü sürüm 2.
+3. Mai ve Siyah 3. kısım gelirse aynı §4 kontrolü.
 4. Faz B (PLAN.md): edisyon tahmini deneyi → yazım ablation'ı → duyarlılık analizleri → eski/yeni iki sınıflı analiz →
    grafikler (grafik kodundan önce `dataviz` becerisini oku) → tahmin açıklaması. Hepsi `evaluate` tek komutuyla.
 5. 20 Ara: derlem dondurma (`git tag derlem-v1`), ardından Faz C (model JSON + TS tahmini), D (web), E (rapor).
