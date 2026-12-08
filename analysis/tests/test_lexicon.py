@@ -1,4 +1,22 @@
+import http.client
+
+import pytest
+
+from uslup import lexicon
 from uslup.lexicon import classify, select_candidates, stem_guesses
+
+
+def test_fetch_failure_is_not_cached(tmp_path, monkeypatch):
+    """Bağlantı kopması kelimeyi 'TDK'da yok' diye önbelleğe yazmamalı; FetchError ile atlanmalı."""
+    def boom(*a, **k):
+        raise http.client.RemoteDisconnected("kapandı")
+
+    monkeypatch.setattr(lexicon, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(lexicon.urllib.request, "urlopen", boom)
+    monkeypatch.setattr(lexicon.time, "sleep", lambda s: None)
+    with pytest.raises(lexicon.FetchError):
+        lexicon.fetch("kalem")
+    assert not list(tmp_path.iterdir())
 
 
 def test_stem_guesses():

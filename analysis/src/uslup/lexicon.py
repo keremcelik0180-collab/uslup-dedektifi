@@ -22,7 +22,7 @@ import csv
 import json
 import sys
 import time
-import urllib.error
+import http.client
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -78,21 +78,27 @@ def _cache_path(word: str) -> Path:
     return CACHE_DIR / f"{word}.json"
 
 
+class FetchError(Exception):
+    """TDK 4 denemede yanıt vermedi; kelime önbelleğe yazılmadı (yok sayılmaz, sonra yeniden denenir)."""
+
+
 def fetch(word: str) -> list[dict] | None:
     """TDK yanıtı (önbellekli). Bulunamazsa None."""
     p = _cache_path(word)
     if not p.exists():
         req = urllib.request.Request(TDK_URL + urllib.parse.quote(word), headers={"User-Agent": USER_AGENT})
+        body = None
         for attempt in range(4):
             try:
                 with urllib.request.urlopen(req, timeout=30) as r:
                     body = r.read().decode("utf-8")
                 break
-            except (urllib.error.URLError, TimeoutError) as exc:
-                if attempt == 3:
-                    raise
+            except (OSError, http.client.HTTPException) as exc:  # URLError, bağlantı kopması, zaman aşımı
                 print(f"  yeniden deneme {word}: {exc}", file=sys.stderr)
                 time.sleep(5 * (attempt + 1))
+        if body is None:
+            # Önbelleğe yazılmaz: sonraki çalıştırmada yeniden denenir, `kur` "önbellekte yok" sayar.
+            raise FetchError(word)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(body, encoding="utf-8")
         time.sleep(1.0)
@@ -147,18 +153,21 @@ def find_stems(candidates: dict[str, list[str]]) -> dict[str, tuple[set[str], se
     """TDK'da bulunmayan adaylar için ilk bulunan gövde → (kaynak kelimeler, eserler). Ağ kullanır (önbellekli)."""
     stems: dict[str, tuple[set[str], set[str]]] = {}
     for w in sorted(candidates):
-        if fetch(w) is not None:
-            continue
-        for g in stem_guesses(w):
-            if g in candidates:  # aday olarak zaten sorgulandı
-                if fetch(g) is not None:
-                    break
+        try:
+            if fetch(w) is not None:
                 continue
-            if fetch(g) is not None:
-                src, works = stems.setdefault(g, (set(), set()))
-                src.add(w)
-                works.update(candidates[w])
-                break
+            for g in stem_guesses(w):
+                if g in candidates:  # aday olarak zaten sorgulandı
+                    if fetch(g) is not None:
+                        break
+                    continue
+                if fetch(g) is not None:
+                    src, works = stems.setdefault(g, (set(), set()))
+                    src.add(w)
+                    works.update(candidates[w])
+                    break
+        except FetchError as exc:
+            print(f"  ATLANDI {w} (yanıt yok: {exc})", file=sys.stderr)
     return stems
 
 
@@ -225,7 +234,10 @@ def main(argv: list[str] | None = None) -> int:
         todo = [w for w in sorted(cands) if not _cache_path(w).exists()]
         print(f"{len(cands)} aday, {len(todo)} tanesi önbellekte yok")
         for i, w in enumerate(todo, 1):
-            fetch(w)
+            try:
+                fetch(w)
+            except FetchError:
+                print(f"  ATLANDI {w}: yanıt yok", file=sys.stderr)
             if i % 50 == 0:
                 print(f"  {i}/{len(todo)}", flush=True)
         print("gövde tahmini turu", flush=True)
