@@ -22,6 +22,11 @@ def test_spaced_hyphen_becomes_dialogue_dash():
     assert normalize_text(raw) == "— Bu Adnan Bey de!\n\nvalide — kırk beş senenin — dedi. Ziya-yı şems, 1908-1918."
 
 
+def test_leading_hyphen_without_space_is_dialogue_dash():
+    raw = "-Gelmedi.\n\n-Sabah ezanı okundu.\n\n1908-1918 arası, ziya-yı şems."
+    assert normalize_text(raw) == "— Gelmedi.\n\n— Sabah ezanı okundu.\n\n1908-1918 arası, ziya-yı şems."
+
+
 def test_space_before_punctuation_removed():
     assert normalize_text("dedi ki : Gel ; git , ne ? Ah ! Sus …") == "dedi ki: Gel; git, ne? Ah! Sus…"
 

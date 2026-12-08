@@ -29,6 +29,7 @@ from pathlib import Path
 
 from .copyright import is_public_domain
 from .metadata import Work, load_authors, load_works
+from .fixes import apply_fixes, load_fixes
 from .normalize import normalize_text
 from .paths import DATA_DIR, processed_path, raw_path
 from .pdftext import pages_to_text, parse_page_spec
@@ -150,6 +151,7 @@ def cmd_prepare(data_dir: Path, only: set[str] | None) -> int:
     works = load_works(data_dir / "works.csv", authors)
     manifest_path = data_dir / "raw" / "manifest.csv"
     manifest = _load_manifest(manifest_path)
+    fixes = load_fixes(data_dir / "duzeltmeler.csv")
     status = 0
     for w in works.values():
         if only and w.eser_id not in only:
@@ -172,6 +174,9 @@ def cmd_prepare(data_dir: Path, only: set[str] | None) -> int:
             manifest_path.parent.mkdir(parents=True, exist_ok=True)
             _save_manifest(manifest_path, manifest)
         text = normalize_text(raw_to_text(w, raw))
+        text, applied = apply_fixes(text, fixes, w.eser_id)
+        for fx, n in applied:
+            print(f"        düzeltme {fx.tur} {fx.desen!r}: {n} kez")
         out = processed_path(data_dir, w)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(text + "\n", encoding="utf-8", newline="\n")

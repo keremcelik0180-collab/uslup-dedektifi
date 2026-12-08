@@ -2,6 +2,20 @@
 
 Derlem için gereken kitaplar. Tanzimat ve Servet-i Fünun **4 Ocak'tan önce gerekli** (pilot); diğerleri sonra da olabilir.
 
+## Durum (8 Aralık 2026)
+
+| Eser | Durum |
+|---|---|
+| Otlakçı (YKY 2023) | ✅ Derlemde. OCR'lı PDF; bölünmüş kelimeler `data/duzeltmeler.csv` ile düzeltildi |
+| Semaver (YKY 2010) | ✅ Derlemde. Yayın notu: noktalama yer yer değiştirilmiş → noktalama özelliklerinde edisyon riski |
+| Kuyucaklı Yusuf (YKY 2003) | ✅ Derlemde. Satır içi heceleme tireleri düzeltildi |
+| Araba Sevdası (Can 2019, açıklamalı orijinal) | ✅ Derlemde, ama yalnız 10 sayfa (önizleme): önsöz + 1. kısmın başı |
+| Felâtun Bey (Can 2024 önizleme) | ⚠️ Eldeki Ötüken parçasıyla **aynı sayfalar**. Eğitime eklenmedi (yinelenen olurdu); iki yayınevi arasındaki dizgi farkını ölçmek için saklandı (edisyon deneyi) |
+| Çalıkuşu (CepSitesi e-kitabı) | ❌ Kullanılmadı: "ş" harfleri sistematik olarak "s" olmuş ("yasım", "vermisti"), "İ" → "D"; kaynağı korsan tarama, hangi baskı olduğu belli değil |
+| İntibah (Ohio State, 1876 Osmanlıca) | ❌ Kullanılmadı: Arap harfli tarama. Osmanlıca OCR + Latin harfine çevirme güvenilir yapılamaz; yapılsa bile özellikler yazarın değil çevirinin olur |
+
+**Hâlâ eksik:** Tanzimat'ta 3. yazar (2 var), Servet-i Fünun'da 2. ve 3. yazar (1 var: Mehmet Rauf; Aşk-ı Memnu'nun baskısı doğrulanmayı bekliyor). Mevcut Tanzimat/Servet-i Fünun parçaları çok kısa (9–15 pasaj) — Erken Cumhuriyet'te 1031 pasaj var. Değerlendirmede yazar başına pasaj sınırı uygulanacak.
+
 ## Baskı nasıl seçilir?
 
 **Kullanılır:**

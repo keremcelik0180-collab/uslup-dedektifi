@@ -4,14 +4,15 @@ pypdf her sayfayı satır satır verir; bu modül yalnız bu satırlarla çalı�
 test edilebilir. Uygulanan kurallar, sırasıyla:
 
 1. Sayfa başlığı: ilk satır yalnız sayfa numarasıysa ya da "•" ile numara içeriyorsa atılır
-   ("28 • AHMED MIDHAT EFENDI", "FELÂTUN BEY ILE RÂKIM EFENDI • 33", "26").
+   ("28 • AHMED MIDHAT EFENDI", "FELÂTUN BEY ILE RÂKIM EFENDI • 33", "26"); YKY düzeninde numara +
+   kısa başlık ("134 Otlakçı", "Düğün Dönüşü 135"). Ardından gelen kısa, noktalamasız hikâye adı da atılır.
 2. Bölüm başlığı: tamamı büyük harf kısa satırlar (≤ 6 kelime) atılır ("BİRİNCİ BÂB"). Böyle bir
    başlık sayfanın ilk 5 satırı içindeyse, ondan önceki kısa satırlar da (kitap adı, alt başlık) atılır.
 3. Dipnotlar: metinde kelimeye/noktalamaya yapışık dipnot numaraları bulunur ("berkemâl73",
    "sordu4:", "[50]"). Sayfanın alt yarısında bu numaraların en küçüğüyle başlayan satırdan
    itibaren her şey dipnottur ve atılır; numaralar da metinden silinir.
 4. Satır sonu hecelemesi: "ev-" + "velce" → "evvelce". Farsça izafet tiresi korunur
-   ("ziya-" + "yı şems" → "ziya-yı şems").
+   ("ziya-" + "yı şems" → "ziya-yı şems"). Yumuşak tire (U+00AD) ile biten satır her zaman birleşir.
 5. Paragraf: terminal noktalamayla biten ve sayfadaki tipik satırdan belirgin kısa olan satır
    paragrafı bitirir. Sayfa geçişinde cümle bölünmüşse paragraf sürer.
 """
@@ -21,8 +22,14 @@ from __future__ import annotations
 import re
 import statistics
 
-_PAGE_NUM = re.compile(r"^\s*\d{1,4}\s*$")
+# OCR'lı baskılarda sayfa numarasındaki rakamlar harf olarak okunabilir: "lO" (10), "1 O" (10).
+_PAGE_NUM = re.compile(r"^\s*(?:\d{1,4}|[lIı1]\s?[\dO]|\d\s?O)\s*$")
 _RUNNING_HEAD = re.compile(r"(^\s*\d{1,4}\s*•)|(•\s*\d{1,4}\s*$)")
+# YKY düzeni: "134 Otlakçı", "1 O Otlakçı", "Düğün Dönüşü 135" — numara + kısa, noktalamasız başlık.
+_SIDE_HEAD = re.compile(
+    r"^\s*\d(?:\s?[\dO]){0,2}\s+[^\W\d_][^.!?…:;,\"“”]{0,38}$|^\s*[^\W\d_][^.!?…:;,\"“”]{0,38}\s\d{1,3}\s*$"
+)
+_SOFT_HYPHEN = "­"
 # Harfe ya da noktalamaya yapışık 1–3 haneli sayı. Noktalamadan önce rakam varsa ("19.00") dipnot değildir.
 _MARKER = re.compile(
     r"(?:(?<=[^\W\d_])|(?<=[.,;:!?’'”\")\]…])(?<!\d[.,;:!?’'”\")\]…]))(\d{1,3})(?=[\s\-.,;:!?’'”\")…]|$)"
@@ -40,9 +47,35 @@ def _is_heading(line: str) -> bool:
     return bool(letters) and len(s.split()) <= 6 and all(c == c.upper() for c in letters) and len(letters) >= 3
 
 
+def _is_side_head(line: str) -> bool:
+    return bool(_SIDE_HEAD.match(line)) and len(line.split()) <= 7
+
+
 def _strip_running_head(lines: list[str]) -> list[str]:
-    while lines and (not lines[0].strip() or _PAGE_NUM.match(lines[0]) or _RUNNING_HEAD.search(lines[0])):
+    while lines and (not lines[0].strip() or _PAGE_NUM.match(lines[0]) or _RUNNING_HEAD.search(lines[0])
+                     or _is_side_head(lines[0])):
         lines = lines[1:]
+    return lines
+
+
+_NON_TITLE_CHAR = re.compile(r"[^\w\s'’]")
+
+
+def _strip_title_lines(lines: list[str]) -> list[str]:
+    """Sayfa başındaki hikâye/bölüm adı gibi kısa, noktalamasız satırları atar ("Gençlik", "Birinci Kısım").
+
+    Gövde satırları sayfa genişliğindedir; kısa satır ancak paragraf sonudur ve noktalamayla biter.
+    """
+    if len(lines) < 3:
+        return lines
+    typical = statistics.median(len(x.strip()) for x in lines)
+    for _ in range(2):
+        s = lines[0].strip()
+        if len(lines) > 1 and (_PAGE_NUM.match(s) or (
+                len(s.split()) <= 5 and len(s) < 0.5 * typical and not _NON_TITLE_CHAR.search(s))):
+            lines = lines[1:]
+        else:
+            break
     return lines
 
 
@@ -87,12 +120,15 @@ def clean_page(text: str) -> list[str]:
     # Dipnotlar başlıklardan önce: başlıktaki numara ("BİRİNCİ BÂB2") da dipnot bloğunun başını belirler.
     lines = _strip_footnotes(lines)
     lines = _strip_headings(lines)
-    return [_remove_markers(x) for x in lines if x.strip()]
+    lines = _strip_title_lines([x for x in lines if x.strip()])
+    return [_remove_markers(x) for x in lines]
 
 
 def _join(prev: str, nxt: str) -> str:
     """Bir satırı sonrakine ekler; satır sonu hecelemesini çözer."""
     nxt = nxt.lstrip()
+    if prev.endswith(_SOFT_HYPHEN):  # yalnız dizgi hecelemesi: her zaman birleşir
+        return prev[:-1] + nxt
     if prev.endswith("-") and len(prev) > 1 and prev[-2].isalpha() and nxt[:1].islower():
         if _IZAFET_TAIL.match(nxt):
             return prev + nxt

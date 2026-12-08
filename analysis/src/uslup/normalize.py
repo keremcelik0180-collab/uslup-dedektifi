@@ -8,7 +8,8 @@ Kurallar (Python ve ileride TS aynı sırayla uygular):
 4. Tırnaklar: “ ” „ « » ″ → "   ·   ‘ ’ ‚ ′ ` → '
 5. Tireler: – — ― (ve iki kısa çizgi "--") → —
    Boşluklar arasındaki ya da satır başında boşluktan önce gelen kısa çizgi de diyalog/ara söz
-   tiresidir → —  ("- Evet", "valide - kırk"). Kelime içi kısa çizgi kalır ("ziya-yı").
+   tiresidir → —  ("- Evet", "valide - kırk"). Paragraf başında harfe yapışık kısa çizgi de
+   diyalog tiresidir ("-Gelmedi." → "— Gelmedi."). Kelime içi kısa çizgi kalır ("ziya-yı").
 6. Üç nokta: "..." ve daha uzun nokta dizileri → …
 7. Satır sonları \\n; tek satır sonları boşluk olur, boş satır paragraf ayırır.
 8. Noktalamadan önceki boşluk silinir ("dedi ki :" → "dedi ki:"); bazı baskıların Fransız
@@ -30,6 +31,7 @@ _DQUOTES = str.maketrans({c: '"' for c in "“”„«»″"})
 _SQUOTES = str.maketrans({c: "'" for c in "‘’‚′`"})
 _DASHES = re.compile(r"[–—―]|(?<!-)--(?!-)")
 _SPACED_HYPHEN = re.compile(r"(?:(?<=\s)|^)-(?=\s)", re.M)
+_LEADING_HYPHEN = re.compile(r"^-(?=[^\W\d_])")  # paragraf başında boşluksuz diyalog tiresi: "-Gelmedi."
 _DOTS = re.compile(r"\.{3,}")
 _SPACE_BEFORE_PUNCT = re.compile(r" +(?=[,.;:!?…])")
 _MULTISPACE = re.compile(r" {2,}")
@@ -52,6 +54,7 @@ def normalize_text(text: str) -> str:
         p = " ".join(line.strip() for line in block.split("\n"))
         p = _MULTISPACE.sub(" ", p).strip()
         p = _SPACED_HYPHEN.sub("—", p)
+        p = _LEADING_HYPHEN.sub("— ", p)
         p = _SPACE_BEFORE_PUNCT.sub("", p)
         if p:
             paragraphs.append(p)

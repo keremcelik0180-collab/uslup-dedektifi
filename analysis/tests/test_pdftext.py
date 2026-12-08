@@ -94,6 +94,44 @@ def test_marker_after_bracket_removed():
                                 "duruyordu."]
 
 
+# Yapı Kredi düzeni (OCR metin katmanı): üstte "numara + kitap adı" ya da "hikâye adı + numara",
+# satır sonunda yumuşak tire (U+00AD).
+YKY_PAGE = """1 O Otlakçı
+Bu ütü işi belki bir saat sürdü. Hepsi bitince ütülediklerini
+sıralamaya başladı. Sonra yüzünde ince bir pembelik, du­
+daklarında bir gülümsemeyle bu yeleği kocasının iki gömleğinin
+arasına soktu."""
+
+YKY_STORY_START = """Gençlik 9
+Ge nçlik
+Sıcak yaz günü, evde kim varsa, küçük büyük, çoluk çocuk, top­
+landılar, öğle yemeğini yediler, sonra da her biri bir yana çekildiler.
+Şehre inecekler, giyindiler gittiler ve kimse evde kalmadı o gün."""
+
+
+def test_yky_running_head_and_soft_hyphen():
+    lines = clean_page(YKY_PAGE)
+    assert lines[0].startswith("Bu ütü işi")
+    text = pages_to_text([YKY_PAGE])
+    assert "dudaklarında" in text and "­" not in text
+
+
+def test_yky_story_title_removed():
+    lines = clean_page(YKY_STORY_START)
+    assert lines[0].startswith("Sıcak yaz günü")
+    assert "toplandılar" in pages_to_text([YKY_STORY_START])
+
+
+def test_short_body_line_with_punctuation_kept():
+    page = "Ali:\nGel buraya, dedi ve uzun uzun pencereden dışarıya baktı, sonra\nyine oturdu."
+    assert clean_page(page)[0] == "Ali:"
+
+
+def test_ocr_page_number_at_bottom_removed():
+    page = "Sonra saf, masum bir sesle annesine dönüp ne olduğunu sordu ve\nbekledi.\nlO"
+    assert clean_page(page)[-1] == "bekledi."
+
+
 def test_parse_page_spec():
     assert parse_page_spec("s24-26") == [24, 25, 26]
     assert parse_page_spec("s3-4, s9") == [3, 4, 9]

@@ -5,7 +5,8 @@ os_kesik_biyik,sadeleştirilmiş baskı olabilir (bilinmiyor)
 os_kasagi,sadeleştirilmiş baskı olabilir (bilinmiyor)
 intibah,sadeleştirilmiş baskı olabilir (evet)
 mai_ve_siyah,sadeleştirilmiş baskı olabilir (evet)
-araba_sevdasi,sadeleştirilmiş baskı olabilir (evet)
-araba_sevdasi,kaynak_url yok
+araba_sevdasi_sade,sadeleştirilmiş baskı olabilir (evet)
+araba_sevdasi_sade,kaynak_url yok
+araba_sevdasi_sade,işlenmiş metin yok (sources fetch/prepare çalıştırılmadı)
 serguzest,sadeleştirilmiş baskı olabilir (evet)
 serguzest,kaynak_url yok

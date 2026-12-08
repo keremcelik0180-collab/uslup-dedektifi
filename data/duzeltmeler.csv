@@ -1,0 +1,7 @@
+eser_id,tür,desen,yerine,gerekçe
+kuyucakli_yusuf,regex,(?<=[a-zçğıöşüâîû])-(?=[a-zçğıöşüâîû]),,"Word'den PDF'e dönüşümde satır içinde kalmış heceleme tireleri (""Muaz-zez"", ""yorgunlaştı-ğını""); eserde kelime içi tireli birleşik kelime yok (2026-12-08 kontrol edildi)"
+kuyucakli_yusuf,regex,"(?<=\w)' (?=[a-zçğıöşü]{1,5}\b)",',"Kesme işaretinden sonra fazladan boşluk (""Şahinde' nin""); eserde tek tırnak alıntı için kullanılmıyor"
+kuyucakli_yusuf,ocr_bitisik,[A-ZÇĞİÖŞÜ][a-zçğıöşü]?,,"Bölünmüş büyük harfli kelime (""Yu suf"")"
+semaver,regex,"(?<=\w)' (?=[a-zçğıöşü]{1,5}\b)",',"OCR: kesme işaretinden sonra fazladan boşluk (""Lisesi' nde"", ""Alman' dı""); eserde tek tırnak alıntı için kullanılmıyor"
+semaver,ocr_bitisik,[A-ZÇĞİÖŞÜ][a-zçğıöşü]?,,"OCR: Y/A/T harflerinden sonra bölünmüş kelime (""Y orgi"")"
+otlakci,ocr_bitisik,[A-ZÇĞİÖŞÜ][a-zçğıöşü]?,,"OCR: Y/A/T harflerinden sonra bölünmüş kelime (""Ye niköy"", ""Ya lnız"", ""A damın"")"
