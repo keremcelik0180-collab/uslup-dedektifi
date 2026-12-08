@@ -183,6 +183,6 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Değerlendirme yalnız ≥ 2 yazarlı dönemler; derlem 20 Ara'da dondurulur |
 | 8 Ara | Mai ve Siyah 1 (Opus 5.5) §4 kontrolünü geçti (%0,55). Mai ve Siyah 2 (Sonnet 5.5) geçemedi (%1,7) ama **kullanıcı %1 kuralını bu eser için kaldırdı** → derlemde; sınırlılık + duyarlılık analizi. `works.csv`'ye genel amaçlı `dışla` sütunu eklendi (şu an boş) |
 | 8 Ara | Edisyon tahmini: dönem artığıyla Can baskısı tanınamıyor (duyarlılık 0,17; yazar oylaması 3/5 = çoğunluk tabanı) → YKY/Can için dönemden bağımsız edisyon izi yok. YZ çevrimyazısı (tek yazar) bu deneyle sınanamıyor → duyarlılık analizi ve şapka/izafet ablation'ı şart |
-| 8 Ara | Mai ve Siyah 3 (Opus 5.5): §4 kontrolü %1,7; 2. kısım kararıyla tutarlı olarak derleme alındı. Köken sözlüğü sürüm 4 |
+| 8 Ara | Mai ve Siyah 3 (Opus 5.5): §4 kontrolü %1,7; kullanıcı derlemde kalmasını onayladı (2. kısımla aynı istisna). Köken sözlüğü sürüm 4 |
 | 8 Ara | Eylül: TDK 2024 baskısı (1901 ilk baskı esas, müdahalesiz, sözlük dipnotlu) tam metin derleme girdi; Can'ın 7 sayfalık parçası yinelenmesin diye `dışla`. Sonuç: edisyon tahmininde Can tek yazara indi → YKY dışında sınanabilir grup kalmadı. Köken sözlüğü sürüm 3 |
 | 8 Ara | Köken sözlüğü adayları güncel derlemin 9 eserinden yeniden üretildi (dondurmadan önce, sonuçlara bakılmadan; sözlük sürüm notu) |
