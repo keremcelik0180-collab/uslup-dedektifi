@@ -68,6 +68,7 @@ Her özellik için Türkçe açıklama (ne ölçer, edebî karşılığı, sın�
 
 - Köken sözlüğü küçük ve **belgeli** olacak: her girdinin kaynağı (ör. TDK Güncel Türkçe Sözlük köken bilgisi) yazılı; sezgisel kuralların ayrı ayrı yanlış-pozitif örnekleri test edilir.
 - Türkçe büyük/küçük harf (`İ/i`, `I/ı`) ve kelime bölme kuralları **tek bir yazılı spesifikasyonda** tanımlanır; Python ve TS bu spesifikasyonu uygular.
+- *8 Ara uygulama notları:* Oranlar 1000 karakter yerine **100 kelime başına** (öğrenciye "100 kelimede 8 virgül" diye anlatılabilir; kelime uzunluğundan bağımsız). Şapka özellik değildir: tüm sayımlar şapkasız yapılır (edisyon riski R2). Köken sözlüğü TDK Güncel Türkçe Sözlük'ün "lisan" alanından kuruldu; adaylar dönem etiketine bakılmadan her eserin en sık 300 kelimesinden seçildi ve hangi eserden geldikleri `data/koken_adaylar.csv`'de — Aşama 3'te her katmanda sözlük yalnız eğitim eserlerinin adaylarıyla yeniden kurulacak. İşlev sözcükleri köken sayımına girmez. `-dı/-mış` ayrımı biçimbilimsel belirsizlik yüzünden v1'de yok. Tanımlar: `shared/spec/metin_kurallari.md`, `shared/spec/ozellikler.md`.
 - **Bitti:** `shared/fixtures/` altında en az 30 elle doğrulanmış girdi (kenar durumları: kesme işareti, şapka, kısaltma, üç nokta, rakam, boş metin); Python testleri yeşil; her özellik açıklaması yazılı.
 
 ### Aşama 3 — Değerlendirme (20–27 Ara) — en önemli aşama

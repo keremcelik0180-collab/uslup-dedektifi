@@ -19,7 +19,7 @@ PERIODS = ("Tanzimat", "Servet-i Fünun", "Fecr-i Âti", "Millî Edebiyat", "Erk
 APPROVAL_VALUES = ("evet", "hayır", "bekliyor")
 GENRES = ("roman", "hikâye", "deneme", "makale", "gezi", "anı", "oyun", "mektup")
 SIMPLIFIED_VALUES = ("evet", "hayır", "bilinmiyor")
-SOURCES = ("vikikaynak", "elle", "pdf")
+SOURCES = ("vikikaynak", "elle", "pdf", "pdf_ocr")  # pdf_ocr: taranmış PDF, Tesseract (tur) ile okunur
 # açık: metin repoda yayımlanabilir. yerel: yalnız bu bilgisayarda (data/yerel/, git dışı) tutulur;
 # eğitimde kullanılır ama metni repoya girmez (ör. yayınevinin "dijital ortamda yayımlanamaz" notu).
 SHARING = ("açık", "yerel")
@@ -125,7 +125,7 @@ def load_works(path: Path, authors: dict[str, Author]) -> dict[str, Work]:
         _check_choice(r["kaynak"], SOURCES, where)
         _check_choice(r["sadeleştirilmiş"], SIMPLIFIED_VALUES, where)
         _check_choice(r["paylaşım"], SHARING, where)
-        if r["kaynak"] == "pdf" and r["paylaşım"] != "yerel":
+        if r["kaynak"] in ("pdf", "pdf_ocr") and r["paylaşım"] != "yerel":
             raise SchemaError(f"{where}: pdf kaynaklı eser 'yerel' olmalı (yayınevi baskısı)")
         works[r["eser_id"]] = Work(
             eser_id=r["eser_id"], yazar_id=r["yazar_id"], eser=r["eser"], yil=_opt_int(r["yıl"], where),

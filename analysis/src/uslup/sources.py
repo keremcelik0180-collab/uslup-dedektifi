@@ -31,7 +31,7 @@ from .copyright import is_public_domain
 from .metadata import Work, load_authors, load_works
 from .fixes import apply_fixes, load_fixes
 from .normalize import normalize_text
-from .paths import DATA_DIR, processed_path, raw_path
+from .paths import DATA_DIR, ocr_cache_dir, processed_path, raw_path
 from .pdftext import pages_to_text, parse_page_spec
 from .wikitext import wikitext_to_text
 
@@ -131,7 +131,7 @@ def cmd_fetch(data_dir: Path, only: set[str] | None, today: date) -> int:
     return status
 
 
-def raw_to_text(work: Work, raw: Path) -> str:
+def raw_to_text(work: Work, raw: Path, data_dir: Path = DATA_DIR) -> str:
     if work.kaynak == "vikikaynak":
         pages = json.loads(raw.read_text(encoding="utf-8"))
         return "\n\n".join(wikitext_to_text(p["wikitext"]) for p in pages)
@@ -143,6 +143,13 @@ def raw_to_text(work: Work, raw: Path) -> str:
         if not wanted:
             raise ValueError(f"{work.eser_id}: kaynak_kimlik'te sayfa aralığı yok (ör. s24-34)")
         return pages_to_text([reader.pages[n - 1].extract_text() or "" for n in wanted])
+    if work.kaynak == "pdf_ocr":
+        from .ocr import ocr_pages
+
+        wanted = parse_page_spec(work.kaynak_kimlik)
+        if not wanted:
+            raise ValueError(f"{work.eser_id}: kaynak_kimlik'te sayfa aralığı yok (ör. s24-34)")
+        return pages_to_text(ocr_pages(raw, wanted, ocr_cache_dir(data_dir, work)))
     return raw.read_text(encoding="utf-8")
 
 
@@ -173,7 +180,7 @@ def cmd_prepare(data_dir: Path, only: set[str] | None) -> int:
             }
             manifest_path.parent.mkdir(parents=True, exist_ok=True)
             _save_manifest(manifest_path, manifest)
-        text = normalize_text(raw_to_text(w, raw))
+        text = normalize_text(raw_to_text(w, raw, data_dir))
         text, applied = apply_fixes(text, fixes, w.eser_id)
         for fx, n in applied:
             print(f"        düzeltme {fx.tur} {fx.desen!r}: {n} kez")

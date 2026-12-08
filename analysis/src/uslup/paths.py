@@ -15,7 +15,8 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 DATA_DIR = REPO_ROOT / "data"
 REPORTS_DIR = REPO_ROOT / "reports"
 
-_EXT = {"vikikaynak": "json", "elle": "txt", "pdf": "pdf"}
+_EXT = {"vikikaynak": "json", "elle": "txt", "pdf": "pdf", "pdf_ocr": "pdf"}
+_RAW_DIR = {"pdf_ocr": "pdf"}  # taranmış PDF'ler de raw/pdf/ altında
 
 
 def _base(data_dir: Path, work: Work) -> Path:
@@ -23,7 +24,13 @@ def _base(data_dir: Path, work: Work) -> Path:
 
 
 def raw_path(data_dir: Path, work: Work) -> Path:
-    return _base(data_dir, work) / "raw" / work.kaynak / f"{work.eser_id}.{_EXT[work.kaynak]}"
+    sub = _RAW_DIR.get(work.kaynak, work.kaynak)
+    return _base(data_dir, work) / "raw" / sub / f"{work.eser_id}.{_EXT[work.kaynak]}"
+
+
+def ocr_cache_dir(data_dir: Path, work: Work) -> Path:
+    """Sayfa başına OCR çıktısı (yeniden üretilebilir önbellek; ham veri değildir)."""
+    return _base(data_dir, work) / "ocr" / work.eser_id
 
 
 def processed_path(data_dir: Path, work: Work) -> Path:

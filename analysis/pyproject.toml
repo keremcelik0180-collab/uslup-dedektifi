@@ -12,6 +12,7 @@ dependencies = [
     "scikit-learn>=1.5",
     "matplotlib>=3.9",
     "pypdf>=5",
+    "pymupdf>=1.24",  # taranmış sayfaları OCR için görüntüye çevirme
 ]
 
 [project.optional-dependencies]

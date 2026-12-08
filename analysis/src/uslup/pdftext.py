@@ -29,6 +29,8 @@ _RUNNING_HEAD = re.compile(r"(^\s*\d{1,4}\s*•)|(•\s*\d{1,4}\s*$)")
 _SIDE_HEAD = re.compile(
     r"^\s*\d(?:\s?[\dO]){0,2}\s+[^\W\d_][^.!?…:;,\"“”]{0,38}$|^\s*[^\W\d_][^.!?…:;,\"“”]{0,38}\s\d{1,3}\s*$"
 )
+# Harfleri aralıklı dizilmiş büyük harf başlık, yanında sayfa no olabilir: "6 Ç A L I K U Ş U".
+_SPACED_CAPS_HEAD = re.compile(r"^\s*(?:\d{1,4}\s+)?(?:[^\W\d_a-zçğıöşüâîû]\s+){3,}[^\W\d_a-zçğıöşüâîû](?:\s+\d{1,4})?\s*$")
 _SOFT_HYPHEN = "­"
 # Harfe ya da noktalamaya yapışık 1–3 haneli sayı. Noktalamadan önce rakam varsa ("19.00") dipnot değildir.
 _MARKER = re.compile(
@@ -53,7 +55,7 @@ def _is_side_head(line: str) -> bool:
 
 def _strip_running_head(lines: list[str]) -> list[str]:
     while lines and (not lines[0].strip() or _PAGE_NUM.match(lines[0]) or _RUNNING_HEAD.search(lines[0])
-                     or _is_side_head(lines[0])):
+                     or _is_side_head(lines[0]) or _SPACED_CAPS_HEAD.match(lines[0])):
         lines = lines[1:]
     return lines
 
@@ -100,9 +102,17 @@ def _strip_footnotes(lines: list[str]) -> list[str]:
         return lines
     first = min(markers)
     half = len(lines) // 2
-    for i in range(half, len(lines)):
+
+    def numbered(line: str) -> bool:
+        m = _FOOTNOTE_START.match(line)
+        return bool(m) and int(m.group(1)) in markers
+
+    for i in range(2, len(lines)):
         m = _FOOTNOTE_START.match(lines[i])
-        if m and int(m.group(1)) == first:
+        if not (m and int(m.group(1)) == first):
+            continue
+        # Alt yarıdaysa dipnottur; üst yarıda başlıyorsa (dipnotu bol sayfa) ardından en az 3 dipnot satırı gelmeli.
+        if i >= half or sum(numbered(x) for x in lines[i + 1:]) >= 3:
             return lines[:i]
     return lines
 

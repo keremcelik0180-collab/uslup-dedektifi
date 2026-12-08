@@ -132,6 +132,24 @@ def test_ocr_page_number_at_bottom_removed():
     assert clean_page(page)[-1] == "bekledi."
 
 
+def test_long_footnote_block_starting_in_upper_half():
+    # Karabibik önsözü: dipnotlar sayfanın yarısından fazlası
+    page = ("Karabibik\n3\nKarime17\nHakikıyyun18 mesleğinde yazılan roman mütalaa etmemiş19 iseniz işte size bir\n"
+            "tane ben takdim20 edeyim.\n17 kâri: okuyucu\n18 hakîkıyyûn: gerçekçi\n19 mütâla'a: okumak\n20 takdim: sunmak\n"
+            "21 fuhşiyyât: ahlaksızlıklar\n22 mâlidir: doludur")
+    text = " ".join(clean_page(page))
+    assert "okuyucu" not in text and "gerçekçi" not in text
+    assert text.endswith("takdim edeyim.")
+
+
+def test_spaced_caps_running_head_removed():
+    page = ("6 Ç A L I K U Ş U\nsevinirlerdi. Ben de onları atlatarak bizden gizlemeğe çalıştık-\n"
+            "ları hayatı seyrediyormuşum gibi bir şey, bir atlatma ve inti-\nkam zevki duyardım.")
+    lines = clean_page(page)
+    assert lines[0].startswith("sevinirlerdi")
+    assert "çalıştıkları" in pages_to_text([page])
+
+
 def test_parse_page_spec():
     assert parse_page_spec("s24-26") == [24, 25, 26]
     assert parse_page_spec("s3-4, s9") == [3, 4, 9]

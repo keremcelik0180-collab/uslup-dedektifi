@@ -1,0 +1,34 @@
+{
+ "açıklama": "metin_kurallari.md için elle doğrulanmış girdiler. Beklenen değerler kod çalıştırılmadan, spesifikasyona göre elle yazıldı (2026-12-08).",
+ "tr_lower": [
+  {"girdi": "İSTANBUL", "beklenen": "istanbul"},
+  {"girdi": "IŞIK", "beklenen": "ışık"},
+  {"girdi": "Iİıi", "beklenen": "ıiıi"},
+  {"girdi": "ÂLEM", "beklenen": "âlem"},
+  {"girdi": "ÇĞÖŞÜ", "beklenen": "çğöşü"},
+  {"girdi": "", "beklenen": ""}
+ ],
+ "words": [
+  {"girdi": "İstanbul'a gittik.", "beklenen": ["İstanbul'a", "gittik"]},
+  {"girdi": "ziya-yı şems, 1908-1918.", "beklenen": ["ziya-yı", "şems"]},
+  {"girdi": "a1b", "beklenen": ["a", "b"]},
+  {"girdi": "Bey'in, — dedi… 'Gel'", "beklenen": ["Bey'in", "dedi", "Gel"]},
+  {"girdi": "--- '' -", "beklenen": []},
+  {"girdi": "kelime-", "beklenen": ["kelime"]},
+  {"girdi": "O'nun-ki", "beklenen": ["O'nun-ki"]},
+  {"girdi": "â î û", "beklenen": ["â", "î", "û"]},
+  {"girdi": "", "beklenen": []}
+ ],
+ "sentences": [
+  {"girdi": "Geldi. Gitti.", "beklenen": ["Geldi.", "Gitti."]},
+  {"girdi": "Saat 19.00'da geldi.", "beklenen": ["Saat 19.00'da geldi."]},
+  {"girdi": "Dr. Ali geldi. Sonra gitti!", "beklenen": ["Dr. Ali geldi.", "Sonra gitti!"]},
+  {"girdi": "\"Gel!\" dedi. Peki…", "beklenen": ["\"Gel!\"", "dedi.", "Peki…"]},
+  {"girdi": "Ne?! Olamaz…", "beklenen": ["Ne?!", "Olamaz…"]},
+  {"girdi": "Birinci paragraf\n\nİkinci paragraf", "beklenen": ["Birinci paragraf", "İkinci paragraf"]},
+  {"girdi": "… — …", "beklenen": []},
+  {"girdi": "S.3 sayfasına bak.", "beklenen": ["S.3 sayfasına bak."]},
+  {"girdi": "Ahmet Bey geldi vs. sonra gitti.", "beklenen": ["Ahmet Bey geldi vs. sonra gitti."]},
+  {"girdi": "", "beklenen": []}
+ ]
+}

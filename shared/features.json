@@ -1,0 +1,97 @@
+{
+ "sürüm": 1,
+ "tarih": "2026-12-08",
+ "not": "Özellik sırası: aşağıdaki 'özellikler' listesi; 'işlev' grubu yerine islev_sozcukleri.json'daki sözcükler aynı sırayla gelir. Tanımların kesin hâli shared/spec/metin_kurallari.md ve shared/spec/ozellikler.md içindedir.",
+ "gruplar": {
+  "uzunluk": "Cümle ve kelime uzunluğu",
+  "söz_varlığı": "Söz varlığı zenginliği",
+  "noktalama": "Noktalama",
+  "işlev": "İşlev sözcükleri",
+  "köken": "Kelime kökeni",
+  "ek": "Ek ve tamlama örüntüleri"
+ },
+ "özellikler": [
+  {
+   "id": "cumle_uzunlugu", "grup": "uzunluk", "ad": "Ortalama cümle uzunluğu", "birim": "kelime/cümle",
+   "ne_olcer": "Bir cümlede ortalama kaç kelime olduğu.",
+   "edebi_karsilik": "Tanzimat ve özellikle Servet-i Fünun düzyazısında iç içe geçmiş, sıfat-fiil ve bağlaçlarla uzayan cümleler görülür; Cumhuriyet hikâyesinde kısa, konuşma diline yakın cümleler artar.",
+   "siniri": "Diyalog ağırlıklı pasajlarda cümleler her dönemde kısadır; noktalamayı değiştiren baskılar sonucu etkiler."
+  },
+  {
+   "id": "kelime_uzunlugu", "grup": "uzunluk", "ad": "Ortalama kelime uzunluğu", "birim": "harf/kelime",
+   "ne_olcer": "Bir kelimede ortalama kaç harf olduğu.",
+   "edebi_karsilik": "Arapça-Farsça tamlamalar ve çok ekli kelimeler kelimeleri uzatır.",
+   "siniri": "Türkçe eklemeli bir dil olduğu için ekler de uzunluğu artırır; tek başına köken göstergesi değildir."
+  },
+  {
+   "id": "uzun_kelime", "grup": "uzunluk", "ad": "Uzun kelime sıklığı", "birim": "100 kelimede",
+   "ne_olcer": "10 ve daha fazla harfli kelimelerin 100 kelimedeki sayısı.",
+   "edebi_karsilik": "Ağır, süslü dilde uzun kelimeler sıklaşır.",
+   "siniri": "Çok ekli Türkçe kelimeler de uzundur."
+  },
+  {
+   "id": "mattr", "grup": "söz_varlığı", "ad": "Söz varlığı çeşitliliği (MATTR)", "birim": "0–1",
+   "ne_olcer": "50 kelimelik kayan pencerelerde farklı kelime sayısının pencere boyuna oranının ortalaması.",
+   "edebi_karsilik": "Zengin, tekrarsız kelime seçimi yüksek; konuşma dili ve tekrar düşük değer verir.",
+   "siniri": "Çekimli her biçim ayrı kelime sayılır (kök bulunmaz)."
+  },
+  {"id": "p_virgul", "grup": "noktalama", "ad": "Virgül", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki virgül sayısı.", "edebi_karsilik": "Uzun, sıralı cümleler virgülü artırır.",
+   "siniri": "Yayınevleri noktalamayı güncelleyebilir (edisyon riski)."},
+  {"id": "p_noktali_virgul", "grup": "noktalama", "ad": "Noktalı virgül", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki noktalı virgül sayısı.", "edebi_karsilik": "Bağımsız cümleleri tek cümlede birleştiren eski düzyazı alışkanlığı.",
+   "siniri": "Yayınevleri noktalamayı güncelleyebilir (edisyon riski)."},
+  {"id": "p_iki_nokta", "grup": "noktalama", "ad": "İki nokta", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki iki nokta sayısı.", "edebi_karsilik": "Diyaloğa giriş ('dedi ki:') ve açıklama.",
+   "siniri": "Yayınevleri noktalamayı güncelleyebilir (edisyon riski)."},
+  {"id": "p_uc_nokta", "grup": "noktalama", "ad": "Üç nokta", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki üç nokta sayısı.", "edebi_karsilik": "Yarım bırakılan söz, iç konuşma, duygu yoğunluğu (Servet-i Fünun'da sık).",
+   "siniri": "Yayınevleri noktalamayı güncelleyebilir (edisyon riski)."},
+  {"id": "p_unlem", "grup": "noktalama", "ad": "Ünlem", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki ünlem işareti sayısı.", "edebi_karsilik": "Coşku, hitap; Tanzimat'ın didaktik ve duygusal anlatıcısında sık.",
+   "siniri": "Diyalog oranına bağlıdır."},
+  {"id": "p_soru", "grup": "noktalama", "ad": "Soru işareti", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki soru işareti sayısı.", "edebi_karsilik": "Okura seslenen anlatıcı ('Felâtun Bey'i tanır mısınız?') ve diyalog.",
+   "siniri": "Diyalog oranına bağlıdır."},
+  {"id": "p_tire", "grup": "noktalama", "ad": "Konuşma/ara söz çizgisi", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki uzun çizgi (—) sayısı.", "edebi_karsilik": "Diyalog yoğunluğu.",
+   "siniri": "Bazı baskılar diyaloğu tırnakla verir (Kuyucaklı Yusuf); bu yüzden tırnakla birlikte yorumlanmalı."},
+  {"id": "p_tirnak", "grup": "noktalama", "ad": "Tırnak", "birim": "100 kelimede",
+   "ne_olcer": "100 kelimedeki çift tırnak sayısı.", "edebi_karsilik": "Alıntı ve diyalog.",
+   "siniri": "Diyalog biçimi baskıdan baskıya değişir."},
+  {"id": "işlev", "grup": "işlev", "ad": "“{kelime}” sıklığı", "birim": "100 kelimede",
+   "ne_olcer": "Sözcüğün (ve listelenen biçimlerinin) 100 kelimedeki ayrı yazılmış kullanım sayısı.",
+   "edebi_karsilik": "İşlev sözcükleri konudan bağımsızdır; yazarın ve dönemin farkında olmadan bıraktığı iz sayılır.",
+   "siniri": "Kısa pasajlarda seyrek sözcüklerin değeri çoğunlukla 0'dır."},
+  {
+   "id": "koken_ar_fa", "grup": "köken", "ad": "Arapça/Farsça kökenli kelime", "birim": "100 kelimede",
+   "ne_olcer": "Köken sözlüğünde (TDK) Arapça ya da Farsça kökenli görünen kelimelerin 100 kelimedeki sayısı. İşlev sözcükleri sayılmaz.",
+   "edebi_karsilik": "Osmanlı yazı dilinin en belirgin özelliği; Millî Edebiyat'ın 'yeni lisan' hareketi ve Cumhuriyet'in dil politikasıyla azaldı.",
+   "siniri": "Sözlük yalnız derlemin sık kelimelerini içerir; nadir alıntı kelimeler kaçabilir. Çekimli kelime kök tahminiyle eşlenir (spesifikasyon §8). Sadeleştirilmiş baskılar bu değeri tamamen bozar."
+  },
+  {
+   "id": "koken_diger", "grup": "köken", "ad": "Batı dillerinden ve diğer alıntı kelime", "birim": "100 kelimede",
+   "ne_olcer": "TDK'ya göre Arapça, Farsça ya da Türkçe dışındaki dillerden (Fransızca, İtalyanca, Rumca…) gelen kelimelerin 100 kelimedeki sayısı.",
+   "edebi_karsilik": "Batılılaşmayla Fransızca kelimeler arttı; Araba Sevdası'nda alay konusudur.",
+   "siniri": "Sözlük kapsamı sınırlıdır."
+  },
+  {
+   "id": "ek_izafet", "grup": "ek", "ad": "Farsça tamlama (izafet)", "birim": "100 kelimede",
+   "ne_olcer": "Tireyle yazılmış Farsça tamlama kelimelerinin ('erbab-ı', 'ziya-yı', 'suret-i') 100 kelimedeki sayısı.",
+   "edebi_karsilik": "Tanzimat ve Servet-i Fünun düzyazısının imzası; Millî Edebiyat'la birlikte terk edildi.",
+   "siniri": "Yalnız tireli yazımı yakalar; çevrimyazı tiresiz yaptıysa ('suret i') görülmez."
+  },
+  {
+   "id": "ek_arapca_kalip", "grup": "ek", "ad": "Arapça/Farsça ek kalıpları", "birim": "100 kelimede",
+   "ne_olcer": "-iyet/-iyyet, -iyat/-ıyat, -hane, -perver, -engiz, -zade kalıbıyla biten (ardından en çok 5 harflik Türkçe ek gelebilen) kelimelerin 100 kelimedeki sayısı.",
+   "edebi_karsilik": "Sözlükte olmayan alıntı kelimeleri de yakalamak için.",
+   "siniri": "Sezgiseldir; yanlış eşleşme örnekleri testlerde belgelenmiştir."
+  },
+  {
+   "id": "ek_mekte", "grup": "ek", "ad": "-mekte/-makta", "birim": "100 kelimede",
+   "ne_olcer": "-mekte/-makta içeren kelimelerin 100 kelimedeki sayısı.",
+   "edebi_karsilik": "Resmî, yazılı dilin şimdiki zamanı; anlatıda '-yor' ile karşılaştırılır.",
+   "siniri": "'-mekten', '-maktan' gibi biçimler sayılmaz."
+  }
+ ]
+}

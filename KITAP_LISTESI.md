@@ -12,9 +12,37 @@ Derlem için gereken kitaplar. Tanzimat ve Servet-i Fünun **4 Ocak'tan önce ge
 | Araba Sevdası (Can 2019, açıklamalı orijinal) | ✅ Derlemde, ama yalnız 10 sayfa (önizleme): önsöz + 1. kısmın başı |
 | Felâtun Bey (Can 2024 önizleme) | ⚠️ Eldeki Ötüken parçasıyla **aynı sayfalar**. Eğitime eklenmedi (yinelenen olurdu); iki yayınevi arasındaki dizgi farkını ölçmek için saklandı (edisyon deneyi) |
 | Çalıkuşu (CepSitesi e-kitabı) | ❌ Kullanılmadı: "ş" harfleri sistematik olarak "s" olmuş ("yasım", "vermisti"), "İ" → "D"; kaynağı korsan tarama, hangi baskı olduğu belli değil |
+| Çalıkuşu (Nurgök 1962, Reşat Nuri Güntekin Külliyatı; Chicago Üniv. taraması) | ✅ Sadeleştirilmemiş, yalnız imla/noktalama düzeltilmiş (Hâdiye Güntekin önsözü). Tesseract ile OCR, 3 × 20 sayfa. Reşat Nuri 1 Ocak 2027'de kamu malı olur; derleme o tarihten itibaren girer |
+| Karabibik (Anadolu Üniv., h. 1307 baskısından çevrimyazı) | ✅ Derlemde, tam metin. **Tanzimat 3. yazar** |
+| Çağlayanlar (KTB 1000 Temel Eser, 1987) | ✅ Tesseract ile OCR. Ahmet Hikmet bu eser yüzünden **Millî Edebiyat** olarak etiketlendi (1922, bilinçli sade Türkçe) |
+| Mai ve Siyah (İnkılâp 1988, Şemsettin Kutlu) | ❌ Sadeleştirilmiş: "matbaa" → "basımevi", "idare memuru" → "yönetim memuru" |
+| İntibah ve Cezmi (Toronto Üniv., Osmanlıca) | ❌ Arap harfli. Çevirmeyi denedim ama satırları güvenilir okuyamadım (aşağıya bkz.) |
+| Taaşşuk-ı Talat ve Fitnat (Can, açıklamalı orijinal; Google Books) | ⏳ Doğru baskı ama önizleme birkaç sayfa. Basılı kitabı (ISBN 9789750749414) alıp 30–40 sayfanın fotoğrafı gerekli |
 | İntibah (Ohio State, 1876 Osmanlıca) | ❌ Kullanılmadı: Arap harfli tarama. Osmanlıca OCR + Latin harfine çevirme güvenilir yapılamaz; yapılsa bile özellikler yazarın değil çevirinin olur |
 
-**Hâlâ eksik:** Tanzimat'ta 3. yazar (2 var), Servet-i Fünun'da 2. ve 3. yazar (1 var: Mehmet Rauf; Aşk-ı Memnu'nun baskısı doğrulanmayı bekliyor). Mevcut Tanzimat/Servet-i Fünun parçaları çok kısa (9–15 pasaj) — Erken Cumhuriyet'te 1031 pasaj var. Değerlendirmede yazar başına pasaj sınırı uygulanacak.
+**Hâlâ eksik (8 Ara akşamı):** Tanzimat 3 yazar ✅. Millî Edebiyat: Ahmet Hikmet + Reşat Nuri (2027'den) + Ömer Seyfettin (Vikikaynak baskısı doğrulanırsa) = 3. **Servet-i Fünun en zayıf dönem: yalnız Mehmet Rauf** (7 sayfa). Halit Ziya'nın orijinal bir baskısı ve Safvet Ziya / Haristan ve Gülistan en acil ihtiyaç.
+
+**Osmanlıca taramalar hakkında:** Arap harfli metinde ünlüler çoğunlukla yazılmaz; okuyan kişi kelimeyi tanıyıp tamamlar. Ben taramadaki satırların bir kısmını ancak tahminle okuyabildim. Bilimsel bir derlemde bu tahminler yazarın değil benim dil tercihlerim olur ve bunu ölçmek mümkün değil. Bu yüzden Osmanlıca nüshaları Latin harfine çevirmiyorum; uzman çevrimyazısı olan baskılar (Can "Açıklamalı Orijinal Metin", Anadolu Üniversitesi, eski Latin harfli baskılar) aranmalı.
+
+## En iyi kaynak türü: 1928–1965 arası Latin harfli eski baskılar
+
+Gönderdiğin 1962 Çalıkuşu gibi **eski baskıların kütüphane taramaları** en iyi kaynak: harf devriminden sonra basılmış, ama dil sadeleştirme modası başlamadan önce. Aranacak yerler: archive.org, Google Books (tam görünüm), HathiTrust; arama: eser adı + "1930" … "1965", ya da "Kanaat Kütüphanesi", "Hilmi Kitabevi", "İnkılâp Kitabevi", "Semih Lûtfi", "Remzi Kitabevi". Taramalar OCR'la metne çevrilir.
+
+## Öncelik sırası (8 Aralık) ve alternatifler
+
+Bir eseri bulamazsan aynı satırdaki alternatif de olur. **Yeni yazar** dönemi en çok güçlendirir (değerlendirme yazara göre yapılıyor); aynı yazarın ikinci eseri daha az işe yarar.
+
+| Öncelik | Dönem | İstenen | Alternatif (aynı yazar) | Alternatif (başka yazar) |
+|---|---|---|---|---|
+| 1 | Servet-i Fünun | Halit Ziya — **Mai ve Siyah** | *Aşk-ı Memnu* (orijinal baskı), *Kırık Hayatlar*, hikâyeler (*Bir Yazın Tarihi*) | — |
+| 2 | Servet-i Fünun | Ahmet Hikmet — **Haristan ve Gülistan** | *Leyla yahut Bir Mecnunun Romanı* | **Safvet Ziya** — *Salon Köşelerinde* (ö. 1929) |
+| 3 | Tanzimat | Şemsettin Sami — **Taaşşuk-ı Talat ve Fitnat** | — | **Fatma Aliye** — *Muhadarat* / *Udi* (ö. 1936); **Mizancı Murat** — *Turfanda mı Yoksa Turfa mı?* (ö. 1917) |
+| 4 | Tanzimat | Nabizade Nazım — **Karabibik** | *Zehra* | Samipaşazade Sezai — *Sergüzeşt* (orijinal) ya da *Küçük Şeyler* |
+| 5 | Tanzimat | Namık Kemal — **İntibah** (Latin harfli orijinal) | *Cezmi* | Ahmet Mithat — *Hasan Mellah*, *Henüz On Yedi Yaşında*, *Letaif-i Rivayat* |
+| 6 | Servet-i Fünun | Mehmet Rauf — **Eylül** (devamı) | *Ferda-yı Garam*, hikâyeleri | — |
+| 7 | Millî Edebiyat | Ömer Seyfettin — orijinal baskı (Vikikaynak metinlerinin baskısı belirsiz) | — | 3. yazar zor: Halide Edib, Yakup Kadri, Refik Halit, Aka Gündüz telifli |
+
+Yeni yazarlar (Safvet Ziya, Fatma Aliye, Mizancı Murat) için dönem etiketini ben önerdim; ders kitaplarındaki yaygın sınıflandırmaya göre. Eklenirse `authors.csv`'de "Claude seçti" diye işaretlenir. Servet-i Fünun'un Cenap Şahabettin gibi yazarlarının düzyazısı gezi/mektup türünde; roman/hikâye ile karşılaştırılamaz, son çare.
 
 ## Baskı nasıl seçilir?
 
