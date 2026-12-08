@@ -1,153 +1,176 @@
-# Üslup Dedektifi — Proje Planı
+# Üslup Dedektifi — Proje Planı (sürüm 2)
 
-> Durum: **TASLAK — onay bekliyor.** Onaydan sonra CLAUDE.md yazılacak ve Aşama 0'a geçilecek.
-> Bugün: 7 Aralık 2026 · Başvuru: **4 Ocak 2027** → yaklaşık **4 hafta** (yılbaşı dahil).
+> Bugün: **8 Aralık 2026** · Başvuru: **4 Ocak 2027** (27 gün) · İlk plan (7 Ara) git geçmişinde: `git show 433e7a2:PLAN.md`
+> Bu sürüm, ilk planın 1–3. aşamaları bittikten sonra gerçek durum üzerine yeniden yazıldı.
 
-## 0. Özet ve gerçekçi kapsam
+## 0. Proje tek cümlede
 
-4 haftada her şeyi bitirmek mümkün değil. Plan iki ufka bölündü:
+Telif süresi dolmuş Türkçe edebî düzyazıdan bir pasajın **edebî dönemini**, öğrencinin anlayabileceği ölçülebilir
+dil özelliklerinden (cümle uzunluğu, Arapça/Farsça kelime oranı, izafet, işlev sözcükleri…) **açıklanabilir** biçimde
+tahmin eden bir model ve bunu öğreten çevrimdışı bir web uygulaması.
 
-| Ufuk | Hedef |
+Araştırma sorusu: *Tanzimat, Servet-i Fünun ve Cumhuriyet düzyazısı, yazar tanınmadan (modelin hiç görmediği bir
+yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; ayrımı en çok hangi özellikler taşır?*
+
+## 1. Nerede duruyoruz (8 Ara)
+
+| İlk plandaki aşama | Durum |
 |---|---|
-| **4 Ocak'a kadar (P0)** | Kaynaklı, lisans gerekçeli derlem · test edilmiş özellik çıkarımı · sızıntıya dayanıklı değerlendirme + rapor tablo/grafikleri · JSON model + Python/TS eşdeğerlik testleri · çevrimdışı web MVP (Dedektif + Laboratuvar) |
-| **4 Ocak'a kadar (P1, zaman kalırsa)** | Karşılaştır modu, puan/seviye sistemi, PWA kurulumu |
-| **Başvurudan sonra (P2)** | Deney modülü (katılımcı kodu, ön/son test, CSV), etik/izin süreci, sınıf deneyi, derlemin genişletilmesi |
+| 0 — Ortam | ✅ Python 3.12, Node, git, GitHub (açık depo), Tesseract (Türkçe) |
+| 1 — Derlem altyapısı | ✅ Vikikaynak, PDF, taranmış PDF (OCR), Word çevrimyazısı kaynakları; kamu malı kuralı, sadeleştirme filtresi, yinelenen pasaj ayıklama, eser bazlı düzeltme listesi. Yayınevi metinleri `data/yerel/` (git dışı) |
+| 2 — Özellikler | ✅ 55 özellik, yazılı spesifikasyon (`shared/spec/`), TDK kökenli köken sözlüğü (620 kelime), Python + TypeScript eşdeğer (fixture'lar + anlık görüntü testi) |
+| 3 — Değerlendirme | 🟡 İlk sürüm çalışıyor (`python -m uslup.evaluate`, sızıntı testleri yeşil). Eksik: grafikler, edisyon deneyi, duyarlılık analizleri, tahmin açıklaması |
+| 4 — Dışa aktarma | 🟡 Özellik çıkarımının TS'si hazır; model JSON'u ve TS tahmini yok |
+| 5 — Web | ⬜ Yalnız iskelet |
+| — Başvuru raporu | ⬜ İlk planda **yoktu**; eklendi (Faz E) |
 
-Deney modülünü en sona koyan kendi sıralaman zaten buna uyuyor. Ama **başvuru raporunun deney sonuçlarını içermesi gerekiyorsa** bu plan çöker. Bkz. Açık Soru S1.
+**Derlem (9 eser, 1.569 pasaj):**
 
-## 1. Depo yapısı
+| Dönem | Yazar | Eser | Kelime | Not |
+|---|---|---|---|---|
+| Tanzimat | Ahmet Mithat | Felâtun Bey (parça) | 2.300 | kısa |
+| Tanzimat | Recaizade | Araba Sevdası (parça) | 1.700 | kısa |
+| Tanzimat | Nabizade Nazım | Karabibik | 7.200 | |
+| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1. kısım | 23.500 | YZ çevrimyazısı (§4) |
+| Servet-i Fünun | Mehmet Rauf | Eylül (parça) | 1.500 | çok kısa |
+| Millî Edebiyat | Ahmet Hikmet | Çağlayanlar | 26.000 | tek yazar → değerlendirme dışı |
+| Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver | 105.600 | |
 
-```
-Üslup/
-├── PLAN.md, CLAUDE.md, README.md, LICENSE(lar)
-├── data/
-│   ├── raw/<kaynak>/<eser_id>.*      # indirildiği gibi, asla elle düzenlenmez
-│   ├── processed/<eser_id>.txt       # normalize edilmiş metin
-│   ├── authors.csv                   # yazar, doğum, ölüm, ölüm_kaynağı, dönem, dönem_onay, not
-│   ├── works.csv                     # eser_id, yazar, eser, yıl, tür, kaynak_url, edisyon, lisans, sha256
-│   └── corpus.csv                    # pasaj_id, eser_id, yazar, eser, yıl, dönem, tür, kaynak_url, metin
-├── shared/                           # Python ve TS'nin ORTAK tek doğruluk kaynağı
-│   ├── lexicons/                     # işlev sözcükleri, köken sözlüğü (+ kaynakça)
-│   └── fixtures/                     # özellik eşdeğerlik testleri: girdi metin → beklenen JSON
-├── analysis/                         # Python 3.12 paketi (uslup), pytest
-├── models/                           # dışa aktarılan model JSON'ları (sürümlü)
-├── reports/                          # tablolar (CSV/Markdown), grafikler (PNG/SVG)
-└── web/                              # Vite + TypeScript + Svelte, PWA, çevrimdışı
-```
+Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfettin (Vikikaynak; baskısı doğrulanmadı).
 
-`corpus.csv`'ye senin belirttiğin sütunlara ek olarak `pasaj_id`, `eser_id` ve (works.csv üzerinden) `edisyon`/`lisans` ekliyorum; gruplu bölme ve sızıntı kontrolü için gerekli.
+**İlk sonuç (8 Ara, 3 dönem, 8 yazar):** lojistik regresyon makro-F1 **0,40** [%95 GA 0,31–0,42], taban çizgisi 0,23.
+Erken Cumhuriyet yazarları %82–87 doğru; Tanzimat ile Servet-i Fünun ayrılamıyor. Neden **veri**: Halit Ziya test
+edilirken eğitimde Servet-i Fünun'dan yalnız Mehmet Rauf'un 9 pasajı kalıyor. Noktalamayı çıkarmak sonucu
+düşürmüyor (iyi işaret: yayınevi noktalaması öğrenilmiyor).
 
-## 2. Aşamalar ve "bitti" ölçütleri
+## 2. Kapsam kararları
 
-### Aşama 0 — Ortam (7–8 Ara)
-Bu makinede şu an **Python, Node ve git kurulu değil** (yalnız Windows Store kısayolu var).
-- Kur: Python 3.12, Node LTS, git (`winget` ile; komutları vereceğim, kurulumu sen onaylarsın).
-- `git init`, `.gitignore`, `analysis/` için `pyproject.toml` + sanal ortam, boş pytest.
-- **Bitti:** `pytest` (0 test, yeşil) ve `npm run build` (boş Svelte iskeleti) çalışıyor; ilk commit atıldı.
+- **Sınıflar:** Tanzimat · Servet-i Fünun · Erken Cumhuriyet ana model. Millî Edebiyat, **en az 2 yazara** ulaşırsa
+  eklenir (Ahmet Hikmet + Ömer Seyfettin'in doğrulanmış baskısı ya da Reşat Nuri). Fecr-i Âti kapsam dışı
+  (telifsiz düzyazı yok denecek kadar az; raporda gerekçesiyle).
+- **Tür:** yalnız roman + hikâye. Deneme/makale alınmaz (tür, dönemden güçlü sinyal verir).
+- **Etiket birimi:** eser (yazarın ana döneminin dışında kalan eser alınmaz ya da ayrı karar).
+- **Yazar sayısı kuralı:** bir dönem değerlendirmeye ancak ≥ 2 yazarla girer; raporda ≥ 3 hedeflenir. Az yazarlı
+  sonuçlar güven aralığıyla ve "yüksek belirsizlik" notuyla verilir.
+- **Derlem dondurma: 20 Aralık.** Ana sonuçlar dondurulmuş derlemle üretilir. Sonra gelen metinler (Çalıkuşu dahil)
+  ana sonuçları değiştirmez; **modelin hiç görmediği dış test** ve web'deki Dedektif pasajları olarak kullanılır.
 
-### Aşama 1 — Derlem altyapısı + 2 dönemlik pilot (8–14 Ara)
-- `authors.csv` / `works.csv` şeması ve doğrulayıcı: ölüm yılı yoksa, kamu malı gerekçesi yoksa ya da `dönem_onay ≠ evet` ise eser derleme **girmez** (hata değil, raporlanan dışlama).
-- Kamu malı kuralı (FSEK md. 27, ölümü izleyen yıldan itibaren 70 yıl): 2027 başında ölüm yılı **≤ 1956** olan yazarlar. Kural kodda tek bir fonksiyonda, testli.
-- İndirme betiği (önerilen kaynak: tr.wikisource / Vikikaynak; lisans her eser için kaydedilir), ham dosya + sha256.
-- Normalizasyon: Unicode NFC, tırnak/tire birleştirme, sayfa numarası/dipnot temizliği. **Şapkalı harfler (â, î, û) korunur**, ama ayrıca şapkasız bir görünüm de üretilir (bkz. Risk R2).
-- Pasaj bölme: aynı eser içinde ardışık paragraflar birleştirilerek **min. ~60 kelimelik** pasajlar; çok kısa diyalog satırları tek başına örnek olmaz.
-- Pilot: **Tanzimat vs Servet-i Fünun**, her birinden en az 3 yazar (etiketler danışman onaylı).
-- **Bitti:** `python -m uslup.corpus build` sıfırdan `corpus.csv` üretiyor; şema/lisans/yinelenen-pasaj testleri yeşil; yazar başına pasaj sayısı tablosu `reports/`'ta.
+## 3. Rota
 
-### Aşama 2 — Özellikler + testler (14–20 Ara)
-Her özellik için Türkçe açıklama (ne ölçer, edebî karşılığı, sınırı) `shared/features.json` içinde tutulur; hem rapor hem web arayüzü buradan okur.
+### Faz A — Derlemi tamamla (8–20 Ara) · sorumlu: kullanıcı (kitap) + Claude (işleme)
 
-| Özellik grubu | Ne ölçer |
+Öncelik sırası (yeni **yazar**, aynı yazarın yeni eserinden daha değerlidir; değerlendirme yazara göre):
+
+1. **Mai ve Siyah'ın kalan kısımları** → Halit Ziya güçlenir. Gelince: aynı çevrimyazı kontrolü (§4).
+2. **Servet-i Fünun 3. yazar:** Safvet Ziya (*Salon Köşelerinde*) ya da Ahmet Hikmet'in *Haristan ve Gülistan*'ı
+   (o zaman Ahmet Hikmet'in etiketi eser bazında yeniden düşünülür). Mehmet Rauf'un *Eylül*'ünden daha fazla sayfa.
+3. **Tanzimat'ı uzatmak:** Felâtun Bey ve Araba Sevdası'ndan orta/son sayfalar; Taaşşuk-ı Talat ve Fitnat
+   (Can, açıklamalı orijinal); ya da yeni yazar (Fatma Aliye, Mizancı Murat).
+4. **Millî Edebiyat:** Ömer Seyfettin'in Vikikaynak metinlerinin hangi baskıdan geldiğini doğrulamak (sayfa
+   künyesi) → doğrulanırsa 2. yazar olur.
+
+Kalite kapısı (her yeni metin): edisyon notu okunur, sadeleştirme yok, `works.csv` künyesi tam, rastgele 1 sayfa
+gözle kontrol, `pytest` yeşil, `corpus build` dışlama raporu okunur.
+
+**Bitti:** 20 Ara'da `corpus build` + `features derlem` + `evaluate` dondurulmuş derlemle çalışır; derlem özeti
+`reports/`'ta; dondurma commit'i etiketlenir (`git tag derlem-v1`).
+
+### Faz B — Değerlendirmeyi tamamla (10–22 Ara) · Claude
+
+Analizler **şimdi** sabitleniyor (sonuçlara bakıp seçilmesin diye):
+
+1. **Ana sonuç:** 3 (ya da 4) dönem, yazar dışarıda doğrulama; makro-F1 + yazar küme bootstrap GA; yazar başına
+   doğruluk; yazar oylaması; karışıklık matrisi. Modeller: çoğunluk · LR · karar ağacı · karakter n-gram.
+2. **İkinci soru (önceden belirlendi):** "eski (Tanzimat + Servet-i Fünun) / yeni (Cumhuriyet)" iki sınıflı aynı
+   değerlendirme. İlk sonuçlara bakarak eklenmedi; dil sadeleşmesi ekseni zaten araştırma sorusunun parçası.
+3. **Şişirme kontrolleri:**
+   - Noktalama ablation'ı (var) · izafet/şapka gibi **yazım geleneğine bağlı** özellikler çıkarılmış ablation.
+   - **Edisyon tahmini:** aynı özelliklerle *kaynak türünü* (yayınevi PDF'i / OCR / YZ çevrimyazısı) tahmin
+     etmeye çalış; dönemden bağımsız yüksek başarı = uyarı.
+   - **Duyarlılık:** YZ çevrimyazısı (Mai ve Siyah) çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca;
+     yazar başına tavan 30 / 60 / sınırsız.
+   - Felâtun Bey'in iki yayınevi baskısı (Ötüken / Can) aynı sayfalar: özellik farkı = saf edisyon etkisi.
+4. **Açıklama:** her tahmin için en etkili 3 özellik (standartlaştırılmış değer × katsayı) ve Türkçe cümle
+   şablonu (`shared/features.json` açıklamalarından).
+5. **Grafikler** (`reports/`): karışıklık matrisi, özellik katsayıları, dönemlere göre 4–5 temel özelliğin dağılımı
+   (kutu grafiği), yazar başına doğruluk.
+
+**Bitti:** `python -m uslup.evaluate` tüm tablo ve grafikleri tek komutla, tohumla tekrarlanabilir üretir;
+`reports/degerlendirme.md` rapora girecek bütün sayıları içerir; sızıntı testleri yeşil.
+
+### Faz C — Model dışa aktarma + TS tahmini (20–24 Ara) · Claude
+
+- Son LR (ölçekleyici + katsayılar + sözlük sürümü + özellik açıklamaları) → `models/donem_lr_v1.json`.
+- TS'de tahmin; derlemden rastgele 200 pasajda Python ve TS olasılıkları 1e-9 içinde aynı (`vitest`).
+- **Bitti:** `pytest` + `vitest` aynı fixture'larda yeşil; model JSON'u sürümlü.
+
+### Faz D — Web MVP (23–31 Ara) · Claude, kullanıcı dener
+
+- **Dedektif:** pasaj → öğrenci dönem seçer → doğru cevap + modelin tahmini + 3 ipucu. Pasajlar yalnız modelin
+  eğitimde görmediği eserlerden (dış test: Çalıkuşu, sonradan gelen metinler) ya da her pasaj için onu görmemiş
+  katman modelinden.
+- **Laboratuvar:** metin yapıştır → özellik değerleri, derlem dağılımındaki yeri, tahmin + gerekçe.
+- Çevrimdışı (ağ isteği yok; build sonrası testle doğrulanır). Kişisel veri alanı yok.
+- **Bitti:** `npm run build` çıktısı ağ kapalıyken çalışıyor; iki mod uçtan uca elle denendi; ekran görüntüleri
+  rapora hazır.
+
+### Faz E — Başvuru raporu (26 Ara – 3 Oca) · kullanıcı + danışman yazar, Claude taslak ve kontrol
+
+- Bölümler: amaç ve soru · yöntem (derlem ölçütleri, telif kuralı, özellikler, değerlendirme, sızıntı önlemleri) ·
+  bulgular (tablo/grafik) · **sınırlılıklar** (az yazar, edisyon, OCR, YZ çevrimyazısı, telif nedeniyle eksik
+  dönemler) · uygulama · kaynakça.
+- Claude: yöntem ve bulgu taslağı `reports/` altında; sayıların `degerlendirme.md` ile tutarlılık kontrolü.
+- 1 Ocak: Çalıkuşu dış test olarak eklenir, sonuç rapora "ek" olarak girer (ana sonuç değişmez).
+- **Bitti:** 3 Ocak akşamı rapor danışmanda onaylı; 4 Ocak başvuru (1 gün tampon).
+
+### Faz F — Başvurudan sonra
+
+Karşılaştır modu → puan/seviye → PWA kurulumu → deney modülü (anonim katılımcı kodu, ön/son test, yerel depolama,
+CSV; ad/e-posta **yok**) → etik/izin → sınıf deneyi → derlemi genişletme (daha çok yazar, Millî Edebiyat).
+
+## 4. Yapay zekâ çevrimyazısı protokolü (8 Ara)
+
+Osmanlıca baskıların Latin harfine çevrilmesi için YZ (Claude Opus 5.5) kullanıldı. Bu bir yöntem tercihidir ve
+raporda açıkça yazılır. Koşullar:
+
+- `works.csv` `edisyon` alanında çevrimyazıyı yapan model ve tarih yazılır.
+- Her çevrimyazı tarama ile **en az 5 rastgele sayfada** kelime kelime karşılaştırılır; hata oranı `not`
+  sütununa yazılır. Hata oranı %1'i aşarsa eser derleme girmez. (Mai ve Siyah 1: 3 sayfa, ~600 kelimede 1 hata;
+  2 sayfa daha kontrol edilecek.)
+- Sadeleştirme, kelime değiştirme yok: Arapça/Farsça kelimeler ve izafetler korunur.
+- Duyarlılık analizi (Faz B-3): YZ çevrimyazılı eserler çıkarılınca sonuç raporlanır.
+- Uygulama çalışırken YZ kullanmaz (bu yalnız derlem hazırlığı içindir).
+
+## 5. Riskler
+
+| Risk | Durum ve önlem |
 |---|---|
-| Ort. cümle uzunluğu (kelime), ort. kelime uzunluğu (harf) | Cümle karmaşıklığı; Servet-i Fünun'un uzun, iç içe cümleleri vs. sade dil |
-| Type-token oranı (sabit pencereli, MATTR) | Söz varlığı zenginliği; ham TTR metin uzunluğuna bağlı olduğu için pencereli |
-| Noktalama dağılımı (1000 karakterde `, ; : … ! ? — "`) | Anlatım ritmi, diyalog yoğunluğu, ünlem/soru kullanımı |
-| İşlev sözcükleri (ve, ile, ki, de/da, bu, şu, gibi, için, fakat, lâkin, zira, çünkü, ...) | Konudan bağımsız üslup izi; "lâkin/zira" → "fakat/çünkü" geçişi |
-| Arapça/Farsça kökenli kelime oranı | Sözlük eşleşmesi + ek sezgileri (-iyet, -âne, -hâne, izafet -ı/-i bağlantısı, Arapça çoğul kalıpları) |
-| Tamlama/ek örüntüleri | Farsça izafet (`ziya-yı şems` / `ziyâ-i`), Türkçe tamlama, -mekte/-makta, -dı/-mış oranları |
+| **R1 Telif** | Fecr-i Âti ve Cumhuriyet'in birçok yazarı telifli. Kural tek fonksiyonda, testli. Çalıkuşu 1 Ocak'a kadar derlem dışı |
+| **R2 Edisyon karışması** (en büyük şişirme riski) | Kaynaklar dönemle bağlantılı: Cumhuriyet = YKY, Servet-i Fünun = YZ çevrimyazısı + Can. Önlem: şapkasız sayım, noktalama/yazım ablation'ları, edisyon tahmini deneyi, Felâtun Bey iki baskı karşılaştırması |
+| **R3 Az yazar** | Servet-i Fünun 2, Millî Edebiyat 1 yazar. Sonuç yüksek varyanslı; GA ile dürüstçe verilir. Faz A'nın asıl amacı bu |
+| **R4 Dengesizlik** | Cumhuriyet metinleri çok uzun. Yazar başına pasaj tavanı + dengeli sınıf ağırlığı |
+| **R5 OCR ve çevrimyazı hataları** | Eser bazlı düzeltme listesi (`data/duzeltmeler.csv`), sayfa kontrolleri, §4 |
+| **R6 Kaynak kıtlığı** | Kitap bulma kullanıcıda; öncelik listesi `KITAP_LISTESI.md`. 20 Ara dondurma tarihi bunu sınırlar |
+| **R7 Zaman** | Web ve rapor son iki haftada. Kesilecekler sırası: karakter n-gram grafiği → Laboratuvar dağılım grafiği → Dedektif ipucu cümleleri (en son kesilir) |
 
-- Köken sözlüğü küçük ve **belgeli** olacak: her girdinin kaynağı (ör. TDK Güncel Türkçe Sözlük köken bilgisi) yazılı; sezgisel kuralların ayrı ayrı yanlış-pozitif örnekleri test edilir.
-- Türkçe büyük/küçük harf (`İ/i`, `I/ı`) ve kelime bölme kuralları **tek bir yazılı spesifikasyonda** tanımlanır; Python ve TS bu spesifikasyonu uygular.
-- *8 Ara uygulama notları:* Oranlar 1000 karakter yerine **100 kelime başına** (öğrenciye "100 kelimede 8 virgül" diye anlatılabilir; kelime uzunluğundan bağımsız). Şapka özellik değildir: tüm sayımlar şapkasız yapılır (edisyon riski R2). Köken sözlüğü TDK Güncel Türkçe Sözlük'ün "lisan" alanından kuruldu; adaylar dönem etiketine bakılmadan her eserin en sık 300 kelimesinden seçildi ve hangi eserden geldikleri `data/koken_adaylar.csv`'de — Aşama 3'te her katmanda sözlük yalnız eğitim eserlerinin adaylarıyla yeniden kurulacak. İşlev sözcükleri köken sayımına girmez. `-dı/-mış` ayrımı biçimbilimsel belirsizlik yüzünden v1'de yok. Tanımlar: `shared/spec/metin_kurallari.md`, `shared/spec/ozellikler.md`.
-- **Bitti:** `shared/fixtures/` altında en az 30 elle doğrulanmış girdi (kenar durumları: kesme işareti, şapka, kısaltma, üç nokta, rakam, boş metin); Python testleri yeşil; her özellik açıklaması yazılı.
+## 6. Açık sorular (kullanıcı / danışman)
 
-### Aşama 3 — Değerlendirme (20–27 Ara) — en önemli aşama
-- **Bölme:** Leave-one-author-out (`LeaveOneGroupOut`, grup = yazar). Yazar grubu eseri de kapsadığı için aynı eser asla iki tarafa düşmez. Her katmanda bunu **doğrulayan bir assert/test** var.
-- **Modeller:** çoğunluk sınıfı baseline · lojistik regresyon · karar ağacı · karakter n-gram (TF-IDF + lojistik regresyon).
-- **Sızıntıya karşı kurallar (otomatik kontrollü):**
-  - Ölçekleyici, TF-IDF sözlüğü, özellik seçimi yalnızca eğitim katmanında `fit` edilir (`Pipeline` içinde).
-  - Hiperparametre seçimi **iç içe** gruplu doğrulama ile; dış test yazarı hiç görülmez.
-  - Yinelenen / neredeyse yinelenen pasaj tespiti (aynı metin iki kaynaktan, antoloji alıntısı).
-  - Yazar başına pasaj sayısına üst sınır veya ağırlıklandırma: üretken bir yazar sonucu domine etmesin.
-  - Köken sözlüğü ve işlev sözcüğü listesi test sonuçlarına bakılarak **değiştirilmez**; değişirse sürüm notu düşülür.
-- **Şişirme kontrolleri:** (a) "edisyon tahmini" deneyi: model kaynağı/yayıncıyı tahmin edebiliyorsa uyarı; (b) şapka/noktalama özellikleri çıkarılmış ablation; (c) yazar başına doğruluk; (d) pasaj düzeyi + yazar düzeyi (oylama) sonuçları ayrı ayrı.
-- **Çıktılar:** makro-F1 (katmanlar arası ortalama ± std ve bootstrap güven aralığı), karışıklık matrisi, model karşılaştırma tablosu, özellik önem grafiği → `reports/`.
-- **Açıklama:** her tahmin için en etkili 3 özellik = (standartlaştırılmış değer × katsayı) katkısı, Türkçe şablonla: *"Ortalama cümle uzunluğu 31 kelime (derlem ortalaması 18) → Servet-i Fünun yönünde güçlü kanıt."*
-- *8 Ara ilk çalıştırma notları:* Yalnız ≥ 2 yazarlı dönemler değerlendirilir (Millî Edebiyat şimdilik tek yazar → dışarıda). Katman başına tek yazar = tek sınıf olduğundan makro-F1 birleştirilmiş tahminlerden, güven aralığı yazar küme bootstrap'ından. Köken sözlüğü katman başına eğitim eserlerinin adaylarından kurulur (`fold_lexicon`). İlk sonuç: LR makro-F1 0,40 [0,31–0,42], taban 0,23; Erken Cumhuriyet ayrılıyor, Tanzimat/Servet-i Fünun ayrılamıyor — Servet-i Fünun'da 2 yazar, biri 9 pasaj. Darboğaz model değil veri. Grafikler ve "edisyon tahmini" deneyi henüz yok.
-- **Bitti:** `python -m uslup.evaluate` tek komutla tüm tablo/grafikleri yeniden üretiyor; sızıntı testleri yeşil; sonuçlar rastgele tohumla tekrarlanabilir.
+- **S1 — Başvuru biçimi:** 4 Ocak'ta tamamlanmış proje raporu mu, öneri mi? Deney sonucu isteniyorsa etik/izin
+  süreci hemen başlamalı. Güncel çağrı metnini danışmanla kontrol et.
+- **S2 — Danışman onayı:** "Claude seçti" etiketleri (Nabizade Nazım, Esendal, Ahmet Hikmet, Reşat Nuri,
+  Samipaşazade) ve YZ çevrimyazısı yönteminin danışmana gösterilmesi.
+- **S3 — Millî Edebiyat:** 20 Ara'ya kadar 2. yazar bulunamazsa ana modelden çıkarılması (öneri: çıkar, dış testte
+  göster).
 
-### Aşama 4 — Dışa aktarma + TS eşdeğerliği (26–29 Ara)
-- Lojistik regresyon (+ ölçekleyici parametreleri, özellik açıklamaları, sözlükler) → `models/period_lr_vN.json`.
-- TS'de özellik çıkarımı ve tahmin; `shared/fixtures` üzerinde Python ile **birebir** aynı özellikler (kayan nokta için 1e-9 tolerans) ve aynı olasılıklar.
-- **Bitti:** `vitest` + `pytest` aynı fixture'larda yeşil; derlemden rastgele 200 pasajda Python ve TS tahminleri %100 aynı.
+## 7. Karar günlüğü
 
-### Aşama 5 — Web MVP (29 Ara – 3 Oca)
-- **Dedektif:** pasaj göster → dönem seç → doğru cevap + 3 ipucu ve gerekçe. Pasajlar yalnızca **test katmanında kalan** yazarlardan veya derlem dışı tutulmuş eserlerden (öğrenci modelin ezberlediği metni görmesin).
-- **Laboratuvar:** metin yapıştır → özellik değerleri, derlem dağılımı üzerinde konumu, tahmin + gerekçe.
-- Tamamen çevrimdışı; ağ isteği yok (build sonrası test ile doğrulanır).
-- **Bitti:** `npm run build` çıktısı ağ kapalıyken çalışıyor; iki mod uçtan uca elle test edildi.
-
-### Aşama 6 — P1/P2 (başvurudan sonra, sırayla)
-Karşılaştır modu → puan/seviye → PWA → deney modülü (anonim katılımcı kodu, ön/son test, yerel depolama, CSV dışa aktarma; ad/e-posta alanı **yok**) → sınıf deneyi.
-
-## 3. Haftalık takvim
-
-| Hafta | Tarih | Teslim |
-|---|---|---|
-| 1 | 7–14 Ara | Aşama 0 + 1 (pilot derlem); **etiket listesi danışmana gider** |
-| 2 | 14–20 Ara | Aşama 2; danışman onaylı etiketlerle derlem 4–5 döneme genişler |
-| 3 | 20–27 Ara | Aşama 3; rapor tablo/grafikleri |
-| 4 | 26 Ara – 3 Oca | Aşama 4 + 5; rapor için yöntem/sonuç metni taslağı |
-| — | 4 Oca | Başvuru (1 gün tampon) |
-
-Kritik yol: **danışman onayı**. Etiketler 14 Aralık'a kadar dönmezse Aşama 3 tam derlemle yapılamaz; pilotla devam edilir.
-
-## 4. Riskler
-
-- **R1 — Telif:** Fecr-i Âti ve erken Cumhuriyet'in birçok önemli düzyazı yazarı 1956'dan sonra öldü (ör. Yakup Kadri, Refik Halit, Halide Edib, Peyami Safa). Bu dönemler az yazarla temsil edilebilir; yazar sayısı < 3 olan dönem LOAO'da güvenilir değerlendirilemez.
-- **R2 — Edisyon karışıklığı (büyük şişirme riski):** Aynı dönemin metinleri aynı yayınevinden/transkripsiyondan geliyorsa model dönemi değil **yayıncıyı** öğrenir (şapka kullanımı, noktalama, imla). **Sadeleştirilmiş** baskılar Arapça/Farsça oranını tamamen bozar → yalnızca aslına sadık transkripsiyonlar alınır, edisyon her eser için kaydedilir.
-- **R3 — Dönem = yazar karışması:** Az yazar varken model yazarı tanıyıp dönemi "doğru" bulabilir. LOAO bunu engeller; ama sonuç yazar sayısı küçük olduğu için yüksek varyanslı olacak — raporda güven aralığıyla dürüstçe verilecek.
-- **R4 — Dönemler arası geçen yazarlar:** Etiket yazara mı esere mi verilecek? (S3)
-- **R6 — Kaynak kıtlığı (7 Ara tespiti):** Vikikaynak'ta Tanzimat düzyazısı yok denecek kadar az; Servet-i Fünun'dan yalnız Aşk-ı Memnu'nun ilk 3 bölümü var. Ömer Seyfettin (70+ hikâye) ve Ahmet Haşim (deneme) bol. Pilot için ikinci bir kaynak gerekli (bkz. S7).
-  *8 Ara güncellemesi:* Gönderilen 6 PDF'ten 4'ü sadeleştirilmiş (İntibah, Mai ve Siyah, Araba Sevdası, Sergüzeşt) → dışarıda. Felâtun Bey (Ötüken) ve Eylül (Can) orijinal dilde ama yalnız tanıtım bölümleri (~2.300 + ~1.500 kelime). Yayınevi baskıları `data/yerel/` altında, git dışında tutuluyor.
-- **R5 — Transkripsiyon telifi:** Eski metnin kendisi kamu malı olsa da modern bir yayıncının sadeleştirmesi/işlemesi ayrı hak doğurabilir; bu yüzden lisansı açık kaynak (Vikikaynak vb.) tercih.
-
-## 5. Açık sorular — onaydan önce cevabın gerekli
-
-- **S1 — Başvuru kapsamı:** 4 Ocak'ta tamamlanmış proje raporu mu yükleniyor, yoksa öneri mi? Rapor **deney sonuçlarını** içermek zorundaysa deney modülü öne çekilmeli ve etik/okul izni hemen başlatılmalı. (İnsan katılımcılı çalışmalar için etik kurul / veli izni belgesi istenebilir — güncel çağrı metnini danışmanınla kontrol et.)
-- **S2 — Dönem listesi ve yazarlar:** Aşağıdaki aday listeyi danışmanla doğrulamanı istiyorum. Ölüm yılları benim bilgim; **yine de kaynaktan teyit edilecek**. Dönem sütununu bilerek boş bıraktığım yerler belirsiz.
-
-  | Yazar | Ölüm | Önerilen dönem | Not |
-  |---|---|---|---|
-  | Namık Kemal | 1888 | Tanzimat | |
-  | Ahmet Mithat | 1912 | Tanzimat | |
-  | Şemsettin Sami | 1904 | Tanzimat | |
-  | Recaizade Mahmut Ekrem | 1914 | Tanzimat | Servet-i Fünun'a öncülüğü var — danışman? |
-  | Halit Ziya Uşaklıgil | 1945 | Servet-i Fünun | Geç eserleri? |
-  | Mehmet Rauf | 1931 | Servet-i Fünun | |
-  | Hüseyin Cahit Yalçın | 1957 | Servet-i Fünun | **2028'e kadar telifli → dışarıda** |
-  | Ahmet Hikmet Müftüoğlu | 1927 | ? | Servet-i Fünun mu Millî Edebiyat mı? |
-  | Şahabettin Süleyman | 1921 | Fecr-i Âti | Düzyazı metni bulunabilir mi? |
-  | Ahmet Haşim | 1933 | ? | Fecr-i Âti şairi, düzyazıları Cumhuriyet döneminde |
-  | Ömer Seyfettin | 1920 | Millî Edebiyat | |
-  | Ziya Gökalp | 1924 | Millî Edebiyat | Düzyazısı edebî değil, düşünce yazısı (tür farkı) |
-  | Memduh Şevket Esendal | 1952 | ? | Millî Edebiyat mı erken Cumhuriyet mi? |
-  | Sabahattin Ali | 1948 | Erken Cumhuriyet | |
-  | Sait Faik Abasıyanık | 1954 | Erken Cumhuriyet | |
-  | Reşat Nuri Güntekin | 1956 | ? | **1 Ocak 2027'de** kamu malı olur; dönemi? |
-
-- **S3 — Etiket birimi:** Dönem etiketi yazara mı (yazarın ait olduğu topluluk) yoksa esere mi (yayın yılı + topluluk) verilsin? Benim önerim: **esere**, ama yazar ana dönemi dışında kalan eserler pilotta hariç.
-- **S4 — Fecr-i Âti:** Telif ve az yazar nedeniyle ayrı sınıf olarak tutulamayabilir. Seçenekler: (a) yine de sınıf olarak tut, düşük güvenle raporla; (b) ilk sürümde çıkar; (c) Servet-i Fünun ile birleştir. Danışmanın görüşü?
-- **S5 — Tür:** Pilotta yalnızca kurmaca düzyazı (roman/hikâye) mı? Makale/deneme karıştırılırsa tür, dönemden daha güçlü sinyal verebilir. Önerim: ilk sürüm **yalnız roman + hikâye**.
-- **S7 — İkinci kaynak:** Tanzimat/Servet-i Fünun metinleri nereden gelecek? Seçenekler: (a) senin/danışmanının elindeki aslına sadık baskılardan elle girilen metin (`kaynak=elle`); (b) Kültür Bakanlığı e-kitapları (lisans belirsiz → ham metin repoya konmaz, yalnız özellikler); (c) Internet Archive taramaları (OCR kalitesi düşük olabilir).
-- **S6 — Ortam kurulumu:** Python 3.12, Node LTS ve git'i `winget` ile kurmamı onaylıyor musun?
+| Tarih | Karar |
+|---|---|
+| 7 Ara | Plan onaylandı; Vikikaynak öncelikli kaynak |
+| 7 Ara | Ölüm yılları ve 12 yazarın dönemi danışmanla doğrulandı |
+| 8 Ara | Belirsiz dönem seçimleri Claude'a devredildi ("Claude seçti" işaretli) |
+| 8 Ara | Yayınevi metinleri `data/yerel/`'de, git dışında; depoda yalnız künye ve özellikler |
+| 8 Ara | Oranlar 100 kelime başına; şapka sayılmaz; `-dı/-mış` v1'de yok; köken sözlüğü TDK'dan, katman başına yeniden |
+| 8 Ara | Ahmet Hikmet → Millî Edebiyat (Çağlayanlar 1922) |
+| 8 Ara | Mai ve Siyah: kullanıcı Claude Opus 5.5 ile çevrimyazı yaptırdı; §4 protokolü |
+| 8 Ara | Değerlendirme yalnız ≥ 2 yazarlı dönemler; derlem 20 Ara'da dondurulur |
