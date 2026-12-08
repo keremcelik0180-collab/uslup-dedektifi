@@ -1,0 +1,1686 @@
+pasaj_id,yazar,eser_id,gercek,model,tahmin,secilen,sozluk_boyutu
+felatun_bey-0001,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0002,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0003,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0004,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0005,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0006,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0007,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0008,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0009,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0010,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0011,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0012,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0013,Ahmet Mithat,felatun_bey,Tanzimat,cogunluk,Erken Cumhuriyet,{},537
+felatun_bey-0001,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0002,Ahmet Mithat,felatun_bey,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 10.0}",537
+felatun_bey-0003,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0004,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0005,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0006,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0007,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0008,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0009,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0010,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0011,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0012,Ahmet Mithat,felatun_bey,Tanzimat,lr,Tanzimat,"{""lr__C"": 10.0}",537
+felatun_bey-0013,Ahmet Mithat,felatun_bey,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",537
+felatun_bey-0001,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0002,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0003,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0004,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0005,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",537
+felatun_bey-0006,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",537
+felatun_bey-0007,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0008,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0009,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",537
+felatun_bey-0010,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0011,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",537
+felatun_bey-0012,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0013,Ahmet Mithat,felatun_bey,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",537
+felatun_bey-0001,Ahmet Mithat,felatun_bey,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",537
+felatun_bey-0002,Ahmet Mithat,felatun_bey,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",537
+felatun_bey-0003,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0004,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0005,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0006,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0007,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0008,Ahmet Mithat,felatun_bey,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",537
+felatun_bey-0009,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0010,Ahmet Mithat,felatun_bey,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",537
+felatun_bey-0011,Ahmet Mithat,felatun_bey,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",537
+felatun_bey-0012,Ahmet Mithat,felatun_bey,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",537
+felatun_bey-0013,Ahmet Mithat,felatun_bey,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",537
+felatun_bey-0001,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",537
+felatun_bey-0002,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0003,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",537
+felatun_bey-0004,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0005,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",537
+felatun_bey-0006,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",537
+felatun_bey-0007,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0008,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0009,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0010,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0011,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",537
+felatun_bey-0012,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",537
+felatun_bey-0013,Ahmet Mithat,felatun_bey,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",537
+mai_ve_siyah_cevriyazi1-0002,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0006,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0009,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0013,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0016,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0019,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0021,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0023,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0028,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0035,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0041,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0045,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0050,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0060,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0064,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0067,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0068,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0073,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0076,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0080,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0085,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0095,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0097,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0100,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0104,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0107,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0111,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0112,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0115,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0126,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0127,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0128,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0134,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0137,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0147,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0153,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0154,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0159,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0160,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0161,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0163,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0167,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0170,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0172,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0173,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0174,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0175,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0176,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0189,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0191,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0193,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0197,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0198,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0203,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0206,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0207,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0208,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0209,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0210,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0211,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},620
+mai_ve_siyah_cevriyazi1-0002,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0006,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0009,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0013,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0016,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0019,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0021,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0023,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0028,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0035,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0041,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0045,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0050,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0060,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0064,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0067,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0068,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0073,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0076,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0080,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0085,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0095,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0097,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0100,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0104,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0107,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0111,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0112,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0115,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0126,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0127,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0128,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0134,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0137,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0147,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0153,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0154,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0159,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0160,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0161,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0163,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0167,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0170,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0172,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0173,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0174,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0175,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0176,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0189,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0191,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0193,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Servet-i Fünun,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0197,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0198,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0203,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0206,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0207,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0208,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0209,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0210,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0211,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 10.0}",620
+mai_ve_siyah_cevriyazi1-0002,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0006,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0009,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0013,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0016,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0019,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0021,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0023,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0028,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0035,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0041,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0045,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0050,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0060,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0064,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0067,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0068,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0073,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0076,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0080,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0085,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0095,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0097,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0100,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0104,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0107,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0111,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0112,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0115,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0126,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0127,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0128,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0134,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0137,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0147,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0153,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0154,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0159,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0160,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0161,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0163,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0167,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0170,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0172,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0173,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0174,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0175,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0176,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0189,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0191,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0193,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0197,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0198,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0203,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0206,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0207,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0208,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0209,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0210,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0211,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",620
+mai_ve_siyah_cevriyazi1-0002,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0006,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0009,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0013,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0016,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0019,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0021,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0023,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0028,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0035,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0041,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0045,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0050,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0060,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0064,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0067,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0068,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0073,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0076,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0080,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0085,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0095,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0097,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0100,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0104,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0107,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0111,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0112,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0115,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0126,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0127,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0128,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0134,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0137,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0147,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0153,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0154,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0159,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0160,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0161,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0163,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0167,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0170,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0172,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0173,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0174,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0175,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0176,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0189,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0191,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0193,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0197,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0198,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0203,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0206,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0207,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0208,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0209,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0210,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Tanzimat,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0211,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 4}",620
+mai_ve_siyah_cevriyazi1-0002,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0006,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0009,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0013,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0016,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0019,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0021,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0023,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0028,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0035,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0041,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0045,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0050,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0060,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0064,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0067,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0068,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0073,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0076,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0080,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0085,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0095,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0097,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0100,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0104,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0107,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0111,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0112,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0115,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0126,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0127,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0128,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0134,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0137,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0147,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0153,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0154,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0159,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0160,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0161,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0163,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0167,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0170,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0172,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0173,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0174,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0175,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0176,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0189,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0191,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0193,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0197,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0198,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0203,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0206,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0207,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0208,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0209,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0210,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+mai_ve_siyah_cevriyazi1-0211,Halit Ziya Uşaklıgil,mai_ve_siyah_cevriyazi1,Servet-i Fünun,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+eylul-0001,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0002,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0003,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0004,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0005,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0006,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0007,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0008,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0009,Mehmet Rauf,eylul,Servet-i Fünun,cogunluk,Erken Cumhuriyet,{},553
+eylul-0001,Mehmet Rauf,eylul,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0002,Mehmet Rauf,eylul,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 0.1}",553
+eylul-0003,Mehmet Rauf,eylul,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 0.1}",553
+eylul-0004,Mehmet Rauf,eylul,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0005,Mehmet Rauf,eylul,Servet-i Fünun,lr,Tanzimat,"{""lr__C"": 0.1}",553
+eylul-0006,Mehmet Rauf,eylul,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0007,Mehmet Rauf,eylul,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0008,Mehmet Rauf,eylul,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0009,Mehmet Rauf,eylul,Servet-i Fünun,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0001,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",553
+eylul-0002,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",553
+eylul-0003,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",553
+eylul-0004,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",553
+eylul-0005,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",553
+eylul-0006,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Tanzimat,"{""lr__C"": 1.0}",553
+eylul-0007,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",553
+eylul-0008,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",553
+eylul-0009,Mehmet Rauf,eylul,Servet-i Fünun,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 1.0}",553
+eylul-0001,Mehmet Rauf,eylul,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 2}",553
+eylul-0002,Mehmet Rauf,eylul,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 2}",553
+eylul-0003,Mehmet Rauf,eylul,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 2}",553
+eylul-0004,Mehmet Rauf,eylul,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 2}",553
+eylul-0005,Mehmet Rauf,eylul,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 2}",553
+eylul-0006,Mehmet Rauf,eylul,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 2}",553
+eylul-0007,Mehmet Rauf,eylul,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 2}",553
+eylul-0008,Mehmet Rauf,eylul,Servet-i Fünun,agac,Servet-i Fünun,"{""max_depth"": 2}",553
+eylul-0009,Mehmet Rauf,eylul,Servet-i Fünun,agac,Erken Cumhuriyet,"{""max_depth"": 2}",553
+eylul-0001,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0002,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0003,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0004,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0005,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0006,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0007,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0008,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+eylul-0009,Mehmet Rauf,eylul,Servet-i Fünun,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",553
+otlakci-0004,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0007,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0018,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0028,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0037,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0041,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0042,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0047,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0057,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0063,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0066,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0067,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0074,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0076,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0077,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0082,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0087,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0089,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0104,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0109,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0112,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0113,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0122,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0130,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0142,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0149,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0151,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0153,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0154,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0157,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0163,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0169,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0171,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0174,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0182,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0187,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0192,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0195,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0197,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0199,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0203,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0207,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0215,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0218,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0220,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0223,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0228,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0231,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0249,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0263,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0265,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0283,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0284,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0286,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0289,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0296,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0297,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0305,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0306,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0315,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},566
+otlakci-0004,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0007,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0018,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0028,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0037,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0041,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0042,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0047,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0057,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0063,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0066,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0067,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0074,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0076,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0077,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0082,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0087,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0089,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0104,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0109,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0112,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0113,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0122,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0130,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0142,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0149,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0151,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0153,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0154,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0157,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0163,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0169,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0171,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0174,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0182,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0187,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0192,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0195,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0197,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0199,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0203,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0207,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0215,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0218,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0220,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0223,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0228,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0231,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0249,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0263,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0265,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0283,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0284,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0286,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0289,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0296,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0297,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0305,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0306,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0315,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0004,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0007,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0018,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0028,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0037,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0041,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0042,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0047,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0057,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0063,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0066,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0067,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0074,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0076,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0077,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0082,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0087,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0089,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0104,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0109,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0112,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0113,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0122,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0130,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0142,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0149,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0151,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0153,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0154,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0157,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0163,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0169,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0171,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0174,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0182,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0187,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0192,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0195,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0197,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0199,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0203,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0207,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0215,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0218,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0220,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0223,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0228,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0231,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0249,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0263,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0265,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0283,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0284,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0286,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0289,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0296,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0297,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.1}",566
+otlakci-0305,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0306,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0315,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0004,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0007,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0018,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0028,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0037,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0041,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0042,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0047,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0057,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0063,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0066,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0067,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0074,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0076,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 4}",566
+otlakci-0077,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0082,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0087,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0089,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0104,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0109,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0112,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0113,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0122,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0130,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0142,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0149,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0151,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0153,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0154,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0157,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0163,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0169,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0171,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0174,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0182,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0187,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0192,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0195,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0197,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0199,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0203,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0207,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0215,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0218,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0220,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0223,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0228,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0231,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0249,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0263,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0265,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0283,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0284,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0286,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0289,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0296,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0297,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0305,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Servet-i Fünun,"{""max_depth"": 4}",566
+otlakci-0306,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0315,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 4}",566
+otlakci-0004,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0007,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0018,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0028,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0037,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0041,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0042,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0047,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0057,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0063,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0066,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0067,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0074,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0076,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0077,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0082,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0087,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0089,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0104,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0109,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0112,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0113,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0122,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0130,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0142,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0149,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0151,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0153,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0154,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0157,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0163,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0169,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0171,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0174,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0182,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Tanzimat,"{""lr__C"": 0.1}",566
+otlakci-0187,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0192,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0195,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0197,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0199,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0203,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0207,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0215,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0218,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0220,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0223,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0228,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0231,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0249,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0263,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0265,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0283,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0284,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0286,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0289,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0296,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0297,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0305,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0306,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+otlakci-0315,Memduh Şevket Esendal,otlakci,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",566
+karabibik-0001,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0002,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0003,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0004,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0005,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0006,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0007,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0008,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0009,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0010,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0011,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0012,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0013,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0014,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0015,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0016,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0017,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0018,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0019,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0020,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0022,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0023,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0024,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0025,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0026,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0027,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0028,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0029,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0030,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0031,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0032,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0033,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0034,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0035,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0036,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0037,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0038,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0039,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0040,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0041,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0042,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0043,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0044,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0045,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0046,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0047,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0048,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0049,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0050,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0051,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0052,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0053,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0054,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0055,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0056,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0057,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0058,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0059,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0060,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0061,Nabizade Nazım,karabibik,Tanzimat,cogunluk,Erken Cumhuriyet,{},620
+karabibik-0001,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0002,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0003,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0004,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0005,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0006,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0007,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0008,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0009,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0010,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0011,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0012,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0013,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0014,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0015,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0016,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0017,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0018,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0019,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0020,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0022,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0023,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0024,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0025,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0026,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0027,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0028,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0029,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0030,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0031,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0032,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0033,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0034,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0035,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0036,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0037,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0038,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0039,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0040,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0041,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0042,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0043,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0044,Nabizade Nazım,karabibik,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0045,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0046,Nabizade Nazım,karabibik,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0047,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0048,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0049,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0050,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0051,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0052,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0053,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0054,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0055,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0056,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0057,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0058,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0059,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0060,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0061,Nabizade Nazım,karabibik,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0001,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0002,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0003,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0004,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0005,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0006,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0007,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0008,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0009,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0010,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0011,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0012,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0013,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0014,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0015,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0016,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0017,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0018,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0019,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0020,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0022,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0023,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0024,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0025,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0026,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0027,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0028,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0029,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0030,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0031,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0032,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0033,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0034,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0035,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0036,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0037,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0038,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0039,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0040,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0041,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0042,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0043,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0044,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0045,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0046,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0047,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0048,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0049,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0050,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0051,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0052,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",620
+karabibik-0053,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",620
+karabibik-0054,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0055,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0056,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0057,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0058,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0059,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0060,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0061,Nabizade Nazım,karabibik,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",620
+karabibik-0001,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0002,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0003,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0004,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0005,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0006,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0007,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0008,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0009,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0010,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0011,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0012,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0013,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0014,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0015,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0016,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0017,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0018,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0019,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0020,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0022,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0023,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0024,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0025,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0026,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0027,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0028,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0029,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0030,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0031,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0032,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0033,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0034,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0035,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0036,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0037,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0038,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0039,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0040,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0041,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0042,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0043,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0044,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0045,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0046,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0047,Nabizade Nazım,karabibik,Tanzimat,agac,Tanzimat,"{""max_depth"": 3}",620
+karabibik-0048,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0049,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0050,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0051,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0052,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0053,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0054,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0055,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0056,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0057,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0058,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0059,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0060,Nabizade Nazım,karabibik,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 3}",620
+karabibik-0061,Nabizade Nazım,karabibik,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 3}",620
+karabibik-0001,Nabizade Nazım,karabibik,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+karabibik-0002,Nabizade Nazım,karabibik,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+karabibik-0003,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0004,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0005,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0006,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0007,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0008,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0009,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0010,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0011,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0012,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0013,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0014,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0015,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0016,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0017,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0018,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0019,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0020,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0022,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0023,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0024,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0025,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0026,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0027,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0028,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0029,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0030,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0031,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0032,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0033,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0034,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0035,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0036,Nabizade Nazım,karabibik,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+karabibik-0037,Nabizade Nazım,karabibik,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+karabibik-0038,Nabizade Nazım,karabibik,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",620
+karabibik-0039,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0040,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0041,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0042,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0043,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0044,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0045,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0046,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0047,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0048,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0049,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0050,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0051,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0052,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0053,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0054,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0055,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0056,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0057,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0058,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0059,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0060,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+karabibik-0061,Nabizade Nazım,karabibik,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",620
+araba_sevdasi-0001,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0002,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0003,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0004,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0005,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0006,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0007,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0008,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0009,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0010,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0011,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0012,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0013,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0014,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0015,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,cogunluk,Erken Cumhuriyet,{},529
+araba_sevdasi-0001,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",529
+araba_sevdasi-0002,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0003,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0004,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0005,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0006,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Tanzimat,"{""lr__C"": 0.01}",529
+araba_sevdasi-0007,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0008,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0009,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0010,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0011,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0012,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0013,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0014,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0015,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0001,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",529
+araba_sevdasi-0002,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0003,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0004,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0005,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0006,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0007,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0008,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0009,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0010,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0011,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0012,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0013,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0014,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",529
+araba_sevdasi-0015,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",529
+araba_sevdasi-0001,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",529
+araba_sevdasi-0002,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",529
+araba_sevdasi-0003,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0004,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0005,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0006,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0007,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0008,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0009,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0010,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0011,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0012,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0013,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Servet-i Fünun,"{""max_depth"": 2}",529
+araba_sevdasi-0014,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",529
+araba_sevdasi-0015,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,agac,Erken Cumhuriyet,"{""max_depth"": 2}",529
+araba_sevdasi-0001,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0002,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0003,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0004,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0005,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0006,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0007,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0008,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0009,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0010,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0011,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0012,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Tanzimat,"{""lr__C"": 0.1}",529
+araba_sevdasi-0013,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0014,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+araba_sevdasi-0015,Recaizade Mahmut Ekrem,araba_sevdasi,Tanzimat,karakter,Erken Cumhuriyet,"{""lr__C"": 0.1}",529
+kuyucakli_yusuf-0019,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0027,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0028,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0029,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0040,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0043,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0063,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0066,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0067,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0072,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0074,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0082,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0119,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0142,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0158,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0164,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0165,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0170,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0188,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0189,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0202,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0211,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0224,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0225,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0236,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0242,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0249,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0259,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0262,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0264,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0293,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0294,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0298,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0303,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0305,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0315,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0328,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0333,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0334,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0339,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0358,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0385,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0400,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0403,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0413,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0414,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0429,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0433,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0442,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0443,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0444,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0452,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0453,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0457,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0481,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0494,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0501,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0512,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0521,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0526,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},590
+kuyucakli_yusuf-0019,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0027,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0028,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0029,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0040,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0043,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0063,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0066,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0067,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0072,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0074,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0082,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0119,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0142,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0158,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0164,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0165,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0170,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0188,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0189,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0202,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0211,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0224,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0225,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0236,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0242,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0249,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0259,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0262,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0264,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0293,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0294,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0298,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0303,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0305,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0315,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0328,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0333,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0334,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0339,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0358,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0385,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0400,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0403,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0413,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0414,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0429,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0433,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0442,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0443,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0444,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0452,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0453,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0457,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0481,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0494,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0501,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0512,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0521,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0526,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0019,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0027,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0028,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0029,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0040,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0043,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0063,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0066,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0067,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0072,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0074,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0082,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0119,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0142,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0158,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0164,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0165,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0170,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0188,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0189,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0202,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0211,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0224,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0225,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0236,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0242,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0249,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0259,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0262,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0264,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0293,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0294,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0298,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0303,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0305,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0315,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0328,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0333,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0334,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0339,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0358,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0385,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0400,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0403,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0413,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0414,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0429,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0433,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0442,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0443,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0444,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0452,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0453,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0457,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0481,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0494,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0501,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0512,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0521,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0526,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",590
+kuyucakli_yusuf-0019,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0027,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0028,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0029,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0040,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0043,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0063,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0066,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0067,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0072,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0074,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0082,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0119,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0142,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0158,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0164,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0165,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0170,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0188,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0189,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0202,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0211,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0224,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0225,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0236,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0242,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0249,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0259,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0262,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0264,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0293,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0294,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0298,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0303,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0305,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0315,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0328,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0333,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0334,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0339,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0358,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0385,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0400,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0403,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0413,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0414,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0429,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0433,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0442,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0443,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0444,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0452,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0453,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0457,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0481,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0494,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0501,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0512,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0521,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0526,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 3}",590
+kuyucakli_yusuf-0019,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Tanzimat,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0027,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0028,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0029,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0040,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0043,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0063,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0066,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0067,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0072,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0074,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0082,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0119,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0142,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0158,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0164,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0165,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0170,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0188,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0189,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0202,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0211,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0224,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0225,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0236,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0242,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0249,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0259,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0262,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0264,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0293,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0294,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0298,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0303,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0305,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0315,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0328,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0333,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0334,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0339,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0358,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0385,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0400,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0403,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0413,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Tanzimat,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0414,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0429,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0433,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0442,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0443,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0444,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0452,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0453,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0457,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0481,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0494,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0501,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0512,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0521,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+kuyucakli_yusuf-0526,Sabahattin Ali,kuyucakli_yusuf,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",590
+semaver-0002,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0015,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0016,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0017,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0018,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0019,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0020,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0022,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0024,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0025,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0026,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0027,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0031,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0041,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0051,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0058,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0061,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0062,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0065,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0067,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0069,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0070,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0071,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0072,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0077,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0080,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0082,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0093,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0097,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0099,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0105,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0106,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0110,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0113,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0115,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0116,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0117,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0124,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0128,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0129,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0130,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0134,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0136,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0139,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0140,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0141,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0144,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0154,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0159,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0163,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0165,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0170,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0173,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0179,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0180,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0181,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0183,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0188,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0189,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0190,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,cogunluk,Erken Cumhuriyet,{},554
+semaver-0002,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0015,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0016,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0017,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0018,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0019,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0020,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0022,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0024,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0025,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0026,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0027,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0031,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0041,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0051,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0058,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0061,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0062,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0065,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0067,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0069,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0070,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0071,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0072,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0077,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0080,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0082,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0093,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0097,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0099,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0105,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0106,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0110,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0113,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0115,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0116,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0117,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0124,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0128,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0129,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0130,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0134,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0136,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0139,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0140,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0141,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0144,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0154,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0159,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0163,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0165,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0170,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0173,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0179,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0180,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0181,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0183,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0188,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0189,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Servet-i Fünun,"{""lr__C"": 0.1}",554
+semaver-0190,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr,Erken Cumhuriyet,"{""lr__C"": 0.1}",554
+semaver-0002,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0015,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0016,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0017,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0018,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0019,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0020,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0022,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0024,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0025,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0026,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0027,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0031,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0041,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0051,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0058,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0061,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0062,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0065,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0067,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0069,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0070,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0071,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0072,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0077,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0080,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0082,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0093,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0097,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0099,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Tanzimat,"{""lr__C"": 0.01}",554
+semaver-0105,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0106,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0110,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0113,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0115,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0116,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0117,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0124,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0128,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0129,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0130,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0134,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0136,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0139,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0140,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0141,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0144,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0154,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0159,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0163,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0165,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0170,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0173,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0179,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0180,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0181,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0183,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0188,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0189,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Servet-i Fünun,"{""lr__C"": 0.01}",554
+semaver-0190,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,lr_noktalamasiz,Erken Cumhuriyet,"{""lr__C"": 0.01}",554
+semaver-0002,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0015,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 2}",554
+semaver-0016,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0017,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0018,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0019,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 2}",554
+semaver-0020,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0022,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0024,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0025,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0026,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0027,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0031,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0041,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0051,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0058,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0061,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0062,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0065,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0067,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0069,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0070,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0071,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 2}",554
+semaver-0072,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0077,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 2}",554
+semaver-0080,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0082,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0093,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0097,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0099,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0105,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0106,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0110,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0113,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0115,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Tanzimat,"{""max_depth"": 2}",554
+semaver-0116,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0117,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0124,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0128,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0129,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0130,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0134,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0136,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0139,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0140,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0141,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0144,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0154,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0159,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0163,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0165,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0170,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0173,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0179,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0180,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0181,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0183,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0188,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0189,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0190,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,agac,Erken Cumhuriyet,"{""max_depth"": 2}",554
+semaver-0002,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0015,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0016,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0017,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0018,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0019,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0020,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0022,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0024,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0025,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0026,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0027,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0031,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0041,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0051,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0058,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0061,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0062,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0065,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0067,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0069,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0070,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0071,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0072,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0077,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0080,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0082,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0093,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0097,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0099,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0105,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0106,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0110,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0113,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0115,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Tanzimat,"{""lr__C"": 10.0}",554
+semaver-0116,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0117,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0124,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0128,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0129,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0130,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0134,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0136,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0139,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0140,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0141,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0144,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0154,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0159,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0163,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0165,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0170,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0173,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0179,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0180,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0181,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0183,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0188,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0189,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554
+semaver-0190,Sait Faik Abasıyanık,semaver,Erken Cumhuriyet,karakter,Erken Cumhuriyet,"{""lr__C"": 10.0}",554

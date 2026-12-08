@@ -16,6 +16,7 @@ Derlem için gereken kitaplar. Tanzimat ve Servet-i Fünun **4 Ocak'tan önce ge
 | Karabibik (Anadolu Üniv., h. 1307 baskısından çevrimyazı) | ✅ Derlemde, tam metin. **Tanzimat 3. yazar** |
 | Çağlayanlar (KTB 1000 Temel Eser, 1987) | ✅ Tesseract ile OCR. Ahmet Hikmet bu eser yüzünden **Millî Edebiyat** olarak etiketlendi (1922, bilinçli sade Türkçe) |
 | Mai ve Siyah (İnkılâp 1988, Şemsettin Kutlu) | ❌ Sadeleştirilmiş: "matbaa" → "basımevi", "idare memuru" → "yönetim memuru" |
+| Mai ve Siyah — Latin harfli çevrimyazı, 1. kısım (kitap s. 1–139, docx) | ✅ 22.600 kelime. Osmanlıca taramayla 3 sayfada karşılaştırıldı: birebir, 1 kelime hatası. **Servet-i Fünun 2. yazar (Halit Ziya)**. Kalan kısımlar bekleniyor |
 | Mai ve Siyah (ilk baskı taraması, 210 s.) ve Bir Şi'r-i Hayal (Halit Ziya, 1330/1914, 229 s.) | ❌ İkisi de Arap harfli Osmanlıca; metin katmanı yok |
 | İntibah ve Cezmi (Toronto Üniv., Osmanlıca) | ❌ Arap harfli. Çevirmeyi denedim ama satırları güvenilir okuyamadım (aşağıya bkz.) |
 | Taaşşuk-ı Talat ve Fitnat (Can, açıklamalı orijinal; Google Books) | ⏳ Doğru baskı ama önizleme birkaç sayfa. Basılı kitabı (ISBN 9789750749414) alıp 30–40 sayfanın fotoğrafı gerekli |

@@ -15,7 +15,7 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 DATA_DIR = REPO_ROOT / "data"
 REPORTS_DIR = REPO_ROOT / "reports"
 
-_EXT = {"vikikaynak": "json", "elle": "txt", "pdf": "pdf", "pdf_ocr": "pdf"}
+_EXT = {"vikikaynak": "json", "elle": "txt", "pdf": "pdf", "pdf_ocr": "pdf", "docx": "docx"}
 _RAW_DIR = {"pdf_ocr": "pdf"}  # taranmış PDF'ler de raw/pdf/ altında
 
 

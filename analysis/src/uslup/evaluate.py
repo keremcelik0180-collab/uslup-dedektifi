@@ -1,0 +1,300 @@
+"""Aşama 3 — yazara göre gruplu (leave-one-author-out) değerlendirme.
+
+    python -m uslup.evaluate [--tavan 60] [--tohum 2027] [--bootstrap 2000]
+
+Kırmızı çizgiler (CLAUDE.md) ve burada nasıl sağlandıkları:
+- Aynı yazar/eser hem eğitimde hem testte olamaz → `check_disjoint` her katmanda çalışır (assert değil,
+  `python -O` ile de kapanmayan istisna).
+- Ölçekleyici, TF-IDF sözlüğü ve hiperparametre seçimi yalnız eğitim katmanında: her şey `Pipeline` içinde,
+  `GridSearchCV` iç döngüsü eğitim yazarları üzerinde gruplu (`GroupKFold`).
+- Köken sözlüğü her katmanda **yalnız eğitim eserlerinden gelen adaylarla** yeniden kurulur
+  (`fold_lexicon`); test eserinin sık kelimeleri sözlüğe sızmaz.
+- Yazar başına pasaj tavanı (tohumlu örnekleme) + `class_weight="balanced"`: üretken yazar sonucu domine etmez.
+- Yalnız ≥ 2 yazarlı dönemler değerlendirilir: tek yazarlı dönemin yazarı dışarıda kalınca eğitimde o dönem
+  hiç olmaz, tahmin imkânsız. Dışlananlar raporda yazılır.
+
+Belirsizlik: her test katmanında tek yazar (tek sınıf) olduğundan katman başına makro-F1 anlamsızdır. Tahminler
+birleştirilip makro-F1 hesaplanır; güven aralığı **yazarlar yeniden örneklenerek** (küme bootstrap) verilir.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import warnings
+from dataclasses import dataclass
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.dummy import DummyClassifier
+from sklearn.exceptions import ConvergenceWarning
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
+from sklearn.model_selection import GridSearchCV, GroupKFold, LeaveOneGroupOut
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.tree import DecisionTreeClassifier
+
+from .features import extract, feature_ids, origin_lexicon
+from .paths import DATA_DIR, REPO_ROOT
+
+REPORTS = REPO_ROOT / "reports"
+ORIGIN_FEATURES = ("koken_ar_fa", "koken_diger")
+PUNCT_PREFIX = "p_"
+
+
+class LeakageError(RuntimeError):
+    """Aynı yazar ya da eser hem eğitimde hem testte."""
+
+
+def check_disjoint(train: pd.DataFrame, test: pd.DataFrame) -> None:
+    for col in ("yazar", "eser_id"):
+        both = set(train[col]) & set(test[col])
+        if both:
+            raise LeakageError(f"{col} hem eğitimde hem testte: {sorted(both)}")
+
+
+# --- köken sözlüğü, katman başına -------------------------------------------------------------
+
+def lexicon_provenance(data_dir: Path = DATA_DIR) -> dict[str, set[str]]:
+    """Sözlük kelimesi → onu aday yapan eserler (adaylar + gövde tahminleri)."""
+    prov: dict[str, set[str]] = {}
+    for name, key in (("koken_adaylar.csv", "kelime"), ("koken_govdeler.csv", "govde")):
+        p = data_dir / name
+        if not p.exists():
+            continue
+        with p.open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                prov.setdefault(r[key], set()).update(r["eserler"].split())
+    return prov
+
+
+def fold_lexicon(entries: dict[str, str], provenance: dict[str, set[str]],
+                 train_works: set[str]) -> dict[str, str]:
+    """Yalnız en az bir eğitim eserinden aday olmuş kelimeler. Kaynağı bilinmeyen kelime alınmaz."""
+    return {w: o for w, o in entries.items() if provenance.get(w, set()) & train_works}
+
+
+def origin_columns(texts: pd.Series, lexicon: dict[str, str]) -> pd.DataFrame:
+    rows = [{k: f[k] for k in ORIGIN_FEATURES} for f in (extract(t, lexicon=lexicon) for t in texts)]
+    return pd.DataFrame(rows, index=texts.index)
+
+
+# --- veri -------------------------------------------------------------------------------------
+
+@dataclass
+class Dataset:
+    df: pd.DataFrame            # seçilmiş pasajlar: kimlik sütunları + özellikler + paragraf
+    excluded: list[str]         # dışlanan dönemler ve nedeni
+
+
+def load_dataset(data_dir: Path, cap: int, seed: int) -> Dataset:
+    feats = pd.read_csv(data_dir / "yerel" / "ozellikler.csv", dtype={"pasaj_id": str})
+    texts = pd.read_csv(data_dir / "yerel" / "corpus_tam.csv", dtype=str, usecols=["pasaj_id", "paragraf"])
+    df = feats.merge(texts, on="pasaj_id", how="inner", validate="one_to_one")
+    if len(df) != len(feats):
+        raise ValueError("ozellikler.csv ile corpus_tam.csv eşleşmiyor: önce `features derlem` çalıştırın")
+    n_auth = df.groupby("dönem")["yazar"].nunique()
+    excluded = [f"{d}: yalnız {n} yazar (en az 2 gerekli)" for d, n in n_auth.items() if n < 2]
+    df = df[df["dönem"].isin(n_auth[n_auth >= 2].index)]
+    rng = np.random.default_rng(seed)
+    parts = []
+    for _, g in df.groupby("yazar", sort=True):
+        if len(g) > cap:
+            g = g.iloc[np.sort(rng.choice(len(g), size=cap, replace=False))]
+        parts.append(g)
+    return Dataset(pd.concat(parts).reset_index(drop=True), excluded)
+
+
+# --- modeller ---------------------------------------------------------------------------------
+
+def feature_model(seed: int) -> GridSearchCV:
+    pipe = Pipeline([("olcek", StandardScaler()),
+                     ("lr", LogisticRegression(class_weight="balanced", max_iter=5000))])
+    return GridSearchCV(pipe, {"lr__C": [0.01, 0.1, 1.0, 10.0]}, scoring="f1_macro", cv=GroupKFold(3))
+
+
+def tree_model(seed: int) -> GridSearchCV:
+    tree = DecisionTreeClassifier(class_weight="balanced", random_state=seed)
+    return GridSearchCV(tree, {"max_depth": [2, 3, 4, 6]}, scoring="f1_macro", cv=GroupKFold(3))
+
+
+def char_model(seed: int) -> GridSearchCV:
+    pipe = Pipeline([("tfidf", TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 4), min_df=2,
+                                               sublinear_tf=True)),
+                     ("lr", LogisticRegression(class_weight="balanced", max_iter=5000))])
+    return GridSearchCV(pipe, {"lr__C": [0.1, 1.0, 10.0]}, scoring="f1_macro", cv=GroupKFold(3))
+
+
+MODELS = {
+    "cogunluk": "Çoğunluk sınıfı (taban çizgisi)",
+    "lr": "Lojistik regresyon, 55 açıklanabilir özellik",
+    "lr_noktalamasiz": "Lojistik regresyon, noktalama özellikleri çıkarılmış (edisyon ablation'ı)",
+    "agac": "Karar ağacı, 55 özellik",
+    "karakter": "Karakter 2–4-gram TF-IDF + lojistik regresyon",
+}
+
+
+def run_folds(ds: Dataset, seed: int) -> pd.DataFrame:
+    df = ds.df
+    ids = list(feature_ids())
+    no_punct = [c for c in ids if not c.startswith(PUNCT_PREFIX)]
+    entries, prov = origin_lexicon(), lexicon_provenance()
+    preds = []
+    for train_idx, test_idx in LeaveOneGroupOut().split(df, groups=df["yazar"]):
+        train, test = df.iloc[train_idx].copy(), df.iloc[test_idx].copy()
+        check_disjoint(train, test)
+        lex = fold_lexicon(entries, prov, set(train["eser_id"]))
+        for part in (train, test):
+            part[list(ORIGIN_FEATURES)] = origin_columns(part["paragraf"], lex)
+        y, g = train["dönem"].to_numpy(), train["yazar"].to_numpy()
+        fitted = {
+            "cogunluk": (DummyClassifier(strategy="most_frequent").fit(train[ids], y), ids),
+            "lr": (feature_model(seed).fit(train[ids], y, groups=g), ids),
+            "lr_noktalamasiz": (feature_model(seed).fit(train[no_punct], y, groups=g), no_punct),
+            "agac": (tree_model(seed).fit(train[ids], y, groups=g), ids),
+            "karakter": (char_model(seed).fit(train["paragraf"], y, groups=g), "paragraf"),
+        }
+        for name, (model, cols) in fitted.items():
+            p = model.predict(test[cols])
+            preds.append(pd.DataFrame({
+                "pasaj_id": test["pasaj_id"].to_numpy(), "yazar": test["yazar"].to_numpy(),
+                "eser_id": test["eser_id"].to_numpy(), "gercek": test["dönem"].to_numpy(),
+                "model": name, "tahmin": p,
+                "secilen": json.dumps(getattr(model, "best_params_", {}), ensure_ascii=False),
+                "sozluk_boyutu": len(lex),
+            }))
+    return pd.concat(preds, ignore_index=True)
+
+
+# --- ölçüler ----------------------------------------------------------------------------------
+
+def macro_f1(pred: pd.DataFrame, labels: list[str]) -> float:
+    return float(f1_score(pred["gercek"], pred["tahmin"], labels=labels, average="macro", zero_division=0))
+
+
+def author_bootstrap(pred: pd.DataFrame, labels: list[str], reps: int, seed: int) -> tuple[float, float]:
+    """Yazarları yerine koyarak yeniden örnekle (dönem içinde), makro-F1'in %95 aralığı."""
+    rng = np.random.default_rng(seed)
+    by_period = {d: sorted(g["yazar"].unique()) for d, g in pred.groupby("gercek")}
+    groups = {a: g for a, g in pred.groupby("yazar")}
+    vals = []
+    for _ in range(reps):
+        chosen = [a for authors in by_period.values() for a in rng.choice(authors, size=len(authors))]
+        vals.append(macro_f1(pd.concat([groups[a] for a in chosen]), labels))
+    lo, hi = np.percentile(vals, [2.5, 97.5])
+    return float(lo), float(hi)
+
+
+def author_vote(pred: pd.DataFrame) -> pd.DataFrame:
+    """Yazar düzeyi: yazarın pasajlarında en çok tahmin edilen dönem."""
+    rows = []
+    for (model, author), g in pred.groupby(["model", "yazar"], sort=True):
+        vote = g["tahmin"].value_counts().idxmax()
+        rows.append({"model": model, "yazar": author, "gercek": g["gercek"].iloc[0], "oy": vote,
+                     "dogru": vote == g["gercek"].iloc[0], "pasaj_dogrulugu": (g["tahmin"] == g["gercek"]).mean(),
+                     "pasaj": len(g)})
+    return pd.DataFrame(rows)
+
+
+def summarize(pred: pd.DataFrame, reps: int, seed: int) -> pd.DataFrame:
+    labels = sorted(pred["gercek"].unique())
+    votes = author_vote(pred)
+    rows = []
+    for name in MODELS:
+        p = pred[pred["model"] == name]
+        lo, hi = author_bootstrap(p, labels, reps, seed)
+        per_author = p.assign(d=p["tahmin"] == p["gercek"]).groupby("yazar")["d"].mean()
+        v = votes[votes["model"] == name]
+        rows.append({"model": name, "açıklama": MODELS[name], "makro_f1": macro_f1(p, labels),
+                     "f1_alt_%95": lo, "f1_ust_%95": hi, "dogruluk": accuracy_score(p["gercek"], p["tahmin"]),
+                     "yazar_dogrulugu_ort": per_author.mean(), "yazar_dogrulugu_std": per_author.std(ddof=1),
+                     "yazar_oylama_dogru": f"{int(v['dogru'].sum())}/{len(v)}"})
+    return pd.DataFrame(rows)
+
+
+def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
+    """Tüm (seçilmiş) veride eğitilmiş LR'nin standartlaştırılmış katsayıları — yalnız yorum için, skor değil."""
+    df = ds.df.copy()
+    ids = list(feature_ids())
+    lex = fold_lexicon(origin_lexicon(), lexicon_provenance(), set(df["eser_id"]))
+    df[list(ORIGIN_FEATURES)] = origin_columns(df["paragraf"], lex)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", ConvergenceWarning)
+        gs = feature_model(seed).fit(df[ids], df["dönem"], groups=df["yazar"])
+    lr = gs.best_estimator_.named_steps["lr"]
+    coef = pd.DataFrame(lr.coef_, index=lr.classes_, columns=ids).T
+    coef["en_buyuk_mutlak"] = coef.abs().max(axis=1)
+    return coef.sort_values("en_buyuk_mutlak", ascending=False)
+
+
+def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: pd.DataFrame,
+                  args: argparse.Namespace) -> Path:
+    REPORTS.mkdir(exist_ok=True)
+    labels = sorted(pred["gercek"].unique())
+    pred.to_csv(REPORTS / "degerlendirme_tahminler.csv", index=False, encoding="utf-8", lineterminator="\n")
+    summary.to_csv(REPORTS / "degerlendirme_ozet.csv", index=False, encoding="utf-8", lineterminator="\n",
+                   float_format="%.4f")
+    votes = author_vote(pred)
+    votes.to_csv(REPORTS / "degerlendirme_yazar.csv", index=False, encoding="utf-8", lineterminator="\n",
+                 float_format="%.4f")
+    coef.to_csv(REPORTS / "lr_katsayilar.csv", encoding="utf-8", lineterminator="\n", float_format="%.4f")
+
+    lr = pred[pred["model"] == "lr"]
+    cm = pd.DataFrame(confusion_matrix(lr["gercek"], lr["tahmin"], labels=labels),
+                      index=[f"gerçek: {x}" for x in labels], columns=labels)
+    counts = ds.df.groupby(["dönem", "yazar"]).size().rename("pasaj").reset_index()
+
+    def md(df: pd.DataFrame, floatfmt: str = ".3f") -> str:
+        cols = list(df.columns)
+        out = ["| " + " | ".join(map(str, cols)) + " |", "|" + "---|" * len(cols)]
+        for _, r in df.iterrows():
+            out.append("| " + " | ".join(format(v, floatfmt) if isinstance(v, float) else str(v)
+                                         for v in r) + " |")
+        return "\n".join(out)
+
+    s = summary.drop(columns=["açıklama"])
+    lines = [
+        "# Değerlendirme raporu (otomatik üretildi: `python -m uslup.evaluate`)", "",
+        f"Bölme: yazar dışarıda (leave-one-author-out), {pred['yazar'].nunique()} katman. "
+        f"Yazar başına en çok {args.tavan} pasaj, tohum {args.tohum}. "
+        f"Güven aralığı: yazarların küme bootstrap'ı ({args.bootstrap} tekrar).", "",
+        "**Dışlanan dönemler:** " + ("; ".join(ds.excluded) if ds.excluded else "yok"), "",
+        "## Kullanılan pasajlar", "", md(counts), "",
+        "## Modeller", "", "\n".join(f"- `{k}`: {v}" for k, v in MODELS.items()), "",
+        "## Sonuçlar (pasaj düzeyi; yazar oylaması ayrı sütunda)", "", md(s), "",
+        "## Karışıklık matrisi — `lr`", "", md(cm.reset_index().rename(columns={"index": ""})), "",
+        "## Yazar başına — `lr`", "",
+        md(votes[votes["model"] == "lr"].drop(columns=["model"])), "",
+        "## En etkili 12 özellik (tüm veride LR, standartlaştırılmış katsayı; yorum içindir, skor değildir)", "",
+        md(coef.head(12).reset_index().rename(columns={"index": "özellik"})), "",
+    ]
+    out = REPORTS / "degerlendirme.md"
+    out.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m uslup.evaluate")
+    ap.add_argument("--tavan", type=int, default=60, help="yazar başına en çok pasaj")
+    ap.add_argument("--tohum", type=int, default=2027)
+    ap.add_argument("--bootstrap", type=int, default=2000)
+    args = ap.parse_args(argv)
+    ds = load_dataset(DATA_DIR, args.tavan, args.tohum)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", ConvergenceWarning)
+        warnings.filterwarnings("ignore", message=".*least populated class.*")
+        pred = run_folds(ds, args.tohum)
+    summary = summarize(pred, args.bootstrap, args.tohum)
+    coef = final_coefficients(ds, args.tohum)
+    out = write_reports(ds, pred, summary, coef, args)
+    print(summary.drop(columns=["açıklama"]).to_string(index=False, float_format=lambda v: f"{v:.3f}"))
+    print(f"rapor -> {out.relative_to(REPO_ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

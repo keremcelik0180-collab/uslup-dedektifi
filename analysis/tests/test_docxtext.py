@@ -1,0 +1,43 @@
+import zipfile
+
+import pytest
+
+from uslup.docxtext import docx_to_text, join_page_breaks, parse_para_spec
+
+
+def test_parse_para_spec():
+    assert parse_para_spec("p3-") == (3, None)
+    assert parse_para_spec("p1-20") == (1, 20)
+    with pytest.raises(ValueError):
+        parse_para_spec("s3-")
+
+
+def test_page_marks_removed_and_split_sentences_joined():
+    paras = [
+        "Ali Şekib hemen cevap vermiş idi:",
+        "[s. 2]",  # yalnız işaret: atılır
+        "— Hiçbir şey yazamam.",
+        "İspanyol havâsının tarab-ı leyyinânesi Ahmed",
+        "[s. 139] Cemil'in hayâlhânesinde dolaşıyordu.",  # sayfa sınırı cümleyi bölmüş: birleşir
+        "[s. 140] Ertesi gün geldi.",  # önceki cümle bitmiş: ayrı paragraf kalır
+        "bir garîbe gibi,",
+        "[s. 5] — Pûf! dedi.",  # diyalog çizgisi: birleşmez
+    ]
+    assert join_page_breaks(paras) == [
+        "Ali Şekib hemen cevap vermiş idi:",
+        "— Hiçbir şey yazamam.",
+        "İspanyol havâsının tarab-ı leyyinânesi Ahmed Cemil'in hayâlhânesinde dolaşıyordu.",
+        "Ertesi gün geldi.",
+        "bir garîbe gibi,",
+        "— Pûf! dedi.",
+    ]
+
+
+def test_docx_to_text_skips_header_paragraphs(tmp_path):
+    body = "".join(f"<w:p><w:r><w:t>{t}</w:t></w:r></w:p>" for t in
+                   ["Başlık", "Açıklama satırı", "[s. 1] Sofranın etrafında", "[s. 2] yedi kişi idiler."])
+    xml = f'<w:document xmlns:w="x"><w:body>{body}<w:p/></w:body></w:document>'
+    p = tmp_path / "a.docx"
+    with zipfile.ZipFile(p, "w") as z:
+        z.writestr("word/document.xml", xml)
+    assert docx_to_text(p, "p3-") == "Sofranın etrafında yedi kişi idiler."

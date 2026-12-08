@@ -150,6 +150,10 @@ def raw_to_text(work: Work, raw: Path, data_dir: Path = DATA_DIR) -> str:
         if not wanted:
             raise ValueError(f"{work.eser_id}: kaynak_kimlik'te sayfa aralığı yok (ör. s24-34)")
         return pages_to_text(ocr_pages(raw, wanted, ocr_cache_dir(data_dir, work)))
+    if work.kaynak == "docx":
+        from .docxtext import docx_to_text
+
+        return docx_to_text(raw, work.kaynak_kimlik)
     return raw.read_text(encoding="utf-8")
 
 

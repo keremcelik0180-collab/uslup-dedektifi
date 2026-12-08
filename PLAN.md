@@ -83,6 +83,7 @@ Her özellik için Türkçe açıklama (ne ölçer, edebî karşılığı, sın�
 - **Şişirme kontrolleri:** (a) "edisyon tahmini" deneyi: model kaynağı/yayıncıyı tahmin edebiliyorsa uyarı; (b) şapka/noktalama özellikleri çıkarılmış ablation; (c) yazar başına doğruluk; (d) pasaj düzeyi + yazar düzeyi (oylama) sonuçları ayrı ayrı.
 - **Çıktılar:** makro-F1 (katmanlar arası ortalama ± std ve bootstrap güven aralığı), karışıklık matrisi, model karşılaştırma tablosu, özellik önem grafiği → `reports/`.
 - **Açıklama:** her tahmin için en etkili 3 özellik = (standartlaştırılmış değer × katsayı) katkısı, Türkçe şablonla: *"Ortalama cümle uzunluğu 31 kelime (derlem ortalaması 18) → Servet-i Fünun yönünde güçlü kanıt."*
+- *8 Ara ilk çalıştırma notları:* Yalnız ≥ 2 yazarlı dönemler değerlendirilir (Millî Edebiyat şimdilik tek yazar → dışarıda). Katman başına tek yazar = tek sınıf olduğundan makro-F1 birleştirilmiş tahminlerden, güven aralığı yazar küme bootstrap'ından. Köken sözlüğü katman başına eğitim eserlerinin adaylarından kurulur (`fold_lexicon`). İlk sonuç: LR makro-F1 0,40 [0,31–0,42], taban 0,23; Erken Cumhuriyet ayrılıyor, Tanzimat/Servet-i Fünun ayrılamıyor — Servet-i Fünun'da 2 yazar, biri 9 pasaj. Darboğaz model değil veri. Grafikler ve "edisyon tahmini" deneyi henüz yok.
 - **Bitti:** `python -m uslup.evaluate` tek komutla tüm tablo/grafikleri yeniden üretiyor; sızıntı testleri yeşil; sonuçlar rastgele tohumla tekrarlanabilir.
 
 ### Aşama 4 — Dışa aktarma + TS eşdeğerliği (26–29 Ara)
