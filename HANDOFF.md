@@ -63,7 +63,7 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 - **Son sonuç** (10 eser, köken sözlüğü sürüm 2 / 782 girdi; yazar başına ≤ 60 pasaj, tohum 2027): LR makro-F1 0,401
   [%95 GA 0,342–0,437], çoğunluk tabanı 0,232, noktalamasız LR 0,448, ağaç 0,372, karakter n-gram 0,338.
   Erken Cumhuriyet %82–87 doğru; Tanzimat/Servet-i Fünun ayrılamıyor (veri yetersiz).
-- **Testler:** pytest 148 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Testler:** pytest 151 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
@@ -85,7 +85,10 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   Render için pymupdf (`pdftoppm` yok; Read aracı PDF açamıyor).
 - Köken sözlüğü sürüm 2 (8 Ara): adaylar 10 eserlik derlemden yeniden üretildi (1.468 aday → 782 girdi). Dondurmadan
   önce yeni eser gelirse yine `lexicon adaylar → getir → kur → features anlik`.
-- **Faz B eksikleri:** grafikler, edisyon tahmini deneyi, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
+- **Edisyon tahmini yapıldı** (`edition.py`, raporda ayrı bölüm): dönem artığıyla Can duyarlılığı 0,17, yazar
+  oylaması 3/5 = çoğunluk tabanı → YKY/Can için uyarı yok. Zayıf test (2 Can yazarı, 24 pasaj); YZ çevrimyazısı,
+  Anadolu Üniv., Ötüken tek yazarlı → sınanamıyor.
+- **Faz B eksikleri:** grafikler, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
   (YZ çevrimyazısı çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca; tavan 30/60/sınırsız), "eski/yeni" iki sınıflı
   analiz, tahmin başına en etkili 3 özellik açıklaması.
 - **Edisyon karışması riski:** Erken Cumhuriyet'in tamamı YKY; Servet-i Fünun'un ana metni YZ çevrimyazısı (şapkalı,
@@ -134,6 +137,6 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
    kitap gönderirse önce onları işle (Faz A önceliklidir; dondurma 20 Ara).
 2. (bitti) Mai ve Siyah kontrolü ve köken sözlüğü sürüm 2.
 3. Mai ve Siyah 3. kısım gelirse aynı §4 kontrolü.
-4. Faz B (PLAN.md): edisyon tahmini deneyi → yazım ablation'ı → duyarlılık analizleri → eski/yeni iki sınıflı analiz →
+4. Faz B (PLAN.md): (edisyon tahmini bitti) yazım ablation'ı → duyarlılık analizleri → eski/yeni iki sınıflı analiz →
    grafikler (grafik kodundan önce `dataviz` becerisini oku) → tahmin açıklaması. Hepsi `evaluate` tek komutuyla.
 5. 20 Ara: derlem dondurma (`git tag derlem-v1`), ardından Faz C (model JSON + TS tahmini), D (web), E (rapor).

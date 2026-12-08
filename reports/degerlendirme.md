@@ -72,3 +72,38 @@ Bölme: yazar dışarıda (leave-one-author-out), 8 katman. Yazar başına en ç
 | fw_de_da | 0.193 | -0.286 | 0.093 | 0.286 |
 | fw_su | -0.246 | 0.283 | -0.037 | 0.283 |
 | fw_bile | 0.150 | -0.264 | 0.115 | 0.264 |
+
+## Şişirme kontrolü — edisyon tahmini (Faz B-3)
+
+Aynı 55 özellikle, yazar dışarıda, pasajın **edisyon grubu** tahmin edildi (`uslup/edition.py`). `ham`: özellikler olduğu gibi (dönemle karışık). `donem_artigi`: her özellikten pasajın döneminin eğitim ortalaması çıkarıldı; burada şansın belirgin üstü = dönemden bağımsız edisyon izi = **uyarı**.
+
+Edisyon × dönem (pasaj sayısı, değerlendirmedeki pasajlar):
+
+| edisyon | Erken Cumhuriyet | Servet-i Fünun | Tanzimat |
+|---|---|---|---|
+| Anadolu Üniv. | 0 | 0 | 60 |
+| Can | 0 | 9 | 15 |
+| YKY | 180 | 0 | 0 |
+| YZ çevrimyazısı | 0 | 60 | 0 |
+| Ötüken | 0 | 0 | 13 |
+
+**Sınanamayan gruplar** (yazar dışarıda doğrulama için en az 2 yazar gerekli): Anadolu Üniv.: 1 yazar; YZ çevrimyazısı: 1 yazar; Ötüken: 1 yazar
+
+| varyant | makro_f1 | dogruluk | duyarlilik_Can | duyarlilik_YKY | yazar_oylama_dogru |
+|---|---|---|---|---|---|
+| cogunluk | 0.469 | 0.882 | 0.000 | 1.000 | 3/5 |
+| ham | 0.674 | 0.848 | 0.500 | 0.894 | 4/5 |
+| donem_artigi | 0.617 | 0.902 | 0.167 | 1.000 | 3/5 |
+
+| varyant | yazar | dönem | gercek | oy | pasaj_dogrulugu | pasaj |
+|---|---|---|---|---|---|---|
+| ham | Mehmet Rauf | Servet-i Fünun | Can | YKY | 0.000 | 9 |
+| ham | Memduh Şevket Esendal | Erken Cumhuriyet | YKY | YKY | 0.967 | 60 |
+| ham | Recaizade Mahmut Ekrem | Tanzimat | Can | Can | 0.800 | 15 |
+| ham | Sabahattin Ali | Erken Cumhuriyet | YKY | YKY | 0.817 | 60 |
+| ham | Sait Faik Abasıyanık | Erken Cumhuriyet | YKY | YKY | 0.900 | 60 |
+| donem_artigi | Mehmet Rauf | Servet-i Fünun | Can | YKY | 0.000 | 9 |
+| donem_artigi | Memduh Şevket Esendal | Erken Cumhuriyet | YKY | YKY | 1.000 | 60 |
+| donem_artigi | Recaizade Mahmut Ekrem | Tanzimat | Can | YKY | 0.267 | 15 |
+| donem_artigi | Sabahattin Ali | Erken Cumhuriyet | YKY | YKY | 1.000 | 60 |
+| donem_artigi | Sait Faik Abasıyanık | Erken Cumhuriyet | YKY | YKY | 1.000 | 60 |

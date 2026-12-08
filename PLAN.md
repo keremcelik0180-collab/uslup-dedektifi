@@ -86,7 +86,10 @@ Analizler **şimdi** sabitleniyor (sonuçlara bakıp seçilmesin diye):
 3. **Şişirme kontrolleri:**
    - Noktalama ablation'ı (var) · izafet/şapka gibi **yazım geleneğine bağlı** özellikler çıkarılmış ablation.
    - **Edisyon tahmini:** aynı özelliklerle *kaynak türünü* (yayınevi PDF'i / OCR / YZ çevrimyazısı) tahmin
-     etmeye çalış; dönemden bağımsız yüksek başarı = uyarı.
+     etmeye çalış; dönemden bağımsız yüksek başarı = uyarı. ✅ (8 Ara, `uslup/edition.py`) Uygulama: yazar
+     dışarıda; yalnız ≥ 2 yazarlı edisyon grupları (şu an YKY 3, Can 2); `ham` ve `donem_artigi` (dönem
+     ortalaması test yazarı hariç tüm yazarlardan çıkarılır); sabit LR C=1. Çoğunluk tabanı, sınıf başına
+     duyarlılık ve yazar oylaması sütunları ilk çalıştırmadan sonra eklendi (gruplar çok dengesiz olduğu için).
    - **Duyarlılık:** YZ çevrimyazısı (Mai ve Siyah) çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca;
      yazar başına tavan 30 / 60 / sınırsız.
    - Felâtun Bey'in iki yayınevi baskısı (Ötüken / Can) aynı sayfalar: özellik farkı = saf edisyon etkisi.
@@ -178,4 +181,5 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Mai ve Siyah: kullanıcı Claude Opus 5.5 ile çevrimyazı yaptırdı; §4 protokolü |
 | 8 Ara | Değerlendirme yalnız ≥ 2 yazarlı dönemler; derlem 20 Ara'da dondurulur |
 | 8 Ara | Mai ve Siyah 1 (Opus 5.5) §4 kontrolünü geçti (%0,55). Mai ve Siyah 2 (Sonnet 5.5) geçemedi (%1,7) ama **kullanıcı %1 kuralını bu eser için kaldırdı** → derlemde; sınırlılık + duyarlılık analizi. `works.csv`'ye genel amaçlı `dışla` sütunu eklendi (şu an boş) |
+| 8 Ara | Edisyon tahmini: dönem artığıyla Can baskısı tanınamıyor (duyarlılık 0,17; yazar oylaması 3/5 = çoğunluk tabanı) → YKY/Can için dönemden bağımsız edisyon izi yok. YZ çevrimyazısı (tek yazar) bu deneyle sınanamıyor → duyarlılık analizi ve şapka/izafet ablation'ı şart |
 | 8 Ara | Köken sözlüğü adayları güncel derlemin 9 eserinden yeniden üretildi (dondurmadan önce, sonuçlara bakılmadan; sözlük sürüm notu) |

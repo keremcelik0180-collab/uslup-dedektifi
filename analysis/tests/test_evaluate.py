@@ -48,3 +48,38 @@ def test_load_dataset_caps_authors_and_drops_single_author_periods(tmp_path):
     assert ds.excluded == ["R: yalnız 1 yazar (en az 2 gerekli)"]
     # aynı tohum → aynı örnek
     assert ds.df["pasaj_id"].tolist() == load_dataset(tmp_path, cap=4, seed=1).df["pasaj_id"].tolist()
+
+
+# --- edisyon tahmini (Faz B-3) ---
+
+def test_edition_group_mapping():
+    from uslup.edition import edition_group
+    assert edition_group("pdf", "Yapı Kredi Yayınları 2023") == "YKY"
+    assert edition_group("pdf", "Can Yayınları 2019 (Can Miras)") == "Can"
+    assert edition_group("docx", "Can Yayınları") == "YZ çevrimyazısı"
+    assert edition_group("pdf_ocr", "Kültür Bakanlığı") == "OCR tarama"
+    assert edition_group("pdf", "Bilinmeyen Yayınevi") == "diğer yayınevi"
+
+
+def test_period_residuals_use_training_means_only():
+    from uslup.edition import period_residuals
+    train = pd.DataFrame({"dönem": ["A", "A", "B"], "f": [1.0, 3.0, 10.0]})
+    test = pd.DataFrame({"dönem": ["A", "B"], "f": [100.0, 100.0]})
+    rtr, rte = period_residuals(train, test, ["f"])
+    assert rtr["f"].tolist() == [-1.0, 1.0, 0.0]
+    assert rte["f"].tolist() == [98.0, 90.0]  # test değerleri ortalamaya karışmaz
+    with pytest.raises(ValueError):
+        period_residuals(train, pd.DataFrame({"dönem": ["C"], "f": [1.0]}), ["f"])
+    pool = pd.DataFrame({"dönem": ["A", "B", "B"], "f": [0.0, 4.0, 6.0]})
+    _, rte = period_residuals(train.iloc[:2], test, ["f"], pool=pool)  # B eğitimde yok ama havuzda var
+    assert rte["f"].tolist() == [100.0, 95.0]
+
+
+def test_edition_summary_has_majority_baseline_and_minority_recall():
+    from uslup.edition import summarize_edition
+    p = pd.DataFrame({"varyant": ["ham"] * 4, "yazar": ["a", "a", "b", "c"], "dönem": ["X"] * 4,
+                      "gercek": ["K", "K", "K", "M"], "tahmin": ["K", "K", "K", "K"], "pasaj_id": list("1234")})
+    ozet, yazar = summarize_edition(p)
+    assert ozet["varyant"].tolist() == ["cogunluk", "ham"]
+    assert ozet.loc[1, "duyarlilik_M"] == 0.0 and ozet.loc[1, "yazar_oylama_dogru"] == "2/3"
+    assert set(yazar["varyant"]) == {"ham"}

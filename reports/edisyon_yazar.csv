@@ -1,0 +1,11 @@
+varyant,yazar,dönem,gercek,oy,pasaj_dogrulugu,pasaj
+ham,Mehmet Rauf,Servet-i Fünun,Can,YKY,0.0000,9
+ham,Memduh Şevket Esendal,Erken Cumhuriyet,YKY,YKY,0.9667,60
+ham,Recaizade Mahmut Ekrem,Tanzimat,Can,Can,0.8000,15
+ham,Sabahattin Ali,Erken Cumhuriyet,YKY,YKY,0.8167,60
+ham,Sait Faik Abasıyanık,Erken Cumhuriyet,YKY,YKY,0.9000,60
+donem_artigi,Mehmet Rauf,Servet-i Fünun,Can,YKY,0.0000,9
+donem_artigi,Memduh Şevket Esendal,Erken Cumhuriyet,YKY,YKY,1.0000,60
+donem_artigi,Recaizade Mahmut Ekrem,Tanzimat,Can,YKY,0.2667,15
+donem_artigi,Sabahattin Ali,Erken Cumhuriyet,YKY,YKY,1.0000,60
+donem_artigi,Sait Faik Abasıyanık,Erken Cumhuriyet,YKY,YKY,1.0000,60

@@ -232,7 +232,7 @@ def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
 
 
 def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: pd.DataFrame,
-                  args: argparse.Namespace) -> Path:
+                  args: argparse.Namespace, edition: dict | None = None) -> Path:
     REPORTS.mkdir(exist_ok=True)
     labels = sorted(pred["gercek"].unique())
     pred.to_csv(REPORTS / "degerlendirme_tahminler.csv", index=False, encoding="utf-8", lineterminator="\n")
@@ -272,9 +272,38 @@ def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: 
         "## En etkili 12 özellik (tüm veride LR, standartlaştırılmış katsayı; yorum içindir, skor değildir)", "",
         md(coef.head(12).reset_index().rename(columns={"index": "özellik"})), "",
     ]
+    if edition is not None:
+        lines += _edition_section(edition, md)
     out = REPORTS / "degerlendirme.md"
     out.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return out
+
+
+def _edition_section(ed: dict, md) -> list[str]:
+    for name in ("ozet", "yazar"):
+        ed[name].to_csv(REPORTS / f"edisyon_{name}.csv", index=False, encoding="utf-8", lineterminator="\n",
+                        float_format="%.4f")
+    return [
+        "## Şişirme kontrolü — edisyon tahmini (Faz B-3)", "",
+        "Aynı 55 özellikle, yazar dışarıda, pasajın **edisyon grubu** tahmin edildi (`uslup/edition.py`). "
+        "`ham`: özellikler olduğu gibi (dönemle karışık). `donem_artigi`: her özellikten pasajın döneminin eğitim "
+        "ortalaması çıkarıldı; burada şansın belirgin üstü = dönemden bağımsız edisyon izi = **uyarı**.", "",
+        "Edisyon × dönem (pasaj sayısı, değerlendirmedeki pasajlar):", "", md(ed["capraz"].reset_index()), "",
+        "**Sınanamayan gruplar** (yazar dışarıda doğrulama için en az 2 yazar gerekli): "
+        + ("; ".join(ed["atlanan"]) or "yok"), "",
+        md(ed["ozet"]), "", md(ed["yazar"]), "",
+    ]
+
+
+def run_edition_check(ds: Dataset) -> dict:
+    from .edition import edition_group, run_edition, summarize_edition
+
+    works = pd.read_csv(DATA_DIR / "works.csv", dtype=str, keep_default_na=False)
+    ed_map = {r.eser_id: edition_group(r.kaynak, r.edisyon) for r in works.itertuples()}
+    cross = pd.crosstab(ds.df["eser_id"].map(ed_map).rename("edisyon"), ds.df["dönem"])
+    pred, skipped = run_edition(ds.df, works)
+    ozet, yazar = summarize_edition(pred)
+    return {"capraz": cross, "atlanan": skipped, "ozet": ozet, "yazar": yazar}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -290,8 +319,13 @@ def main(argv: list[str] | None = None) -> int:
         pred = run_folds(ds, args.tohum)
     summary = summarize(pred, args.bootstrap, args.tohum)
     coef = final_coefficients(ds, args.tohum)
-    out = write_reports(ds, pred, summary, coef, args)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", ConvergenceWarning)
+        edition = run_edition_check(ds)
+    out = write_reports(ds, pred, summary, coef, args, edition)
     print(summary.drop(columns=["açıklama"]).to_string(index=False, float_format=lambda v: f"{v:.3f}"))
+    print("edisyon tahmini:")
+    print(edition["ozet"].to_string(index=False, float_format=lambda v: f"{v:.3f}"))
     print(f"rapor -> {out.relative_to(REPO_ROOT)}")
     return 0
 
