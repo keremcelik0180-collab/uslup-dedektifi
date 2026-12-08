@@ -30,48 +30,48 @@ Bölme: yazar dışarıda (leave-one-author-out), 8 katman. Yazar başına en ç
 | model | makro_f1 | f1_alt_%95 | f1_ust_%95 | dogruluk | yazar_dogrulugu_ort | yazar_dogrulugu_std | yazar_oylama_dogru |
 |---|---|---|---|---|---|---|---|
 | cogunluk | 0.211 | 0.182 | 0.231 | 0.464 | 0.375 | 0.518 | 3/8 |
-| lr | 0.388 | 0.283 | 0.503 | 0.492 | 0.427 | 0.351 | 4/8 |
-| lr_noktalamasiz | 0.359 | 0.266 | 0.465 | 0.464 | 0.404 | 0.332 | 3/8 |
-| agac | 0.526 | 0.482 | 0.547 | 0.621 | 0.523 | 0.361 | 5/8 |
-| karakter | 0.307 | 0.236 | 0.398 | 0.466 | 0.452 | 0.400 | 4/8 |
+| lr | 0.416 | 0.334 | 0.501 | 0.521 | 0.448 | 0.341 | 4/8 |
+| lr_noktalamasiz | 0.403 | 0.348 | 0.473 | 0.500 | 0.433 | 0.314 | 3/8 |
+| agac | 0.494 | 0.397 | 0.586 | 0.557 | 0.517 | 0.291 | 6/8 |
+| karakter | 0.349 | 0.240 | 0.467 | 0.492 | 0.466 | 0.391 | 4/8 |
 
 ## Karışıklık matrisi — `lr`
 
 |  | Erken Cumhuriyet | Servet-i Fünun | Tanzimat |
 |---|---|---|---|
-| gerçek: Erken Cumhuriyet | 145 | 19 | 16 |
-| gerçek: Servet-i Fünun | 48 | 38 | 34 |
-| gerçek: Tanzimat | 53 | 27 | 8 |
+| gerçek: Erken Cumhuriyet | 147 | 22 | 11 |
+| gerçek: Servet-i Fünun | 44 | 47 | 29 |
+| gerçek: Tanzimat | 55 | 25 | 8 |
 
 ## Yazar başına — `lr`
 
 | yazar | gercek | oy | dogru | pasaj_dogrulugu | pasaj |
 |---|---|---|---|---|---|
-| Ahmet Mithat | Tanzimat | Erken Cumhuriyet | False | 0.231 | 13 |
-| Halit Ziya Uşaklıgil | Servet-i Fünun | Servet-i Fünun | True | 0.467 | 60 |
-| Mehmet Rauf | Servet-i Fünun | Erken Cumhuriyet | False | 0.167 | 60 |
+| Ahmet Mithat | Tanzimat | Erken Cumhuriyet | False | 0.154 | 13 |
+| Halit Ziya Uşaklıgil | Servet-i Fünun | Servet-i Fünun | True | 0.483 | 60 |
+| Mehmet Rauf | Servet-i Fünun | Erken Cumhuriyet | False | 0.300 | 60 |
 | Memduh Şevket Esendal | Erken Cumhuriyet | Erken Cumhuriyet | True | 0.950 | 60 |
 | Nabizade Nazım | Tanzimat | Erken Cumhuriyet | False | 0.067 | 60 |
-| Recaizade Mahmut Ekrem | Tanzimat | Servet-i Fünun | False | 0.067 | 15 |
-| Sabahattin Ali | Erken Cumhuriyet | Erken Cumhuriyet | True | 0.600 | 60 |
+| Recaizade Mahmut Ekrem | Tanzimat | Servet-i Fünun | False | 0.133 | 15 |
+| Sabahattin Ali | Erken Cumhuriyet | Erken Cumhuriyet | True | 0.633 | 60 |
 | Sait Faik Abasıyanık | Erken Cumhuriyet | Erken Cumhuriyet | True | 0.867 | 60 |
 
 ## En etkili 12 özellik (tüm veride LR, standartlaştırılmış katsayı; yorum içindir, skor değildir)
 
 | özellik | Erken Cumhuriyet | Servet-i Fünun | Tanzimat | en_buyuk_mutlak |
 |---|---|---|---|---|
-| p_virgul | 0.136 | 0.188 | -0.324 | 0.324 |
-| ek_mekte | -0.125 | -0.136 | 0.261 | 0.261 |
-| ek_izafet | -0.255 | 0.237 | 0.018 | 0.255 |
-| fw_idi | -0.189 | -0.053 | 0.241 | 0.241 |
-| p_noktali_virgul | -0.128 | 0.225 | -0.097 | 0.225 |
-| koken_ar_fa | -0.215 | 0.108 | 0.107 | 0.215 |
-| cumle_uzunlugu | -0.204 | 0.070 | 0.134 | 0.204 |
-| fw_dahi | -0.061 | -0.109 | 0.170 | 0.170 |
-| fw_icin | -0.095 | 0.161 | -0.065 | 0.161 |
-| fw_o | -0.044 | 0.149 | -0.105 | 0.149 |
-| fw_ve | 0.089 | -0.137 | 0.048 | 0.137 |
-| fw_de_da | 0.098 | -0.132 | 0.034 | 0.132 |
+| p_virgul | 0.143 | 0.182 | -0.325 | 0.325 |
+| fw_idi | -0.189 | -0.072 | 0.261 | 0.261 |
+| ek_mekte | -0.120 | -0.137 | 0.257 | 0.257 |
+| p_noktali_virgul | -0.134 | 0.245 | -0.111 | 0.245 |
+| ek_izafet | -0.244 | 0.209 | 0.035 | 0.244 |
+| koken_ar_fa | -0.215 | 0.110 | 0.105 | 0.215 |
+| cumle_uzunlugu | -0.209 | 0.059 | 0.150 | 0.209 |
+| fw_icin | -0.114 | 0.192 | -0.078 | 0.192 |
+| fw_dahi | -0.063 | -0.106 | 0.168 | 0.168 |
+| fw_o | -0.049 | 0.158 | -0.109 | 0.158 |
+| fw_ki | -0.133 | 0.054 | 0.078 | 0.133 |
+| p_tirnak | -0.092 | 0.120 | -0.029 | 0.120 |
 
 ## Şişirme kontrolü — edisyon tahmini (Faz B-3)
 

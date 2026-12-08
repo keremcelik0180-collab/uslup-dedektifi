@@ -13,7 +13,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | Tanzimat | Ahmet Mithat | Felâtun Bey ile Râkım Efendi (Ötüken, ilk bölüm, ~2.300 kelime) | ⚠️ kısa |
 | Tanzimat | Recaizade Mahmut Ekrem | Araba Sevdası (Can, açıklamalı orijinal, 10 sayfa) | ⚠️ kısa |
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv., tam metin) | ✅ |
-| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–2. kısım (YZ çevrimyazısı, s. 1–279) | ✅ 2. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
+| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım (YZ çevrimyazısı, s. 1–416) | ✅ tam roman; 2. ve 3. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin, ~68.700 kelime) | ✅ |
 | Servet-i Fünun | — | **3. yazar yok** | ❌ en acil |
 | Millî Edebiyat | Ahmet Hikmet | Çağlayanlar (KTB 1987, OCR) | ✅ tek yazar → değerlendirme dışı |
@@ -25,7 +25,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 
 | # | Ne | Neden | Alternatif |
 |---|---|---|---|
-| 1 | **Mai ve Siyah 3. kısım** (küçük parçalar, yüksek çözünürlük) | Halit Ziya'yı güçlendirir; 2. kısım %1,7 hatalıydı | — |
+| 1 | ~~Mai ve Siyah 3. kısım~~ | ✅ geldi (8 Ara) | — |
 | 2 | **Servet-i Fünun 3. yazar:** Safvet Ziya — *Salon Köşelerinde* | Dönem değerlendirmesi 2 yazarla çok kırılgan | Ahmet Hikmet — *Haristan ve Gülistan* (1901) |
 | 3 | ~~Eylül'den daha fazla sayfa~~ | ✅ TDK baskısı geldi (8 Ara) | — |
 | 4 | **Felâtun Bey** ve **Araba Sevdası**'ndan orta/son sayfalar | Tanzimat yazarlarının ikisi çok kısa | Ahmet Mithat — *Hasan Mellah*, *Henüz On Yedi Yaşında* |
@@ -62,6 +62,8 @@ Kontrol sonuçları:
 - Mai ve Siyah 2. kısım (Claude Sonnet 5.5) — s. 149, 171, 222, 234, 278 → 834 kelimede 14 hata (%1,7) → kural dışı kaldı ama **kullanıcı kararıyla derlemde** (raporda sınırlılık).
   Metinde 434 `[?]` ve 1 `[okunamadı]` işareti var. Hatalar bunların çevresinde yoğun ama işaretsiz hata da var
   (ör. s. 171 "yer bilmek" yerine "verebilmek", "sonra Gautier'ler" yerine "sonra gelenleri").
+- Mai ve Siyah 3. kısım (Opus 5.5) — s. 289, 323, 362, 374, 411 → 787 kelimede 13 hata (%1,7) → kullanıcı kararıyla
+  derlemde. s. 417–418 el yazısı ve silik; çevirmen okuyamadı, alınmadı.
   Yeniden denenecekse: sayfaları tek tek ve yüksek çözünürlükte vermek, emin olunamayan kelimeyi tahmin etmeden işaretlemek.
 
 ## 5. Kullanılamayanlar (kayıt için)

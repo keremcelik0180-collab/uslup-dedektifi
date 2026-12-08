@@ -58,13 +58,12 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   55 özellik + yazılı spesifikasyon + Python/TS eşdeğerliği; TDK köken sözlüğü (gövde turu dahil, 0 atlanan);
   değerlendirme ilk sürümü + sızıntı testleri.
 - **Derlem (10 eser, 1.778 pasaj; 8 Ara akşamı Mai ve Siyah 2 eklendi):** Tanzimat 3 yazar (Ahmet Mithat, Recaizade — ikisi çok kısa; Nabizade Nazım),
-  Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–2. kısım; Mehmet Rauf — Eylül TDK tam metin), Millî Edebiyat 1 (Ahmet Hikmet →
+  Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–3. kısım; Mehmet Rauf — Eylül TDK tam metin), Millî Edebiyat 1 (Ahmet Hikmet →
   değerlendirme dışı), Erken Cumhuriyet 3 (hepsi YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telif nedeniyle dışarıda.
-- **Son sonuç** (10 eser, 2.258 pasaj, Eylül TDK tam metin; köken sözlüğü sürüm 3 / 755 girdi; yazar başına ≤ 60
-  pasaj, tohum 2027): LR makro-F1 0,388 [%95 GA 0,283–0,503], çoğunluk 0,211, noktalamasız LR 0,359, ağaç 0,526
-  [0,482–0,547], karakter 0,307. Halit Ziya artık doğru (oy), Mehmet Rauf Erken Cumhuriyet'e gidiyor (sade dil),
-  Tanzimat çöküyor (Nabizade %7). Ana model önceden LR olarak belirlendi; ağacın yüksekliği seçim gerekçesi değil.
-  Erken Cumhuriyet %82–87 doğru; Tanzimat/Servet-i Fünun ayrılamıyor (veri yetersiz).
+- **Son sonuç** (11 eser, 2.484 pasaj: Mai ve Siyah 1–3 tam roman, Eylül TDK tam metin; köken sözlüğü sürüm 4 /
+  770 girdi; yazar başına ≤ 60 pasaj, tohum 2027): LR makro-F1 0,416 [%95 GA 0,334–0,501], çoğunluk 0,211,
+  noktalamasız LR 0,403, ağaç 0,494, karakter 0,349. Halit Ziya doğru (oy), Mehmet Rauf Erken Cumhuriyet'e gidiyor
+  (sade dil), Tanzimat çöküyor (Nabizade %7). Ana model önceden LR olarak belirlendi.
 - **Testler:** pytest 154 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
@@ -139,7 +138,7 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 1. **Kullanıcıya sor / onayla:** son mesajda "Faz B ile devam edeyim mi?" soruldu, cevap gelmedi. Kullanıcı
    kitap gönderirse önce onları işle (Faz A önceliklidir; dondurma 20 Ara).
 2. (bitti) Mai ve Siyah kontrolü ve köken sözlüğü sürüm 2.
-3. Mai ve Siyah 3. kısım gelirse aynı §4 kontrolü.
+3. (bitti) Mai ve Siyah 3. kısım (%1,7, kullanıcı kararıyla derlemde; s. 417–418 alınmadı).
 4. Faz B (PLAN.md): (edisyon tahmini bitti) yazım ablation'ı → duyarlılık analizleri → eski/yeni iki sınıflı analiz →
    grafikler (grafik kodundan önce `dataviz` becerisini oku) → tahmin açıklaması. Hepsi `evaluate` tek komutuyla.
 5. 20 Ara: derlem dondurma (`git tag derlem-v1`), ardından Faz C (model JSON + TS tahmini), D (web), E (rapor).
