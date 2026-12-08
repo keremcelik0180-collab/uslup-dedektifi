@@ -83,3 +83,10 @@ def test_edition_summary_has_majority_baseline_and_minority_recall():
     assert ozet["varyant"].tolist() == ["cogunluk", "ham"]
     assert ozet.loc[1, "duyarlilik_M"] == 0.0 and ozet.loc[1, "yazar_oylama_dogru"] == "2/3"
     assert set(yazar["varyant"]) == {"ham"}
+
+
+def test_edition_summary_empty_when_nothing_testable():
+    from uslup.edition import edition_group, summarize_edition
+    ozet, yazar = summarize_edition(pd.DataFrame())
+    assert ozet.empty and yazar.empty
+    assert edition_group("pdf", "Türk Dil Kurumu 2024 (e-kitap)") == "TDK"

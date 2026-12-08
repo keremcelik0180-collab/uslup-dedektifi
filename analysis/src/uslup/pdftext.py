@@ -4,7 +4,7 @@ pypdf her sayfayı satır satır verir; bu modül yalnız bu satırlarla çalı�
 test edilebilir. Uygulanan kurallar, sırasıyla:
 
 1. Sayfa başlığı: ilk satır yalnız sayfa numarasıysa ya da "•" ile numara içeriyorsa atılır
-   ("28 • AHMED MIDHAT EFENDI", "FELÂTUN BEY ILE RÂKIM EFENDI • 33", "26"); YKY düzeninde numara +
+   ("28 • AHMED MIDHAT EFENDI", "FELÂTUN BEY ILE RÂKIM EFENDI • 33", "26"; TDK: "18 | Eylül"); YKY düzeninde numara +
    kısa başlık ("134 Otlakçı", "Düğün Dönüşü 135"). Ardından gelen kısa, noktalamasız hikâye adı da atılır.
 2. Bölüm başlığı: tamamı büyük harf kısa satırlar (≤ 6 kelime) atılır ("BİRİNCİ BÂB"). Böyle bir
    başlık sayfanın ilk 5 satırı içindeyse, ondan önceki kısa satırlar da (kitap adı, alt başlık) atılır.
@@ -24,7 +24,7 @@ import statistics
 
 # OCR'lı baskılarda sayfa numarasındaki rakamlar harf olarak okunabilir: "lO" (10), "1 O" (10).
 _PAGE_NUM = re.compile(r"^\s*(?:\d{1,4}|[lIı1]\s?[\dO]|\d\s?O)\s*$")
-_RUNNING_HEAD = re.compile(r"(^\s*\d{1,4}\s*•)|(•\s*\d{1,4}\s*$)")
+_RUNNING_HEAD = re.compile(r"(^\s*\d{1,4}\s*[•|])|([•|]\s*\d{1,4}\s*$)")  # TDK: "18 | Eylül", "Mehmet Rauf | 19"
 # YKY düzeni: "134 Otlakçı", "1 O Otlakçı", "Düğün Dönüşü 135" — numara + kısa, noktalamasız başlık.
 _SIDE_HEAD = re.compile(
     r"^\s*\d(?:\s?[\dO]){0,2}\s+[^\W\d_][^.!?…:;,\"“”]{0,38}$|^\s*[^\W\d_][^.!?…:;,\"“”]{0,38}\s\d{1,3}\s*$"
@@ -32,12 +32,12 @@ _SIDE_HEAD = re.compile(
 # Harfleri aralıklı dizilmiş büyük harf başlık, yanında sayfa no olabilir: "6 Ç A L I K U Ş U".
 _SPACED_CAPS_HEAD = re.compile(r"^\s*(?:\d{1,4}\s+)?(?:[^\W\d_a-zçğıöşüâîû]\s+){3,}[^\W\d_a-zçğıöşüâîû](?:\s+\d{1,4})?\s*$")
 _SOFT_HYPHEN = "­"
-# Harfe ya da noktalamaya yapışık 1–3 haneli sayı. Noktalamadan önce rakam varsa ("19.00") dipnot değildir.
+# Harfe ya da noktalamaya yapışık 1–4 haneli sayı (TDK baskısında dipnotlar 3.500'ü aşar). Noktalamadan önce rakam varsa ("19.00") dipnot değildir.
 _MARKER = re.compile(
-    r"(?:(?<=[^\W\d_])|(?<=[.,;:!?’'”\")\]…])(?<!\d[.,;:!?’'”\")\]…]))(\d{1,3})(?=[\s\-.,;:!?’'”\")…]|$)"
+    r"(?:(?<=[^\W\d_])|(?<=[.,;:!?’'”\")\]…])(?<!\d[.,;:!?’'”\")\]…]))(\d{1,4})(?=[\s\-.,;:!?’'”\")…]|$)"
 )
 _BRACKET_MARKER = re.compile(r"\[(\d{1,3})\]")
-_FOOTNOTE_START = re.compile(r"^\s*(\d{1,3})[.\s­]")
+_FOOTNOTE_START = re.compile(r"^\s*(\d{1,4})[.\s­]")
 _IZAFET_TAIL = re.compile(r"^(y?[ıiuü])\b")
 _TERMINAL = ("." , "!", "?", "…", ":", "\"", "”", "»")
 _UPPER_LETTERS = re.compile(r"[^\W\d_]")

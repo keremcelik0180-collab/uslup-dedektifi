@@ -199,7 +199,7 @@ def build(candidates: dict[str, list[str]]) -> dict:
         if w in stems and w not in candidates:
             stats["gövde tahmininden"] += 1
     return {
-        "sürüm": 2,  # 2 (8 Ara): adaylar 10 eserlik derlemden (Karabibik, Çağlayanlar, Mai ve Siyah 1-2 dahil)
+        "sürüm": 3,  # 2 (8 Ara): adaylar 10 eserlik derlemden (Mai ve Siyah 1-2 dahil); 3 (8 Ara): Eylül TDK tam metin
         "kaynak": "TDK Güncel Türkçe Sözlük, https://sozluk.gov.tr (madde 'lisan' alanı)",
         "erişim": date.today().isoformat(),
         "yöntem": "Adaylar: her eserin en sık kelimeleri, dönem etiketine bakılmadan (data/koken_adaylar.csv). "

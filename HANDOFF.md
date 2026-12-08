@@ -58,12 +58,14 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   55 özellik + yazılı spesifikasyon + Python/TS eşdeğerliği; TDK köken sözlüğü (gövde turu dahil, 0 atlanan);
   değerlendirme ilk sürümü + sızıntı testleri.
 - **Derlem (10 eser, 1.778 pasaj; 8 Ara akşamı Mai ve Siyah 2 eklendi):** Tanzimat 3 yazar (Ahmet Mithat, Recaizade — ikisi çok kısa; Nabizade Nazım),
-  Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–2. kısım; Mehmet Rauf — 9 pasaj), Millî Edebiyat 1 (Ahmet Hikmet →
+  Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–2. kısım; Mehmet Rauf — Eylül TDK tam metin), Millî Edebiyat 1 (Ahmet Hikmet →
   değerlendirme dışı), Erken Cumhuriyet 3 (hepsi YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telif nedeniyle dışarıda.
-- **Son sonuç** (10 eser, köken sözlüğü sürüm 2 / 782 girdi; yazar başına ≤ 60 pasaj, tohum 2027): LR makro-F1 0,401
-  [%95 GA 0,342–0,437], çoğunluk tabanı 0,232, noktalamasız LR 0,448, ağaç 0,372, karakter n-gram 0,338.
+- **Son sonuç** (10 eser, 2.258 pasaj, Eylül TDK tam metin; köken sözlüğü sürüm 3 / 755 girdi; yazar başına ≤ 60
+  pasaj, tohum 2027): LR makro-F1 0,388 [%95 GA 0,283–0,503], çoğunluk 0,211, noktalamasız LR 0,359, ağaç 0,526
+  [0,482–0,547], karakter 0,307. Halit Ziya artık doğru (oy), Mehmet Rauf Erken Cumhuriyet'e gidiyor (sade dil),
+  Tanzimat çöküyor (Nabizade %7). Ana model önceden LR olarak belirlendi; ağacın yüksekliği seçim gerekçesi değil.
   Erken Cumhuriyet %82–87 doğru; Tanzimat/Servet-i Fünun ayrılamıyor (veri yetersiz).
-- **Testler:** pytest 151 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Testler:** pytest 154 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
@@ -85,7 +87,8 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   Render için pymupdf (`pdftoppm` yok; Read aracı PDF açamıyor).
 - Köken sözlüğü sürüm 2 (8 Ara): adaylar 10 eserlik derlemden yeniden üretildi (1.468 aday → 782 girdi). Dondurmadan
   önce yeni eser gelirse yine `lexicon adaylar → getir → kur → features anlik`.
-- **Edisyon tahmini yapıldı** (`edition.py`, raporda ayrı bölüm): dönem artığıyla Can duyarlılığı 0,17, yazar
+- **Edisyon tahmini artık sınanamıyor:** Eylül Can parçası dışlanınca Can tek yazara indi; rapor "sınanabilir grup
+  yok" diyor. Önceki sonuç (bf67b5a):  (`edition.py`, raporda ayrı bölüm): dönem artığıyla Can duyarlılığı 0,17, yazar
   oylaması 3/5 = çoğunluk tabanı → YKY/Can için uyarı yok. Zayıf test (2 Can yazarı, 24 pasaj); YZ çevrimyazısı,
   Anadolu Üniv., Ötüken tek yazarlı → sınanamıyor.
 - **Faz B eksikleri:** grafikler, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri

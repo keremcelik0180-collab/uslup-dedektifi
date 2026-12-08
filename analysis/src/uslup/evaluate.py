@@ -291,8 +291,8 @@ def _edition_section(ed: dict, md) -> list[str]:
         "Edisyon × dönem (pasaj sayısı, değerlendirmedeki pasajlar):", "", md(ed["capraz"].reset_index()), "",
         "**Sınanamayan gruplar** (yazar dışarıda doğrulama için en az 2 yazar gerekli): "
         + ("; ".join(ed["atlanan"]) or "yok"), "",
-        md(ed["ozet"]), "", md(ed["yazar"]), "",
-    ]
+    ] + ([md(ed["ozet"]), "", md(ed["yazar"]), ""] if not ed["ozet"].empty else
+         ["**Sınanabilir edisyon grubu yok** (en az 2 yazarlı en az 2 grup gerekli); deney bu derlemde yapılamıyor.", ""])
 
 
 def run_edition_check(ds: Dataset) -> dict:
@@ -325,7 +325,8 @@ def main(argv: list[str] | None = None) -> int:
     out = write_reports(ds, pred, summary, coef, args, edition)
     print(summary.drop(columns=["açıklama"]).to_string(index=False, float_format=lambda v: f"{v:.3f}"))
     print("edisyon tahmini:")
-    print(edition["ozet"].to_string(index=False, float_format=lambda v: f"{v:.3f}"))
+    print(edition["ozet"].to_string(index=False, float_format=lambda v: f"{v:.3f}")
+          if not edition["ozet"].empty else "  sınanabilir edisyon grubu yok")
     print(f"rapor -> {out.relative_to(REPO_ROOT)}")
     return 0
 

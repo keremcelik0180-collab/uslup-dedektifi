@@ -14,7 +14,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | Tanzimat | Recaizade Mahmut Ekrem | Araba Sevdası (Can, açıklamalı orijinal, 10 sayfa) | ⚠️ kısa |
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv., tam metin) | ✅ |
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–2. kısım (YZ çevrimyazısı, s. 1–279) | ✅ 2. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
-| Servet-i Fünun | Mehmet Rauf | Eylül (Can, ilk 7 sayfa) | ⚠️ çok kısa |
+| Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin, ~68.700 kelime) | ✅ |
 | Servet-i Fünun | — | **3. yazar yok** | ❌ en acil |
 | Millî Edebiyat | Ahmet Hikmet | Çağlayanlar (KTB 1987, OCR) | ✅ tek yazar → değerlendirme dışı |
 | Millî Edebiyat | Reşat Nuri | Çalıkuşu (Nurgök 1962, OCR, 60 sayfa) | ⏳ 1 Ocak 2027'de kamu malı → dış test |
@@ -27,7 +27,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 |---|---|---|---|
 | 1 | **Mai ve Siyah 3. kısım** (küçük parçalar, yüksek çözünürlük) | Halit Ziya'yı güçlendirir; 2. kısım %1,7 hatalıydı | — |
 | 2 | **Servet-i Fünun 3. yazar:** Safvet Ziya — *Salon Köşelerinde* | Dönem değerlendirmesi 2 yazarla çok kırılgan | Ahmet Hikmet — *Haristan ve Gülistan* (1901) |
-| 3 | **Eylül'den** orta ve son bölümler (30+ sayfa) | Mehmet Rauf'un 9 pasajı var | Mehmet Rauf hikâyeleri |
+| 3 | ~~Eylül'den daha fazla sayfa~~ | ✅ TDK baskısı geldi (8 Ara) | — |
 | 4 | **Felâtun Bey** ve **Araba Sevdası**'ndan orta/son sayfalar | Tanzimat yazarlarının ikisi çok kısa | Ahmet Mithat — *Hasan Mellah*, *Henüz On Yedi Yaşında* |
 | 5 | Tanzimat yeni yazar: Şemsettin Sami — *Taaşşuk-ı Talat ve Fitnat* (Can, açıklamalı orijinal, ISBN 9789750749414) | 4. yazar sonucu sağlamlaştırır | Fatma Aliye — *Muhadarat*; Mizancı Murat — *Turfanda mı Yoksa Turfa mı?* |
 | 6 | Ömer Seyfettin'in **baskı künyesi** (Vikikaynak sayfalarının kaynağı) | Doğrulanırsa Millî Edebiyat 2. yazar olur | Ömer Seyfettin'in orijinal metinli bir baskısı |

@@ -32,7 +32,7 @@ yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; 
 | Tanzimat | Recaizade | Araba Sevdası (parça) | 1.700 | kısa |
 | Tanzimat | Nabizade Nazım | Karabibik | 7.200 | |
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–2. kısım | 47.000 | YZ çevrimyazısı (§4; 2. kısım %1,7 hatalı, kullanıcı kararıyla) |
-| Servet-i Fünun | Mehmet Rauf | Eylül (parça) | 1.500 | çok kısa |
+| Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin) | 68.700 | |
 | Millî Edebiyat | Ahmet Hikmet | Çağlayanlar | 26.000 | tek yazar → değerlendirme dışı |
 | Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver | 105.600 | |
 
@@ -63,7 +63,7 @@ düşürmüyor (iyi işaret: yayınevi noktalaması öğrenilmiyor).
 
 1. **Mai ve Siyah'ın kalan kısımları** → Halit Ziya güçlenir. Gelince: aynı çevrimyazı kontrolü (§4).
 2. **Servet-i Fünun 3. yazar:** Safvet Ziya (*Salon Köşelerinde*) ya da Ahmet Hikmet'in *Haristan ve Gülistan*'ı
-   (o zaman Ahmet Hikmet'in etiketi eser bazında yeniden düşünülür). Mehmet Rauf'un *Eylül*'ünden daha fazla sayfa.
+   (o zaman Ahmet Hikmet'in etiketi eser bazında yeniden düşünülür). ~~Eylül'den daha fazla sayfa~~ ✅ TDK tam metin.
 3. **Tanzimat'ı uzatmak:** Felâtun Bey ve Araba Sevdası'ndan orta/son sayfalar; Taaşşuk-ı Talat ve Fitnat
    (Can, açıklamalı orijinal); ya da yeni yazar (Fatma Aliye, Mizancı Murat).
 4. **Millî Edebiyat:** Ömer Seyfettin'in Vikikaynak metinlerinin hangi baskıdan geldiğini doğrulamak (sayfa
@@ -182,4 +182,5 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Değerlendirme yalnız ≥ 2 yazarlı dönemler; derlem 20 Ara'da dondurulur |
 | 8 Ara | Mai ve Siyah 1 (Opus 5.5) §4 kontrolünü geçti (%0,55). Mai ve Siyah 2 (Sonnet 5.5) geçemedi (%1,7) ama **kullanıcı %1 kuralını bu eser için kaldırdı** → derlemde; sınırlılık + duyarlılık analizi. `works.csv`'ye genel amaçlı `dışla` sütunu eklendi (şu an boş) |
 | 8 Ara | Edisyon tahmini: dönem artığıyla Can baskısı tanınamıyor (duyarlılık 0,17; yazar oylaması 3/5 = çoğunluk tabanı) → YKY/Can için dönemden bağımsız edisyon izi yok. YZ çevrimyazısı (tek yazar) bu deneyle sınanamıyor → duyarlılık analizi ve şapka/izafet ablation'ı şart |
+| 8 Ara | Eylül: TDK 2024 baskısı (1901 ilk baskı esas, müdahalesiz, sözlük dipnotlu) tam metin derleme girdi; Can'ın 7 sayfalık parçası yinelenmesin diye `dışla`. Sonuç: edisyon tahmininde Can tek yazara indi → YKY dışında sınanabilir grup kalmadı. Köken sözlüğü sürüm 3 |
 | 8 Ara | Köken sözlüğü adayları güncel derlemin 9 eserinden yeniden üretildi (dondurmadan önce, sonuçlara bakılmadan; sözlük sürüm notu) |

@@ -31,6 +31,7 @@ PUBLISHERS = (  # edisyon metninde geçen ad → grup (ilk eşleşen)
     ("Can Yayınları", "Can"),
     ("Ötüken", "Ötüken"),
     ("Anadolu Üniversitesi", "Anadolu Üniv."),
+    ("Türk Dil Kurumu", "TDK"),
 )
 VARIANTS = ("ham", "donem_artigi")
 
@@ -102,10 +103,12 @@ def run_edition(df: pd.DataFrame, works: pd.DataFrame) -> tuple[pd.DataFrame, li
 
 
 def summarize_edition(pred: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Varyant başına makro-F1, doğruluk, sınıf başına duyarlılık, yazar oylaması; yazar başına doğruluk ve oy.
+    """Boş tahminde (sınanabilir grup yok) boş tablolar. Varyant başına makro-F1, doğruluk, sınıf başına duyarlılık, yazar oylaması; yazar başına doğruluk ve oy.
 
     Gruplar çok dengesiz olduğundan (YKY pasajları çoğunlukta) makro-F1 tek başına okunmaz: `cogunluk` satırı
     (hep en sık grup) taban çizgisidir; asıl ölçü azınlık grubunun duyarlılığı ve yazar oylamasıdır."""
+    if pred.empty:
+        return pd.DataFrame(), pd.DataFrame()
     labels = sorted(pred["gercek"].unique())
     first = pred[pred["varyant"] == pred["varyant"].iloc[0]]
     majority = first["gercek"].value_counts().idxmax()

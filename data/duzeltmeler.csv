@@ -5,3 +5,4 @@ kuyucakli_yusuf,ocr_bitisik,[A-ZÇĞİÖŞÜ][a-zçğıöşü]?,,"Bölünmüş b
 semaver,regex,"(?<=\w)' (?=[a-zçğıöşü]{1,5}\b)",',"OCR: kesme işaretinden sonra fazladan boşluk (""Lisesi' nde"", ""Alman' dı""); eserde tek tırnak alıntı için kullanılmıyor"
 semaver,ocr_bitisik,[A-ZÇĞİÖŞÜ][a-zçğıöşü]?,,"OCR: Y/A/T harflerinden sonra bölünmüş kelime (""Y orgi"")"
 otlakci,ocr_bitisik,[A-ZÇĞİÖŞÜ][a-zçğıöşü]?,,"OCR: Y/A/T harflerinden sonra bölünmüş kelime (""Ye niköy"", ""Ya lnız"", ""A damın"")"
+eylul_tdk,regex,"(?:\n\n|(?<=[.!?…\""”]) )\d{1,2} (?=[A-ZÇĞİÖŞÜ])",\n\n,"Bölüm numaraları (2–22) metne karışmış (""dedi. 7 Necip bu sefer…""); numara silinir, yerine paragraf sonu. 2026-12-08 kontrol: eserde cümle başında 1–2 haneli sayı başka yerde yok"

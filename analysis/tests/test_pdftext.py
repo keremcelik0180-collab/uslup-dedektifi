@@ -150,6 +150,28 @@ def test_spaced_caps_running_head_removed():
     assert "çalıştıkları" in pages_to_text([page])
 
 
+def test_tdk_pipe_running_head_and_glossary_footnotes():
+    page = ("18 | Eylül\n Genç kadın pencerenin kenarına dayanarak bir iki uzun nefes\n"
+            "aldı, zebun-ı şita12 bir tepe gibi muzlim13 duruyordu, uzun uzun bakarak dinlendi.\n"
+            "12   zebun-ı şita: kış yorgunu\n13   muzlim: karanlık")
+    lines = clean_page(page)
+    assert lines[0].strip().startswith("Genç kadın")
+    assert "şita bir tepe gibi muzlim duruyordu" in " ".join(lines)
+    assert not any("kış yorgunu" in x for x in lines)
+    assert clean_page("Mehmet Rauf | 19\nSatır bir uzun metin burada devam ediyor.")[0].startswith("Satır")
+
+
+def test_four_digit_footnote_markers():
+    page = ("120 | Eylül\nSonra şen havalar geliyordu; Traviata’nın medhali997, Carmen’in marşı, dördüncü\n"
+            "perdenin medhali Necip’i bayıltıyordu; buna mukabil1005 kolay parçalar teâkup ediyordu1006.\n"
+            "Boğaziçi, Mart-Şubat 1316 (1901) yazıldı ve sonra uzun uzun okundu, çok beğenildi.\n"
+            "997    medhal: giriş\n1005    mukabil: karşılık\n1006    teâkup etme: birbirini izleme")
+    text = " ".join(clean_page(page))
+    assert "mukabil kolay parçalar teâkup ediyordu." in text
+    assert "1316 (1901)" in text
+    assert "karşılık" not in text and "giriş" not in text
+
+
 def test_parse_page_spec():
     assert parse_page_spec("s24-26") == [24, 25, 26]
     assert parse_page_spec("s3-4, s9") == [3, 4, 9]
