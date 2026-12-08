@@ -11,7 +11,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | Dönem | Yazar | Derlemdeki metin | Durum |
 |---|---|---|---|
 | Tanzimat | Ahmet Mithat | Felâtun Bey ile Râkım Efendi (Ötüken, ilk bölüm, ~2.300 kelime) | ⚠️ kısa |
-| Tanzimat | Recaizade Mahmut Ekrem | Araba Sevdası (Can, açıklamalı orijinal, 10 sayfa) | ⚠️ kısa; Can baskısı Eylül'de kelime değiştirmiş → güvenilirliği sorgulu |
+| Tanzimat | Recaizade Mahmut Ekrem | Araba Sevdası (Can, açıklamalı orijinal, 10 sayfa) | ⚠️ kısa; Can baskısı Eylül'de kelime değiştirmiş → kullanıcı kararıyla derlemde, raporda sınırlılık |
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv., tam metin) | ✅ |
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım (YZ çevrimyazısı, s. 1–416) | ✅ tam roman; 2. ve 3. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin, ~68.700 kelime) | ✅ |

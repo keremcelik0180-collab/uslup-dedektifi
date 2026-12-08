@@ -92,7 +92,7 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   Anadolu Üniv., Ötüken tek yazarlı → sınanamıyor.
 - **Eylül iki baskı karşılaştırması yapıldı** (raporda bölüm, `reports/edisyon_cift_*.csv`): Can ~%6,5 kelime farklı,
   bir kısmı sadeleştirme ("pederine"→"babasına"). Noktalama baskıya en duyarlı özellik. Tahmin 8/9 pasajda aynı.
-  **Araba Sevdası da Can baskısı** → kullanıcıya soruldu.
+  **Araba Sevdası da Can baskısı** → kullanıcı kararı: derlemde kalır, raporda sınırlılık.
 - **Faz B eksikleri:** grafikler, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
   (YZ çevrimyazısı çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca; tavan 30/60/sınırsız), "eski/yeni" iki sınıflı
   analiz, tahmin başına en etkili 3 özellik açıklaması.
