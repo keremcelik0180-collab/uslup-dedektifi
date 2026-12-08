@@ -161,6 +161,11 @@ def test_tdk_pipe_running_head_and_glossary_footnotes():
     assert clean_page("Mehmet Rauf | 19\nSatır bir uzun metin burada devam ediyor.")[0].startswith("Satır")
 
 
+def test_page_of_total_footer_removed():
+    page = "Bihruz Bey hemen söze karışarak bahçenin her tarafını gezmeye izin var dedi.\nSon\n273/312"
+    assert clean_page(page)[-1].strip() == "Son"
+
+
 def test_four_digit_footnote_markers():
     page = ("120 | Eylül\nSonra şen havalar geliyordu; Traviata’nın medhali997, Carmen’in marşı, dördüncü\n"
             "perdenin medhali Necip’i bayıltıyordu; buna mukabil1005 kolay parçalar teâkup ediyordu1006.\n"

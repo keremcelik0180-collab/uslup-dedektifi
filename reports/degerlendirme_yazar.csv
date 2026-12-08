@@ -1,41 +1,41 @@
 model,yazar,gercek,oy,dogru,pasaj_dogrulugu,pasaj
-agac,Ahmet Mithat,Tanzimat,Tanzimat,True,0.6154,13
-agac,Halit Ziya Uşaklıgil,Servet-i Fünun,Servet-i Fünun,True,0.4167,60
+agac,Ahmet Mithat,Tanzimat,Tanzimat,True,0.8462,13
+agac,Halit Ziya Uşaklıgil,Servet-i Fünun,Servet-i Fünun,True,0.3833,60
 agac,Mehmet Rauf,Servet-i Fünun,Servet-i Fünun,True,0.4667,60
-agac,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.9500,60
-agac,Nabizade Nazım,Tanzimat,Erken Cumhuriyet,False,0.2500,60
-agac,Recaizade Mahmut Ekrem,Tanzimat,Servet-i Fünun,False,0.0667,15
-agac,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,0.5167,60
-agac,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8500,60
+agac,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.5667,60
+agac,Nabizade Nazım,Tanzimat,Tanzimat,True,0.7167,60
+agac,Recaizade Mahmut Ekrem,Tanzimat,Servet-i Fünun,False,0.1667,60
+agac,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8667,60
+agac,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8000,60
 cogunluk,Ahmet Mithat,Tanzimat,Erken Cumhuriyet,False,0.0000,13
 cogunluk,Halit Ziya Uşaklıgil,Servet-i Fünun,Erken Cumhuriyet,False,0.0000,60
 cogunluk,Mehmet Rauf,Servet-i Fünun,Erken Cumhuriyet,False,0.0000,60
-cogunluk,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,1.0000,60
+cogunluk,Memduh Şevket Esendal,Erken Cumhuriyet,Tanzimat,False,0.0000,60
 cogunluk,Nabizade Nazım,Tanzimat,Erken Cumhuriyet,False,0.0000,60
-cogunluk,Recaizade Mahmut Ekrem,Tanzimat,Erken Cumhuriyet,False,0.0000,15
-cogunluk,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,1.0000,60
-cogunluk,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,1.0000,60
-karakter,Ahmet Mithat,Tanzimat,Erken Cumhuriyet,False,0.3077,13
+cogunluk,Recaizade Mahmut Ekrem,Tanzimat,Erken Cumhuriyet,False,0.0000,60
+cogunluk,Sabahattin Ali,Erken Cumhuriyet,Tanzimat,False,0.0000,60
+cogunluk,Sait Faik Abasıyanık,Erken Cumhuriyet,Tanzimat,False,0.0000,60
+karakter,Ahmet Mithat,Tanzimat,Tanzimat,True,0.8462,13
 karakter,Halit Ziya Uşaklıgil,Servet-i Fünun,Tanzimat,False,0.2167,60
 karakter,Mehmet Rauf,Servet-i Fünun,Erken Cumhuriyet,False,0.0000,60
-karakter,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.9167,60
-karakter,Nabizade Nazım,Tanzimat,Erken Cumhuriyet,False,0.0667,60
-karakter,Recaizade Mahmut Ekrem,Tanzimat,Tanzimat,True,0.4000,15
+karakter,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8667,60
+karakter,Nabizade Nazım,Tanzimat,Erken Cumhuriyet,False,0.3333,60
+karakter,Recaizade Mahmut Ekrem,Tanzimat,Erken Cumhuriyet,False,0.3500,60
 karakter,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8500,60
-karakter,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.9667,60
-lr,Ahmet Mithat,Tanzimat,Erken Cumhuriyet,False,0.1538,13
+karakter,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,1.0000,60
+lr,Ahmet Mithat,Tanzimat,Tanzimat,True,0.8462,13
 lr,Halit Ziya Uşaklıgil,Servet-i Fünun,Servet-i Fünun,True,0.4833,60
 lr,Mehmet Rauf,Servet-i Fünun,Erken Cumhuriyet,False,0.3000,60
-lr,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.9500,60
-lr,Nabizade Nazım,Tanzimat,Erken Cumhuriyet,False,0.0667,60
-lr,Recaizade Mahmut Ekrem,Tanzimat,Servet-i Fünun,False,0.1333,15
-lr,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,0.6333,60
-lr,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8667,60
-lr_noktalamasiz,Ahmet Mithat,Tanzimat,Erken Cumhuriyet,False,0.2308,13
-lr_noktalamasiz,Halit Ziya Uşaklıgil,Servet-i Fünun,Tanzimat,False,0.4333,60
-lr_noktalamasiz,Mehmet Rauf,Servet-i Fünun,Erken Cumhuriyet,False,0.3500,60
-lr_noktalamasiz,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8167,60
-lr_noktalamasiz,Nabizade Nazım,Tanzimat,Erken Cumhuriyet,False,0.0500,60
-lr_noktalamasiz,Recaizade Mahmut Ekrem,Tanzimat,Servet-i Fünun,False,0.0667,15
+lr,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8167,60
+lr,Nabizade Nazım,Tanzimat,Tanzimat,True,0.8167,60
+lr,Recaizade Mahmut Ekrem,Tanzimat,Erken Cumhuriyet,False,0.2833,60
+lr,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,0.6167,60
+lr,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8333,60
+lr_noktalamasiz,Ahmet Mithat,Tanzimat,Tanzimat,True,1.0000,13
+lr_noktalamasiz,Halit Ziya Uşaklıgil,Servet-i Fünun,Tanzimat,False,0.4167,60
+lr_noktalamasiz,Mehmet Rauf,Servet-i Fünun,Erken Cumhuriyet,False,0.4000,60
+lr_noktalamasiz,Memduh Şevket Esendal,Erken Cumhuriyet,Erken Cumhuriyet,True,0.6667,60
+lr_noktalamasiz,Nabizade Nazım,Tanzimat,Tanzimat,True,0.8667,60
+lr_noktalamasiz,Recaizade Mahmut Ekrem,Tanzimat,Erken Cumhuriyet,False,0.1667,60
 lr_noktalamasiz,Sabahattin Ali,Erken Cumhuriyet,Erken Cumhuriyet,True,0.7167,60
-lr_noktalamasiz,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.8000,60
+lr_noktalamasiz,Sait Faik Abasıyanık,Erken Cumhuriyet,Erken Cumhuriyet,True,0.7667,60

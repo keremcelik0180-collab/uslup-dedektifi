@@ -22,8 +22,8 @@ from __future__ import annotations
 import re
 import statistics
 
-# OCR'lı baskılarda sayfa numarasındaki rakamlar harf olarak okunabilir: "lO" (10), "1 O" (10).
-_PAGE_NUM = re.compile(r"^\s*(?:\d{1,4}|[lIı1]\s?[\dO]|\d\s?O)\s*$")
+# "273/312" (e-kitap dönüşümü) sayfa/toplam. OCR'lı baskılarda sayfa numarasındaki rakamlar harf olarak okunabilir: "lO" (10), "1 O" (10).
+_PAGE_NUM = re.compile(r"^\s*(?:\d{1,4}\s*/\s*\d{1,4}|\d{1,4}|[lIı1]\s?[\dO]|\d\s?O)\s*$")
 _RUNNING_HEAD = re.compile(r"(^\s*\d{1,4}\s*[•|])|([•|]\s*\d{1,4}\s*$)")  # TDK: "18 | Eylül", "Mehmet Rauf | 19"
 # YKY düzeni: "134 Otlakçı", "1 O Otlakçı", "Düğün Dönüşü 135" — numara + kısa, noktalamasız başlık.
 _SIDE_HEAD = re.compile(

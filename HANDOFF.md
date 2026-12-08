@@ -60,11 +60,14 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 - **Derlem (10 eser, 1.778 pasaj; 8 Ara akşamı Mai ve Siyah 2 eklendi):** Tanzimat 3 yazar (Ahmet Mithat, Recaizade — ikisi çok kısa; Nabizade Nazım),
   Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–3. kısım; Mehmet Rauf — Eylül TDK tam metin), Millî Edebiyat 1 (Ahmet Hikmet →
   değerlendirme dışı), Erken Cumhuriyet 3 (hepsi YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telif nedeniyle dışarıda.
-- **Son sonuç** (11 eser, 2.484 pasaj: Mai ve Siyah 1–3 tam roman, Eylül TDK tam metin; köken sözlüğü sürüm 4 /
-  770 girdi; yazar başına ≤ 60 pasaj, tohum 2027): LR makro-F1 0,416 [%95 GA 0,334–0,501], çoğunluk 0,211,
-  noktalamasız LR 0,403, ağaç 0,494, karakter 0,349. Halit Ziya doğru (oy), Mehmet Rauf Erken Cumhuriyet'e gidiyor
-  (sade dil), Tanzimat çöküyor (Nabizade %7). Ana model önceden LR olarak belirlendi.
-- **Testler:** pytest 158 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Son sonuç** (11 eser, 2.815 pasaj; Araba Sevdası Özgür tam metin; köken sözlüğü sürüm 5 / 727 girdi; yazar başına
+  ≤ 60 pasaj, tohum 2027): LR makro-F1 **0,576** [%95 GA 0,449–0,680], noktalamasız LR 0,563, ağaç 0,550, karakter 0,431;
+  yazar oylaması LR 6/8. Tanzimat artık tanınıyor (Ahmet Mithat %85, Nabizade %82); yanlışlar Mehmet Rauf (→ Erken
+  Cumhuriyet) ve Recaizade (→ Erken Cumhuriyet). **Çoğunluk tabanı 0,000**: yazar dışarıda doğrulamada çoğunluk
+  sınıfı hep test yazarının dönemi olmayan sınıfa düşüyor (yapısal); raporda şans düzeyi (1/3) de verilmeli.
+  Sıçramanın kaynağı: eğitimde Tanzimat'ın ilk kez ayrı yazılan idi/ile/ise'yi koruyan uzun metni var → sonuç baskının
+  bu biçimleri korumasına duyarlı (Can ↔ Özgür: fw_ise etki 1,5, fw_ile 0,73, fw_idi 0,56; tahmin 10/15 aynı).
+- **Testler:** pytest 159 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
@@ -92,7 +95,8 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   Anadolu Üniv., Ötüken tek yazarlı → sınanamıyor.
 - **Eylül iki baskı karşılaştırması yapıldı** (raporda bölüm, `reports/edisyon_cift_*.csv`): Can ~%6,5 kelime farklı,
   bir kısmı sadeleştirme ("pederine"→"babasına"). Noktalama baskıya en duyarlı özellik. Tahmin 8/9 pasajda aynı.
-  **Araba Sevdası da Can baskısı** → kullanıcı kararı: derlemde kalır, raporda sınırlılık.
+  Araba Sevdası artık **Özgür** baskısından tam metin; Can parçası çıkarıldı (Can ↔ Özgür ~%8,7 farklı, ek-fiil birleştirme).
+  Derlemde Can baskısı kalmadı; iki çift de raporda (`EDITION_PAIRS`).
 - **Faz B eksikleri:** grafikler, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
   (YZ çevrimyazısı çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca; tavan 30/60/sınırsız), "eski/yeni" iki sınıflı
   analiz, tahmin başına en etkili 3 özellik açıklaması.
