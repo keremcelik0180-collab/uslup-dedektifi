@@ -1,9 +1,9 @@
 model,açıklama,makro_f1,f1_alt_%95,f1_ust_%95,dogruluk,yazar_dogrulugu_ort,yazar_dogrulugu_std,yazar_oylama_dogru
-cogunluk,Çoğunluk sınıfı (taban çizgisi),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0/8
-lr,"Lojistik regresyon, 55 açıklanabilir özellik",0.5762,0.4487,0.6801,0.6005,0.6245,0.2415,6/8
-lr_noktalamasiz,"Lojistik regresyon, noktalama özellikleri çıkarılmış (edisyon ablation'ı)",0.5627,0.4077,0.6686,0.5843,0.6250,0.2760,5/8
-lr_izafetsiz,"Lojistik regresyon, tireli izafet sayımı çıkarılmış (yazım ablation'ı; şapka zaten sayılmıyor)",0.5698,0.4543,0.6675,0.5935,0.6333,0.2661,6/8
-lr_baskiya_duyarsiz,"Lojistik regresyon; noktalama, izafet ve ayrı/bitişik yazılabilen idi/imiş/ise/iken/ile çıkarılmış (SONRADAN EKLENDİ: Can ↔ Özgür bulgusu üzerine)",0.4970,0.3435,0.6362,0.5127,0.5529,0.2591,6/8
-agac,"Karar ağacı, 55 özellik",0.5504,0.4251,0.6628,0.5751,0.6016,0.2504,7/8
-karakter,Karakter 2–4-gram TF-IDF + lojistik regresyon,0.4308,0.3491,0.5254,0.5266,0.5579,0.3743,4/8
-sans,Rastgele (eşit olasılıklı) tahminin beklenen makro-F1'i; sınıf payları gerçek dağılımdan,0.3308,,,0.3333,,,
+cogunluk,Çoğunluk sınıfı (taban çizgisi),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0/9
+lr,"Lojistik regresyon, 55 açıklanabilir özellik",0.6391,0.5064,0.7565,0.6490,0.6699,0.2114,7/9
+lr_noktalamasiz,"Lojistik regresyon, noktalama özellikleri çıkarılmış (edisyon ablation'ı)",0.6122,0.4400,0.7649,0.6247,0.6630,0.2635,7/9
+lr_izafetsiz,"Lojistik regresyon, tireli izafet sayımı çıkarılmış (yazım ablation'ı; şapka zaten sayılmıyor)",0.6090,0.4828,0.7152,0.6159,0.6519,0.2281,7/9
+lr_baskiya_duyarsiz,"Lojistik regresyon; noktalama, izafet ve ayrı/bitişik yazılabilen idi/imiş/ise/iken/ile çıkarılmış (SONRADAN EKLENDİ: Can ↔ Özgür bulgusu üzerine)",0.5206,0.3666,0.6589,0.5298,0.5655,0.2387,7/9
+agac,"Karar ağacı, 55 özellik",0.5355,0.3869,0.6907,0.5673,0.5873,0.2844,6/9
+karakter,Karakter 2–4-gram TF-IDF + lojistik regresyon,0.5634,0.3633,0.7222,0.5982,0.6311,0.3289,6/9
+sans,Rastgele (eşit olasılıklı) tahminin beklenen makro-F1'i; sınıf payları gerçek dağılımdan,0.3318,,,0.3333,,,

@@ -26,7 +26,7 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | # | Ne | Neden | Alternatif |
 |---|---|---|---|
 | 1 | ~~Mai ve Siyah 3. kısım~~ | ✅ geldi (8 Ara) | — |
-| 2 | **Servet-i Fünun 3. yazar:** Safvet Ziya — *Salon Köşelerinde* (9 Ara: 1. tefrika YZ çevrimyazısı geldi, hata %1,49 → kullanıcı kararı bekliyor) | Dönem değerlendirmesi 2 yazarla çok kırılgan | Ahmet Hikmet — *Haristan ve Gülistan* (1901) |
+| 2 | **Servet-i Fünun 3. yazar:** Safvet Ziya — *Salon Köşelerinde* (9 Ara: 1. tefrika YZ çevrimyazısı derlemde, hata %1,49, kullanıcı kararıyla; sonraki tefrikalar taramada var) | Dönem değerlendirmesi 2 yazarla çok kırılgan | Ahmet Hikmet — *Haristan ve Gülistan* (1901) |
 | 3 | ~~Eylül'den daha fazla sayfa~~ | ✅ TDK baskısı geldi (8 Ara) | — |
 | 4 | **Felâtun Bey** ve **Araba Sevdası**'ndan orta/son sayfalar | Tanzimat yazarlarının ikisi çok kısa | Ahmet Mithat — *Hasan Mellah*, *Henüz On Yedi Yaşında* |
 | 5 | Tanzimat yeni yazar: Şemsettin Sami — *Taaşşuk-ı Talat ve Fitnat* (Can, açıklamalı orijinal, ISBN 9789750749414) | 4. yazar sonucu sağlamlaştırır | Fatma Aliye — *Muhadarat*; Mizancı Murat — *Turfanda mı Yoksa Turfa mı?* |

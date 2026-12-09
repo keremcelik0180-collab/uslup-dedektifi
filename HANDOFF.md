@@ -60,14 +60,24 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
 - **Derlem (10 eser, 1.778 pasaj; 8 Ara akşamı Mai ve Siyah 2 eklendi):** Tanzimat 3 yazar (Ahmet Mithat, Recaizade — ikisi çok kısa; Nabizade Nazım),
   Servet-i Fünun 2 (Halit Ziya — Mai ve Siyah 1–3. kısım; Mehmet Rauf — Eylül TDK tam metin), Millî Edebiyat 1 (Ahmet Hikmet →
   değerlendirme dışı), Erken Cumhuriyet 3 (hepsi YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telif nedeniyle dışarıda.
-- **Son sonuç** (11 eser, 2.815 pasaj; Araba Sevdası Özgür tam metin; köken sözlüğü sürüm 5 / 727 girdi; yazar başına
+- **9 Ara: Salon Köşelerinde 1. tefrika** (Safvet Ziya, Opus 5.5 çevrimyazısı, 20 pasaj) KULLANICI KARARIYLA derlemde
+  (%1,49 > %1). Servet-i Fünun artık 3 yazar. Derlem 12 eser, 2.835 pasaj; köken sözlüğü sürüm 6 / 777 girdi.
+  **Sonuç:** LR **0,639** [0,506–0,756], oylama 7/9; noktalamasız 0,612, izafetsiz 0,609, baskıya duyarsız 0,521
+  [0,367–0,659], ağaç 0,536, karakter 0,563, şans 0,332. Safvet Ziya doğru (%70); yanlışlar yine Rauf ve Recaizade (→ EC).
+  **UYARI — edisyon testi artık sınanabilir** (YKY: 3 yazar, YZ çevrimyazısı: 2 yazar): ham 0,817, dönem artığı 1,000.
+  Ancak bu düzende edisyon dönemle tamamen çakışık (YKY = tüm EC, YZ = SF'nin 2/3'ü), dönem artığı fiilen "Halit+Safvet
+  Rauf'tan aynı yönde ayrılıyor mu" sorusuna dönüşüyor → yazar ile edisyon ayrılamıyor; 1,000 tasarım kaynaklı da olabilir.
+  Somut fark: Eylül TDK'da ayrı 'idi' neredeyse yok (68.728 kelimede 17; bitişik ~2.500), YZ çevrimyazılarında ve
+  Araba Sevdası Özgür'de ayrı/bitişik ≈ 1:1. Ya Rauf bitişik yazıyor ya TDK baskısı birleştirmiş — Osmanlıca Eylül
+  taramasıyla birkaç sayfa karşılaştırılmalı (açık iş). Rauf'un yanlışlığı baskıya duyarsız modelde de sürüyor (%32).
+- **Önceki sonuç** (11 eser, 2.815 pasaj; Araba Sevdası Özgür tam metin; köken sözlüğü sürüm 5 / 727 girdi; yazar başına
   ≤ 60 pasaj, tohum 2027): LR makro-F1 **0,576** [%95 GA 0,449–0,680], noktalamasız LR 0,563, ağaç 0,550, karakter 0,431;
   yazar oylaması LR 6/8. Tanzimat artık tanınıyor (Ahmet Mithat %85, Nabizade %82); yanlışlar Mehmet Rauf (→ Erken
   Cumhuriyet) ve Recaizade (→ Erken Cumhuriyet). **Çoğunluk tabanı 0,000**: yazar dışarıda doğrulamada çoğunluk
   sınıfı hep test yazarının dönemi olmayan sınıfa düşüyor (yapısal); raporda şans düzeyi (1/3) de verilmeli.
   Sıçramanın kaynağı: eğitimde Tanzimat'ın ilk kez ayrı yazılan idi/ile/ise'yi koruyan uzun metni var → sonuç baskının
   bu biçimleri korumasına duyarlı (Can ↔ Özgür: fw_ise etki 1,5, fw_ile 0,73, fw_idi 0,56; tahmin 10/15 aynı).
-- **Testler:** pytest 161 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Testler:** pytest 161 geçti (9 Ara); vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
