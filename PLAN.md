@@ -1,6 +1,6 @@
 # Üslup Dedektifi — Proje Planı (sürüm 2)
 
-> Bugün: **8 Aralık 2026** · Başvuru: **4 Ocak 2027** (27 gün) · İlk plan (7 Ara) git geçmişinde: `git show 433e7a2:PLAN.md`
+> Son güncelleme: **9 Aralık 2026** · Başvuru: **4 Ocak 2027** (26 gün) · Derlem dondurma: **20 Aralık** · İlk plan (7 Ara) git geçmişinde: `git show 433e7a2:PLAN.md`
 > Bu sürüm, ilk planın 1–3. aşamaları bittikten sonra gerçek durum üzerine yeniden yazıldı.
 
 ## 0. Proje tek cümlede
@@ -12,36 +12,41 @@ tahmin eden bir model ve bunu öğreten çevrimdışı bir web uygulaması.
 Araştırma sorusu: *Tanzimat, Servet-i Fünun ve Cumhuriyet düzyazısı, yazar tanınmadan (modelin hiç görmediği bir
 yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; ayrımı en çok hangi özellikler taşır?*
 
-## 1. Nerede duruyoruz (8 Ara)
+## 1. Nerede duruyoruz (9 Ara)
 
 | İlk plandaki aşama | Durum |
 |---|---|
 | 0 — Ortam | ✅ Python 3.12, Node, git, GitHub (açık depo), Tesseract (Türkçe) |
 | 1 — Derlem altyapısı | ✅ Vikikaynak, PDF, taranmış PDF (OCR), Word çevrimyazısı kaynakları; kamu malı kuralı, sadeleştirme filtresi, yinelenen pasaj ayıklama, eser bazlı düzeltme listesi. Yayınevi metinleri `data/yerel/` (git dışı) |
-| 2 — Özellikler | ✅ 55 özellik, yazılı spesifikasyon (`shared/spec/`), TDK kökenli köken sözlüğü (620 kelime), Python + TypeScript eşdeğer (fixture'lar + anlık görüntü testi) |
-| 3 — Değerlendirme | 🟡 İlk sürüm çalışıyor (`python -m uslup.evaluate`, sızıntı testleri yeşil). Eksik: grafikler, edisyon deneyi, duyarlılık analizleri, tahmin açıklaması |
+| 2 — Özellikler | ✅ 55 özellik, yazılı spesifikasyon (`shared/spec/`), TDK kökenli köken sözlüğü (sürüm 6, 777 girdi), Python + TypeScript eşdeğer (fixture'lar + anlık görüntü testi) |
+| 3 — Değerlendirme | 🟡 Çalışıyor: ana sonuç, şans düzeyi, noktalama/izafet/baskıya-duyarlı ablation'lar, edisyon tahmini, iki baskı karşılaştırması (Eylül Can↔TDK, Araba Sevdası Can↔Özgür). Eksik: duyarlılık analizleri, eski/yeni iki sınıf, grafikler, tahmin açıklaması |
 | 4 — Dışa aktarma | 🟡 Özellik çıkarımının TS'si hazır; model JSON'u ve TS tahmini yok |
 | 5 — Web | ⬜ Yalnız iskelet |
 | — Başvuru raporu | ⬜ İlk planda **yoktu**; eklendi (Faz E) |
 
-**Derlem (9 eser, 1.569 pasaj):**
+**Derlem (12 eser, 2.835 pasaj; değerlendirmede yazar başına ≤ 60 pasaj):**
 
-| Dönem | Yazar | Eser | Kelime | Not |
+| Dönem | Yazar | Eser (baskı) | Kelime | Not |
 |---|---|---|---|---|
-| Tanzimat | Ahmet Mithat | Felâtun Bey (parça) | 2.300 | kısa |
-| Tanzimat | Recaizade | Araba Sevdası (parça) | 1.700 | kısa |
-| Tanzimat | Nabizade Nazım | Karabibik | 7.200 | |
-| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım | 69.000 | YZ çevrimyazısı (§4; 2. ve 3. kısım %1,7 hatalı, kullanıcı kararıyla) |
-| Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin) | 68.700 | |
-| Millî Edebiyat | Ahmet Hikmet | Çağlayanlar | 26.000 | tek yazar → değerlendirme dışı |
-| Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver | 105.600 | |
+| Tanzimat | Ahmet Mithat | Felâtun Bey (Ötüken, parça) | 2.300 | kısa (13 pasaj) |
+| Tanzimat | Recaizade | Araba Sevdası (Özgür, tam metin) | 46.000 | Can parçası dışlandı (dili güncellemiş) |
+| Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv.) | 7.200 | |
+| Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım | 69.900 | YZ çevrimyazısı (§4; 2. ve 3. kısım %1,7, kullanıcı kararıyla) |
+| Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin) | 69.900 | Can parçası dışlandı |
+| Servet-i Fünun | Safvet Ziya | Salon Köşelerinde, 1. tefrika | 1.900 | YZ çevrimyazısı %1,49, kullanıcı kararıyla; 20 pasaj |
+| Millî Edebiyat | Ahmet Hikmet | Çağlayanlar (OCR) | 26.000 | tek yazar → değerlendirme dışı |
+| Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver (YKY) | 105.600 | |
 
-Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfettin (Vikikaynak; baskısı doğrulanmadı).
+Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfettin (Vikikaynak; baskısı doğrulanmadı),
+Salon Köşelerinde'nin sonraki tefrikaları (tarama `Downloads\salon koselerinde.pdf`, 46 sayfa).
 
-**İlk sonuç (8 Ara, 3 dönem, 8 yazar):** lojistik regresyon makro-F1 **0,40** [%95 GA 0,31–0,42], taban çizgisi 0,23.
-Erken Cumhuriyet yazarları %82–87 doğru; Tanzimat ile Servet-i Fünun ayrılamıyor. Neden **veri**: Halit Ziya test
-edilirken eğitimde Servet-i Fünun'dan yalnız Mehmet Rauf'un 9 pasajı kalıyor. Noktalamayı çıkarmak sonucu
-düşürmüyor (iyi işaret: yayınevi noktalaması öğrenilmiyor).
+**Güncel sonuç (9 Ara, 3 dönem, 9 yazar):** LR makro-F1 **0,639** [%95 GA 0,506–0,756], yazar oylaması 7/9; şans
+0,332. Noktalamasız 0,612 · izafetsiz 0,609 · baskıya duyarlı özellikler çıkarılınca 0,521 [0,367–0,659] · karar ağacı
+0,536 · karakter n-gram 0,563. Yanlış yazarlar: Mehmet Rauf ve Recaizade (ikisi de → Erken Cumhuriyet).
+**Açık uyarı:** edisyon tahmini (YKY vs YZ çevrimyazısı) dönem artığında 1,000 — edisyon dönemle çakışık olduğu için
+yazar/edisyon ayrılamıyor; Eylül TDK'da ayrı yazılmış "idi" yok denecek kadar az (TDK birleştirmiş olabilir, §7).
+
+İlk sonuç (8 Ara sabah, 8 yazar): 0,40 [0,31–0,42]; Tanzimat ile Servet-i Fünun ayrılamıyordu (veri azlığı).
 
 ## 2. Kapsam kararları
 
@@ -61,8 +66,8 @@ düşürmüyor (iyi işaret: yayınevi noktalaması öğrenilmiyor).
 
 Öncelik sırası (yeni **yazar**, aynı yazarın yeni eserinden daha değerlidir; değerlendirme yazara göre):
 
-1. **Mai ve Siyah'ın kalan kısımları** → Halit Ziya güçlenir. Gelince: aynı çevrimyazı kontrolü (§4).
-2. **Servet-i Fünun 3. yazar:** Safvet Ziya (*Salon Köşelerinde*) ya da Ahmet Hikmet'in *Haristan ve Gülistan*'ı
+1. ✅ **Mai ve Siyah'ın kalan kısımları** → Halit Ziya güçlenir. Gelince: aynı çevrimyazı kontrolü (§4).
+2. ✅ (9 Ara) **Servet-i Fünun 3. yazar:** Safvet Ziya (*Salon Köşelerinde* 1. tefrika; sonraki tefrikalar gelirse güçlenir) ya da Ahmet Hikmet'in *Haristan ve Gülistan*'ı
    (o zaman Ahmet Hikmet'in etiketi eser bazında yeniden düşünülür). ~~Eylül'den daha fazla sayfa~~ ✅ TDK tam metin.
 3. **Tanzimat'ı uzatmak:** Felâtun Bey ve Araba Sevdası'ndan orta/son sayfalar; Taaşşuk-ı Talat ve Fitnat
    (Can, açıklamalı orijinal); ya da yeni yazar (Fatma Aliye, Mizancı Murat).
@@ -92,7 +97,7 @@ Analizler **şimdi** sabitleniyor (sonuçlara bakıp seçilmesin diye):
      dışarıda; yalnız ≥ 2 yazarlı edisyon grupları (şu an YKY 3, Can 2); `ham` ve `donem_artigi` (dönem
      ortalaması test yazarı hariç tüm yazarlardan çıkarılır); sabit LR C=1. Çoğunluk tabanı, sınıf başına
      duyarlılık ve yazar oylaması sütunları ilk çalıştırmadan sonra eklendi (gruplar çok dengesiz olduğu için).
-   - **Duyarlılık:** YZ çevrimyazısı (Mai ve Siyah) çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca;
+   - **Duyarlılık:** YZ çevrimyazısı (Mai ve Siyah 1–3, Salon Köşelerinde) çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca;
      yazar başına tavan 30 / 60 / sınırsız.
    - Felâtun Bey'in iki yayınevi baskısı (Ötüken / Can) aynı sayfalar: özellik farkı = saf edisyon etkisi.
      ✅ (8 Ara) Felâtun Bey yerine **Eylül Can ↔ TDK** yapıldı (`uslup/edition_pair.py`; kelime hizalama, eşli
@@ -148,7 +153,8 @@ raporda açıkça yazılır. Koşullar:
   Sonuçlar (rastgele sayfalar tohum 20261208): **Mai ve Siyah 1** s. 1, 18, 79, 45, 134 → 723 kelimede 4 hata
   (%0,55) → girer. **Mai ve Siyah 2** s. 149, 171, 222, 234, 278 → 834 kelimede 14 hata (%1,7; metinde 434 `[?]`
   işareti) ve **Mai ve Siyah 3** (Opus 5.5) s. 289, 323, 362, 374, 411 → 787 kelimede 13 hata (%1,7; s. 417–418
-  el yazısı, alınmadı) → ikisi de kural gereği girmemeliydi; **kullanıcı kararıyla istisna yapılıp derleme alındı** (§7). Raporda
+  el yazısı, alınmadı) ve **Salon Köşelerinde 1. tefrika** (Opus 5.5, 3 sayfa → 6 sütundan 5 rastgele sütun: 334a, 334b,
+  335a, 336a, 336b) → 536 kelimede 8 hata (%1,49) → üçü de kural gereği girmemeliydi; **kullanıcı kararıyla istisna yapılıp derleme alındı** (§7). Raporda
   sınırlılık olarak yazılır; duyarlılık analizi her iki YZ çevrimyazısını da çıkararak yapılır.
 - Sadeleştirme, kelime değiştirme yok: Arapça/Farsça kelimeler ve izafetler korunur.
 - Duyarlılık analizi (Faz B-3): YZ çevrimyazılı eserler çıkarılınca sonuç raporlanır.
@@ -159,8 +165,8 @@ raporda açıkça yazılır. Koşullar:
 | Risk | Durum ve önlem |
 |---|---|
 | **R1 Telif** | Fecr-i Âti ve Cumhuriyet'in birçok yazarı telifli. Kural tek fonksiyonda, testli. Çalıkuşu 1 Ocak'a kadar derlem dışı |
-| **R2 Edisyon karışması** (en büyük şişirme riski) | Kaynaklar dönemle bağlantılı: Cumhuriyet = YKY, Servet-i Fünun = YZ çevrimyazısı + Can. Önlem: şapkasız sayım, noktalama/yazım ablation'ları, edisyon tahmini deneyi, Felâtun Bey iki baskı karşılaştırması |
-| **R3 Az yazar** | Servet-i Fünun 2, Millî Edebiyat 1 yazar. Sonuç yüksek varyanslı; GA ile dürüstçe verilir. Faz A'nın asıl amacı bu |
+| **R2 Edisyon karışması** (en büyük şişirme riski) | Kaynaklar dönemle bağlantılı: Cumhuriyet = YKY, Servet-i Fünun = YZ çevrimyazısı (2 yazar) + TDK (Rauf). 9 Ara: edisyon testi dönem artığında 1,000 (uyarı). Önlem: şapkasız sayım, noktalama/yazım ablation'ları, edisyon tahmini deneyi, Felâtun Bey iki baskı karşılaştırması |
+| **R3 Az yazar** | Servet-i Fünun 3 (biri yalnız 20 pasaj), Millî Edebiyat 1 yazar. Sonuç yüksek varyanslı; GA ile dürüstçe verilir. Faz A'nın asıl amacı bu |
 | **R4 Dengesizlik** | Cumhuriyet metinleri çok uzun. Yazar başına pasaj tavanı + dengeli sınıf ağırlığı |
 | **R5 OCR ve çevrimyazı hataları** | Eser bazlı düzeltme listesi (`data/duzeltmeler.csv`), sayfa kontrolleri, §4 |
 | **R6 Kaynak kıtlığı** | Kitap bulma kullanıcıda; öncelik listesi `KITAP_LISTESI.md`. 20 Ara dondurma tarihi bunu sınırlar |
@@ -171,7 +177,7 @@ raporda açıkça yazılır. Koşullar:
 - **S1 — Başvuru biçimi:** 4 Ocak'ta tamamlanmış proje raporu mu, öneri mi? Deney sonucu isteniyorsa etik/izin
   süreci hemen başlamalı. Güncel çağrı metnini danışmanla kontrol et.
 - **S2 — Danışman onayı:** "Claude seçti" etiketleri (Nabizade Nazım, Esendal, Ahmet Hikmet, Reşat Nuri,
-  Samipaşazade) ve YZ çevrimyazısı yönteminin danışmana gösterilmesi.
+  Samipaşazade, Safvet Ziya — ölüm yılı 1929 da doğrulanmalı) ve YZ çevrimyazısı yönteminin danışmana gösterilmesi.
 - **S3 — Millî Edebiyat:** 20 Ara'ya kadar 2. yazar bulunamazsa ana modelden çıkarılması (öneri: çıkar, dış testte
   göster).
 
