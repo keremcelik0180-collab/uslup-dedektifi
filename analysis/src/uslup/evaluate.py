@@ -44,6 +44,11 @@ from .paths import DATA_DIR, REPO_ROOT
 REPORTS = REPO_ROOT / "reports"
 ORIGIN_FEATURES = ("koken_ar_fa", "koken_diger")
 PUNCT_PREFIX = "p_"
+# Baskının yazım tercihine bağlı özellikler: tireli izafet ve ayrı/bitişik yazılabilen ek-fiil ve edat
+# ("başlamış idi" / "başlamıştı", "rüzgâr ile" / "rüzgârla"). İlki PLAN Faz B-3'te önceden planlandı;
+# ek-fiil/edat grubu Araba Sevdası Can ↔ Özgür karşılaştırmasından SONRA eklendi (raporda böyle işaretli).
+IZAFET_FEATURES = ("ek_izafet",)
+SEPARABLE_FEATURES = ("fw_idi", "fw_imis", "fw_ise", "fw_iken", "fw_ile")
 
 
 class LeakageError(RuntimeError):
@@ -133,6 +138,9 @@ MODELS = {
     "cogunluk": "Çoğunluk sınıfı (taban çizgisi)",
     "lr": "Lojistik regresyon, 55 açıklanabilir özellik",
     "lr_noktalamasiz": "Lojistik regresyon, noktalama özellikleri çıkarılmış (edisyon ablation'ı)",
+    "lr_izafetsiz": "Lojistik regresyon, tireli izafet sayımı çıkarılmış (yazım ablation'ı; şapka zaten sayılmıyor)",
+    "lr_baskiya_duyarsiz": "Lojistik regresyon; noktalama, izafet ve ayrı/bitişik yazılabilen idi/imiş/ise/iken/ile "
+                           "çıkarılmış (SONRADAN EKLENDİ: Can ↔ Özgür bulgusu üzerine)",
     "agac": "Karar ağacı, 55 özellik",
     "karakter": "Karakter 2–4-gram TF-IDF + lojistik regresyon",
 }
@@ -142,6 +150,8 @@ def run_folds(ds: Dataset, seed: int) -> pd.DataFrame:
     df = ds.df
     ids = list(feature_ids())
     no_punct = [c for c in ids if not c.startswith(PUNCT_PREFIX)]
+    no_izafet = [c for c in ids if c not in IZAFET_FEATURES]
+    robust = [c for c in no_punct if c not in IZAFET_FEATURES + SEPARABLE_FEATURES]
     entries, prov = origin_lexicon(), lexicon_provenance()
     preds = []
     for train_idx, test_idx in LeaveOneGroupOut().split(df, groups=df["yazar"]):
@@ -155,6 +165,8 @@ def run_folds(ds: Dataset, seed: int) -> pd.DataFrame:
             "cogunluk": (DummyClassifier(strategy="most_frequent").fit(train[ids], y), ids),
             "lr": (feature_model(seed).fit(train[ids], y, groups=g), ids),
             "lr_noktalamasiz": (feature_model(seed).fit(train[no_punct], y, groups=g), no_punct),
+            "lr_izafetsiz": (feature_model(seed).fit(train[no_izafet], y, groups=g), no_izafet),
+            "lr_baskiya_duyarsiz": (feature_model(seed).fit(train[robust], y, groups=g), robust),
             "agac": (tree_model(seed).fit(train[ids], y, groups=g), ids),
             "karakter": (char_model(seed).fit(train["paragraf"], y, groups=g), "paragraf"),
         }
@@ -213,7 +225,22 @@ def summarize(pred: pd.DataFrame, reps: int, seed: int) -> pd.DataFrame:
                      "f1_alt_%95": lo, "f1_ust_%95": hi, "dogruluk": accuracy_score(p["gercek"], p["tahmin"]),
                      "yazar_dogrulugu_ort": per_author.mean(), "yazar_dogrulugu_std": per_author.std(ddof=1),
                      "yazar_oylama_dogru": f"{int(v['dogru'].sum())}/{len(v)}"})
+    first = pred[pred["model"] == next(iter(MODELS))]
+    rows.append({"model": "sans", "açıklama": "Rastgele (eşit olasılıklı) tahminin beklenen makro-F1'i; sınıf payları "
+                 "gerçek dağılımdan", "makro_f1": chance_macro_f1(first["gercek"]),
+                 "dogruluk": 1 / len(labels)})
     return pd.DataFrame(rows)
+
+
+def chance_macro_f1(y_true: pd.Series) -> float:
+    """K sınıfa eşit olasılıkla rastgele tahmin: sınıf c için duyarlılık 1/K, kesinlik p_c (sınıfın payı)
+    → beklenen F1_c = 2·p_c·(1/K) / (p_c + 1/K); makro-F1 bunların ortalaması.
+
+    Yazar dışarıda doğrulamada çoğunluk sınıfı tabanı yapısal olarak yanıltıcıdır (eğitimdeki en kalabalık sınıf
+    çoğu zaman test yazarının sınıfı değildir), bu yüzden şans düzeyi ayrıca verilir."""
+    p = y_true.value_counts(normalize=True)
+    k = len(p)
+    return float(np.mean([2 * pc * (1 / k) / (pc + 1 / k) for pc in p]))
 
 
 def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
@@ -256,7 +283,7 @@ def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: 
                                          for v in r) + " |")
         return "\n".join(out)
 
-    s = summary.drop(columns=["açıklama"])
+    s = summary.drop(columns=["açıklama"]).astype(object).where(summary.drop(columns=["açıklama"]).notna(), "—")
     lines = [
         "# Değerlendirme raporu (otomatik üretildi: `python -m uslup.evaluate`)", "",
         f"Bölme: yazar dışarıda (leave-one-author-out), {pred['yazar'].nunique()} katman. "

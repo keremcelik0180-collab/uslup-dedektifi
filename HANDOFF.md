@@ -67,7 +67,7 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   sınıfı hep test yazarının dönemi olmayan sınıfa düşüyor (yapısal); raporda şans düzeyi (1/3) de verilmeli.
   Sıçramanın kaynağı: eğitimde Tanzimat'ın ilk kez ayrı yazılan idi/ile/ise'yi koruyan uzun metni var → sonuç baskının
   bu biçimleri korumasına duyarlı (Can ↔ Özgür: fw_ise etki 1,5, fw_ile 0,73, fw_idi 0,56; tahmin 10/15 aynı).
-- **Testler:** pytest 159 geçti; vitest 107 geçti; `npm run build` geçti.
+- **Testler:** pytest 161 geçti; vitest 107 geçti; `npm run build` geçti.
 
 ## 5. Bu oturumdaki değişiklikler (8 Ara, son commit'ler)
 
@@ -97,7 +97,9 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
   bir kısmı sadeleştirme ("pederine"→"babasına"). Noktalama baskıya en duyarlı özellik. Tahmin 8/9 pasajda aynı.
   Araba Sevdası artık **Özgür** baskısından tam metin; Can parçası çıkarıldı (Can ↔ Özgür ~%8,7 farklı, ek-fiil birleştirme).
   Derlemde Can baskısı kalmadı; iki çift de raporda (`EDITION_PAIRS`).
-- **Faz B eksikleri:** grafikler, yazım (izafet/şapka) ablation'ı, duyarlılık analizleri
+- **Yazım ablation'ları yapıldı** (9 Ara): izafetsiz 0,570, noktalamasız 0,563, baskıya duyarlı her şey çıkarılınca
+  0,497 [0,344–0,636]; şans 0,331. `lr_baskiya_duyarsiz` sonradan eklendi (Can ↔ Özgür bulgusu).
+- **Faz B eksikleri:** grafikler, duyarlılık analizleri
   (YZ çevrimyazısı çıkarılınca; Ahmet Hikmet Servet-i Fünun sayılınca; tavan 30/60/sınırsız), "eski/yeni" iki sınıflı
   analiz, tahmin başına en etkili 3 özellik açıklaması.
 - **Edisyon karışması riski:** Erken Cumhuriyet'in tamamı YKY; Servet-i Fünun'un ana metni YZ çevrimyazısı (şapkalı,
@@ -146,6 +148,6 @@ tahmini **henüz yok** (`models/` boş). `web/src/App.svelte` yalnız iskelet.
    kitap gönderirse önce onları işle (Faz A önceliklidir; dondurma 20 Ara).
 2. (bitti) Mai ve Siyah kontrolü ve köken sözlüğü sürüm 2.
 3. (bitti) Mai ve Siyah 3. kısım (%1,7, kullanıcı kararıyla derlemde; s. 417–418 alınmadı).
-4. Faz B (PLAN.md): (edisyon tahmini bitti) yazım ablation'ı → duyarlılık analizleri → eski/yeni iki sınıflı analiz →
+4. Faz B (PLAN.md): (edisyon tahmini, iki baskı, yazım ablation'ı bitti) → duyarlılık analizleri → eski/yeni iki sınıflı analiz →
    grafikler (grafik kodundan önce `dataviz` becerisini oku) → tahmin açıklaması. Hepsi `evaluate` tek komutuyla.
 5. 20 Ara: derlem dondurma (`git tag derlem-v1`), ardından Faz C (model JSON + TS tahmini), D (web), E (rapor).

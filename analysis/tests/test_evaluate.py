@@ -90,3 +90,18 @@ def test_edition_summary_empty_when_nothing_testable():
     ozet, yazar = summarize_edition(pd.DataFrame())
     assert ozet.empty and yazar.empty
     assert edition_group("pdf", "Türk Dil Kurumu 2024 (e-kitap)") == "TDK"
+
+
+def test_chance_macro_f1():
+    from uslup.evaluate import chance_macro_f1
+    assert abs(chance_macro_f1(pd.Series(["a", "b", "c"] * 5)) - 1 / 3) < 1e-12
+    # dengesiz: p=(0.5, 0.25, 0.25), K=3 → F1 = 2pq/(p+q), q=1/3
+    q = 1 / 3
+    exp = (2 * .5 * q / (.5 + q) + 2 * 2 * .25 * q / (.25 + q)) / 3
+    assert abs(chance_macro_f1(pd.Series(["a", "a", "b", "c"])) - exp) < 1e-12
+
+
+def test_ablation_feature_sets_exist():
+    from uslup.evaluate import IZAFET_FEATURES, SEPARABLE_FEATURES
+    from uslup.features import feature_ids
+    assert set(IZAFET_FEATURES + SEPARABLE_FEATURES) <= set(feature_ids())

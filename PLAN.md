@@ -85,6 +85,8 @@ Analizler **şimdi** sabitleniyor (sonuçlara bakıp seçilmesin diye):
    değerlendirme. İlk sonuçlara bakarak eklenmedi; dil sadeleşmesi ekseni zaten araştırma sorusunun parçası.
 3. **Şişirme kontrolleri:**
    - Noktalama ablation'ı (var) · izafet/şapka gibi **yazım geleneğine bağlı** özellikler çıkarılmış ablation.
+     ✅ (9 Ara) `lr_izafetsiz` (planlı) ve `lr_baskiya_duyarsiz` (**sonradan eklendi**: noktalama + izafet + ayrı/bitişik
+     idi/imiş/ise/iken/ile). Raporda şans düzeyi satırı (`sans`, sınıf paylarına göre beklenen makro-F1) da var.
    - **Edisyon tahmini:** aynı özelliklerle *kaynak türünü* (yayınevi PDF'i / OCR / YZ çevrimyazısı) tahmin
      etmeye çalış; dönemden bağımsız yüksek başarı = uyarı. ✅ (8 Ara, `uslup/edition.py`) Uygulama: yazar
      dışarıda; yalnız ≥ 2 yazarlı edisyon grupları (şu an YKY 3, Can 2); `ham` ve `donem_artigi` (dönem
@@ -188,6 +190,7 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Mai ve Siyah 1 (Opus 5.5) §4 kontrolünü geçti (%0,55). Mai ve Siyah 2 (Sonnet 5.5) geçemedi (%1,7) ama **kullanıcı %1 kuralını bu eser için kaldırdı** → derlemde; sınırlılık + duyarlılık analizi. `works.csv`'ye genel amaçlı `dışla` sütunu eklendi (şu an boş) |
 | 8 Ara | Edisyon tahmini: dönem artığıyla Can baskısı tanınamıyor (duyarlılık 0,17; yazar oylaması 3/5 = çoğunluk tabanı) → YKY/Can için dönemden bağımsız edisyon izi yok. YZ çevrimyazısı (tek yazar) bu deneyle sınanamıyor → duyarlılık analizi ve şapka/izafet ablation'ı şart |
 | 8 Ara | Eylül iki baskı: Can metni TDK'ya göre kelimelerin ~%6,5'inde farklı; bir kısmı **kelime değişikliği** ("pederine"→"babasına", "irzâ"→"razı", "kenâr-ı vahdet"→"hâlî çöl") — Can'ın "dile müdahale etmedik" notuna rağmen kısmi sadeleştirme. En büyük özellik farkı noktalamada (noktalı virgül etki 0,70, virgül −0,56). Dönem tahmini 9 pasajın 8'inde iki baskıda aynı. Araba Sevdası (Can) için kullanıcı kararı: **derlemde kalır, raporda sınırlılık** olarak yazılır |
+| 9 Ara | Yazım ablation'ları: izafetsiz 0,570 (≈ LR 0,576 → tireli izafete dayanmıyor); noktalamasız 0,563; baskıya duyarlı tüm özellikler çıkarılınca 0,497 [0,344–0,636], şans 0,331, oylama yine 6/8 → sinyalin bir kısmı baskıya duyarlı özelliklerden, ama onlarsız da şansın üstünde (GA alt sınırı şansa yakın) |
 | 8 Ara | Sonuç LR 0,576 [0,449–0,680]. Çoğunluk tabanı yazar dışarıda düzende yapısal olarak 0 → raporda şans düzeyi (1/3) de verilecek (sonradan eklendi, rapor biçimi). Tanzimat sonucu baskıların ayrı yazılan idi/ile/ise'yi korumasına duyarlı: sınırlılık |
 | 8 Ara | Araba Sevdası: Özgür Yayınları baskısı (orijinal metin, köşeli ayraç açıklamalar silinir) tam metin derleme girdi. Can parçasıyla hizalama ~%8,7 farklı; Can "başlamış idi"→"başlamıştı", "ile"→"-la", "ise"→"-se" yapmış (fw_idi/fw_ile/fw_ise'yi doğrudan etkiler). Can parçası `dışla`; önceki "Araba Sevdası (Can) kalır" kararı bununla geçersiz. Köken sözlüğü sürüm 5 |
 | 8 Ara | Mai ve Siyah 3 (Opus 5.5): §4 kontrolü %1,7; kullanıcı derlemde kalmasını onayladı (2. kısımla aynı istisna). Köken sözlüğü sürüm 4 |

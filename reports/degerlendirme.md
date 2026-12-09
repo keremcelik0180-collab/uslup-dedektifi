@@ -22,6 +22,8 @@ Bölme: yazar dışarıda (leave-one-author-out), 8 katman. Yazar başına en ç
 - `cogunluk`: Çoğunluk sınıfı (taban çizgisi)
 - `lr`: Lojistik regresyon, 55 açıklanabilir özellik
 - `lr_noktalamasiz`: Lojistik regresyon, noktalama özellikleri çıkarılmış (edisyon ablation'ı)
+- `lr_izafetsiz`: Lojistik regresyon, tireli izafet sayımı çıkarılmış (yazım ablation'ı; şapka zaten sayılmıyor)
+- `lr_baskiya_duyarsiz`: Lojistik regresyon; noktalama, izafet ve ayrı/bitişik yazılabilen idi/imiş/ise/iken/ile çıkarılmış (SONRADAN EKLENDİ: Can ↔ Özgür bulgusu üzerine)
 - `agac`: Karar ağacı, 55 özellik
 - `karakter`: Karakter 2–4-gram TF-IDF + lojistik regresyon
 
@@ -32,8 +34,11 @@ Bölme: yazar dışarıda (leave-one-author-out), 8 katman. Yazar başına en ç
 | cogunluk | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0/8 |
 | lr | 0.576 | 0.449 | 0.680 | 0.600 | 0.625 | 0.242 | 6/8 |
 | lr_noktalamasiz | 0.563 | 0.408 | 0.669 | 0.584 | 0.625 | 0.276 | 5/8 |
+| lr_izafetsiz | 0.570 | 0.454 | 0.667 | 0.594 | 0.633 | 0.266 | 6/8 |
+| lr_baskiya_duyarsiz | 0.497 | 0.344 | 0.636 | 0.513 | 0.553 | 0.259 | 6/8 |
 | agac | 0.550 | 0.425 | 0.663 | 0.575 | 0.602 | 0.250 | 7/8 |
 | karakter | 0.431 | 0.349 | 0.525 | 0.527 | 0.558 | 0.374 | 4/8 |
+| sans | 0.331 | — | — | 0.333 | — | — | — |
 
 ## Karışıklık matrisi — `lr`
 
