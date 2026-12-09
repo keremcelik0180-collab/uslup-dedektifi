@@ -44,7 +44,8 @@ Salon Köşelerinde'nin sonraki tefrikaları (tarama `Downloads\salon koselerind
 0,332. Noktalamasız 0,612 · izafetsiz 0,609 · baskıya duyarlı özellikler çıkarılınca 0,521 [0,367–0,659] · karar ağacı
 0,536 · karakter n-gram 0,563. Yanlış yazarlar: Mehmet Rauf ve Recaizade (ikisi de → Erken Cumhuriyet).
 **Açık uyarı:** edisyon tahmini (YKY vs YZ çevrimyazısı) dönem artığında 1,000 — edisyon dönemle çakışık olduğu için
-yazar/edisyon ayrılamıyor; Eylül TDK'da ayrı yazılmış "idi" yok denecek kadar az (TDK birleştirmiş olabilir, §7).
+yazar/edisyon ayrılamıyor. Eylül TDK'da ayrı "idi" az: Osmanlıca tefrika (1900) da büyük ölçüde bitişik yazıyor
+(~%4 ayrı), TDK kalanları birleştirmiş (~%0,7) → `reports/eylul_osmanlica_idi.md`, §7.
 
 İlk sonuç (8 Ara sabah, 8 yazar): 0,40 [0,31–0,42]; Tanzimat ile Servet-i Fünun ayrılamıyordu (veri azlığı).
 
@@ -198,6 +199,7 @@ raporda açıkça yazılır. Koşullar:
 | 8 Ara | Eylül iki baskı: Can metni TDK'ya göre kelimelerin ~%6,5'inde farklı; bir kısmı **kelime değişikliği** ("pederine"→"babasına", "irzâ"→"razı", "kenâr-ı vahdet"→"hâlî çöl") — Can'ın "dile müdahale etmedik" notuna rağmen kısmi sadeleştirme. En büyük özellik farkı noktalamada (noktalı virgül etki 0,70, virgül −0,56). Dönem tahmini 9 pasajın 8'inde iki baskıda aynı. Araba Sevdası (Can) için kullanıcı kararı: **derlemde kalır, raporda sınırlılık** olarak yazılır |
 | 9 Ara | Kullanıcı Salon Köşelerinde için %1 kuralını uygulatmadı ("katsın"): derlemde. LR 0,639 [0,506–0,756], 7/9; baskıya duyarsız 0,521; şans 0,332. Edisyon testi sınanabilir oldu (YKY vs YZ): dönem artığı 1,000 → UYARI, ama edisyon dönemle tam çakışık, yazar/edisyon ayrılamıyor. Eylül TDK'da ayrı 'idi' yok denecek kadar az (17/68.728 kelime) → TDK baskısı birleştirmiş olabilir; Osmanlıca taramayla kontrol açık iş |
 | 9 Ara | Salon Köşelerinde 1. tefrika (Safvet Ziya, Opus 5.5 çevrimyazısı, ≈1.900 kelime) geldi: §4 kontrolü 5 rastgele sütun, 536 kelimede 8 hata = %1,49 > %1 → şimdilik `dışla`; kullanıcı kararı bekleniyor. Safvet Ziya → Servet-i Fünun (Claude seçti) |
+| 9 Ara | Eylül Osmanlıca tefrika taraması (Servet-i Fünun, 1900) geldi: 5 tohumlu sayfada ~51 bitişik, 2 ayrı ایدی (~%4). TDK 2024 baskısında bu iki ayrı 'idi'nin ikisi de birleştirilmiş ("ciddiyeti idi"→"ciddiyetiydi", "mi idi"→"miydi"). Sonuç: TDK'daki düşük oranın asıl nedeni yazarın yazımı; baskı müdahalesi küçük ama var (sınırlılık). Aynı dergi sayısındaki başka bir tefrika 'idi'yi ayrı yazıyor → bitişik yazım yazara özgü. Açık iş: YZ çevrimyazılarındaki ~1:1 oran taramayla doğrulanmalı. Derlem değişmedi (tarama dönem metni olarak eklenmedi) |
 | 9 Ara | Yazım ablation'ları: izafetsiz 0,570 (≈ LR 0,576 → tireli izafete dayanmıyor); noktalamasız 0,563; baskıya duyarlı tüm özellikler çıkarılınca 0,497 [0,344–0,636], şans 0,331, oylama yine 6/8 → sinyalin bir kısmı baskıya duyarlı özelliklerden, ama onlarsız da şansın üstünde (GA alt sınırı şansa yakın) |
 | 8 Ara | Sonuç LR 0,576 [0,449–0,680]. Çoğunluk tabanı yazar dışarıda düzende yapısal olarak 0 → raporda şans düzeyi (1/3) de verilecek (sonradan eklendi, rapor biçimi). Tanzimat sonucu baskıların ayrı yazılan idi/ile/ise'yi korumasına duyarlı: sınırlılık |
 | 8 Ara | Araba Sevdası: Özgür Yayınları baskısı (orijinal metin, köşeli ayraç açıklamalar silinir) tam metin derleme girdi. Can parçasıyla hizalama ~%8,7 farklı; Can "başlamış idi"→"başlamıştı", "ile"→"-la", "ise"→"-se" yapmış (fw_idi/fw_ile/fw_ise'yi doğrudan etkiler). Can parçası `dışla`; önceki "Araba Sevdası (Can) kalır" kararı bununla geçersiz. Köken sözlüğü sürüm 5 |

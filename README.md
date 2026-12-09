@@ -10,6 +10,42 @@ web uygulaması. TÜBİTAK 2204-A lise araştırma projesi (başvuru: 4 Ocak 202
 - Özellik ve metin kuralları: [shared/spec/](shared/spec/)
 - Son değerlendirme: [reports/degerlendirme.md](reports/degerlendirme.md)
 
+## Güncel sonuçlar (9 Aralık 2026, derlem dondurulmadan önce)
+
+Görev: bir pasajın dönemini tahmin etmek (Tanzimat / Servet-i Fünun / Erken Cumhuriyet). Millî Edebiyat'ta tek
+yazar olduğu için bu dönem değerlendirmeye girmiyor. Değerlendirme **yazar dışarıda** yapılıyor: her katmanda bir
+yazar bütünüyle test için ayrılıyor, aynı yazar hiçbir zaman hem eğitimde hem testte olmuyor. 9 yazar, 9 katman,
+yazar başına en çok 60 pasaj (toplam 453), tohum 2027. %95 güven aralığı yazarların küme bootstrap'ıyla (2000 tekrar)
+hesaplandı. Ayrıntılar: [reports/degerlendirme.md](reports/degerlendirme.md).
+
+| model | makro-F1 | %95 GA | doğruluk | yazar oylaması |
+|---|---|---|---|---|
+| **`lr`**: lojistik regresyon, 55 açıklanabilir özellik (ana model, önceden belirlendi) | **0,639** | 0,506–0,756 | 0,649 | 7/9 |
+| `lr_noktalamasiz`: noktalama özellikleri yok | 0,612 | 0,440–0,765 | 0,625 | 7/9 |
+| `lr_izafetsiz`: tireli izafet sayımı yok | 0,609 | 0,483–0,715 | 0,616 | 7/9 |
+| `lr_baskiya_duyarsiz`: noktalama, izafet ve idi/imiş/ise/iken/ile yok *(sonradan eklendi)* | 0,521 | 0,367–0,659 | 0,530 | 7/9 |
+| `karakter`: karakter 2–4-gram TF-IDF + LR | 0,563 | 0,363–0,722 | 0,598 | 6/9 |
+| `agac`: karar ağacı, 55 özellik | 0,536 | 0,387–0,691 | 0,567 | 6/9 |
+| şans düzeyi (sınıf paylarına göre beklenen) | 0,332 | — | 0,333 | — |
+
+- Açıklanabilir 55 özellikli LR, kara kutuya daha yakın karakter n-gram modelinden daha iyi sonuç veriyor.
+- Yazar başına doğruluk (`lr`) 0,30 ile 0,88 arasında değişiyor. Yanlış bilinen iki yazar var: Mehmet Rauf (%37) ve
+  Recaizade (%30). İkisi de Erken Cumhuriyet'e kayıyor.
+- En etkili özellikler: virgül, tireli izafet, ayrı yazılan "idi", noktalı virgül, -mekte, cümle uzunluğu,
+  Arapça/Farsça köken oranı.
+- Yeniden üretim: testler yeşil (pytest 161, vitest 107). `python -m uslup.evaluate` aynı sonucu verdi (~2 dk).
+
+**Sınırlılıklar.** Okurken şunları göz önünde tutun:
+- *Baskı ile dönem karışıyor.* Bütün Erken Cumhuriyet metinleri YKY baskısı. Servet-i Fünun'un 2 yazarı YZ
+  çevrimyazısı. Edisyon (baskı) tahmini dönem etkisi çıkarıldıktan sonra bile 1,000 tutuyor. Bu yüzden modelin
+  dönemi mi, baskıyı mı öğrendiği tam olarak ayrılamıyor. Baskıya duyarlı özellikler çıkarılınca makro-F1 0,52'ye
+  düşüyor ama şansın üstünde kalıyor.
+- *YZ çevrimyazılarının üçünde hata oranı %1'i aşıyor* (%1,49–1,7).
+- *Veri az.* Ahmet Mithat 13 pasaj, Safvet Ziya 20 pasaj. Güven aralıkları geniş.
+- *Eylül ve "idi".* Osmanlıca ilk yayınla karşılaştırıldı: Mehmet Rauf "idi"yi zaten çoğunlukla bitişik yazıyor
+  (~%4 ayrı). TDK baskısı kalan ayrı "idi"leri de birleştirmiş (~%0,7). Ayrıntı:
+  [reports/eylul_osmanlica_idi.md](reports/eylul_osmanlica_idi.md).
+
 ## Kurulum (Windows)
 
 ```powershell

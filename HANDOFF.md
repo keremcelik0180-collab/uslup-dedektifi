@@ -111,10 +111,11 @@ doldur ve **kullanıcıya sor** (şimdiye kadar hep "katsın" dedi ama karar onu
 ## 7. Sıradaki adımlar (öncelik sırası)
 
 1. **Kullanıcı kitap gönderirse önce onu işle** (Faz A, 20 Ara'ya kadar). Değerli adaylar: Salon Köşelerinde'nin
-   sonraki tefrikaları (Safvet Ziya'yı 20 pasajdan büyütür), Osmanlıca **Eylül** taraması (aşağıdaki 2. madde),
+   sonraki tefrikaları (Safvet Ziya'yı 20 pasajdan büyütür), 
    Tanzimat'ı uzatacak metinler, Millî Edebiyat 2. yazar.
-2. **Eylül 'idi' sorusu:** kullanıcıya Osmanlıca Eylül taraması bulmasını sordum (cevap bekleniyor). Gelirse birkaç
-   sayfada ایدی ayrı mı bitişik mi bak → TDK baskısının birleştirip birleştirmediği raporda yazılır.
+2. ✅ **Eylül 'idi' sorusu** (9 Ara): Osmanlıca tefrika ~%4 ayrı, TDK ~%0,7 → Rauf zaten bitişik yazıyor, TDK kalanı
+   birleştirmiş (`reports/eylul_osmanlica_idi.md`). Açık: YZ çevrimyazılarındaki ~1:1 oranı taramayla doğrula
+   (Mai ve Siyah.pdf, salon koselerinde.pdf). Sonuçlar README.md'de özetlendi.
 3. **Faz B kalanlar** (PLAN §3 Faz B; hepsi `evaluate` tek komutuyla üretilmeli):
    a. Duyarlılık: YZ çevrimyazıları çıkarılınca (Halit Ziya + Safvet Ziya çıkınca Servet-i Fünun tek yazara iner →
       değerlendirilemez; bunu raporda açıkça söyle, belki "yalnız Mai ve Siyah 1 (%0,55) kalsın" varyantı) · Ahmet
