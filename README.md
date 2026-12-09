@@ -43,7 +43,8 @@ hesaplandı. Ayrıntılar: [reports/degerlendirme.md](reports/degerlendirme.md).
 - *YZ çevrimyazılarının üçünde hata oranı %1'i aşıyor* (%1,49–1,7).
 - *Veri az.* Ahmet Mithat 13 pasaj, Safvet Ziya 20 pasaj. Güven aralıkları geniş.
 - *Eylül ve "idi".* Osmanlıca ilk yayınla karşılaştırıldı: Mehmet Rauf "idi"yi zaten çoğunlukla bitişik yazıyor
-  (~%4 ayrı). TDK baskısı kalan ayrı "idi"leri de birleştirmiş (~%0,7). Ayrıntı:
+  (~%4 ayrı). TDK baskısı kalan ayrı "idi"leri de birleştirmiş (~%0,7). YZ çevrimyazılarındaki yüksek ayrı "idi" payının
+  taramaya sadık olduğu doğrulandı (15/15 vaka). Yani bu fark yazarlar arasında gerçek bir üslup farkı. Ayrıntı:
   [reports/eylul_osmanlica_idi.md](reports/eylul_osmanlica_idi.md).
 
 ## Kurulum (Windows)

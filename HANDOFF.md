@@ -114,8 +114,8 @@ doldur ve **kullanıcıya sor** (şimdiye kadar hep "katsın" dedi ama karar onu
    sonraki tefrikaları (Safvet Ziya'yı 20 pasajdan büyütür), 
    Tanzimat'ı uzatacak metinler, Millî Edebiyat 2. yazar.
 2. ✅ **Eylül 'idi' sorusu** (9 Ara): Osmanlıca tefrika ~%4 ayrı, TDK ~%0,7 → Rauf zaten bitişik yazıyor, TDK kalanı
-   birleştirmiş (`reports/eylul_osmanlica_idi.md`). Açık: YZ çevrimyazılarındaki ~1:1 oranı taramayla doğrula
-   (Mai ve Siyah.pdf, salon koselerinde.pdf). Sonuçlar README.md'de özetlendi.
+   birleştirmiş (`reports/eylul_osmanlica_idi.md`). YZ çevrimyazılarındaki ~1:1 oran
+   taramayla doğrulandı (15/15 vaka aynı) → Halit/Safvet gerçekten ayrı yazıyor. Sonuçlar README.md'de.
 3. **Faz B kalanlar** (PLAN §3 Faz B; hepsi `evaluate` tek komutuyla üretilmeli):
    a. Duyarlılık: YZ çevrimyazıları çıkarılınca (Halit Ziya + Safvet Ziya çıkınca Servet-i Fünun tek yazara iner →
       değerlendirilemez; bunu raporda açıkça söyle, belki "yalnız Mai ve Siyah 1 (%0,55) kalsın" varyantı) · Ahmet

@@ -43,7 +43,42 @@ Orijinaldeki iki ayrı "idi" TDK baskısında bulundu. **İkisi de birleştirilm
 4. **Model için anlamı.** `fw_idi` özelliğinde Eylül'ün değeri baskı yüzünden biraz düşük. Ama orijinal de düşük
    olduğundan Mehmet Rauf'un Erken Cumhuriyet'e kaymasının ana nedeni büyük olasılıkla bu değil. Bu, baskıya duyarsız
    modelde de yanlışlığın sürmesiyle (%32) tutarlı.
-5. **Açık soru.** Mai ve Siyah ve Salon Köşelerinde YZ çevrimyazılarındaki ~1:1 oranın taramadaki yazımı doğru
-   yansıttığı ayrıca kontrol edilmeli. Çevrimyazı modelinin "idi"yi ayırma eğilimi olabilir.
+5. YZ çevrimyazılarındaki yüksek ayrı "idi" payının taramaya sadık olduğu doğrulandı (aşağıda).
 
-Sınırlılık: örneklem küçük (5 sayfa, 2 ayrı vaka). Sonuç yön gösterir, kesin oran vermez.
+## Ek kontrol: YZ çevrimyazıları "idi"yi taramadaki gibi mi yazıyor? (9 Ara)
+
+**Soru.** Çevrimyazılarda ayrı "idi" payı yüksek: Mai ve Siyah 1/2/3'te 234/205/207 ayrı "idi" var, bitişik ek-fiil
+biçimleri yaklaşık 305/448/599. Salon Köşelerinde'de 15 ayrı, ~43 bitişik. Bu, Eylül tefrikasındaki ~%4'ten çok
+yüksek. Çevrimyazıyı yapan YZ "idi"yi ayırıyor olabilir mi?
+
+**Yöntem.**
+- Tohum `random.Random(20261209)` ile her Mai ve Siyah çevrimyazısından 3 ayrı "idi" örneği seçildi. Üçü
+  (kitap s. 109, 188–189, 338) taramada arandı.
+- Ayrıca taramadan 3 sayfa çifti satır satır çevrimyazıyla eşleştirildi: s. 144–145, 194–195, 188–189.
+- Salon Köşelerinde'nin ilk sayfası (dergi s. 334) da tarandı.
+
+**Sonuç.** Bakılan 15 ek-fiil vakasının hepsinde çevrimyazı taramayla aynı biçimde yazılmış. Ayrı yazılmışlar
+yine ayrı, bitişik yazılmışlar yine bitişik:
+
+| Tarama | Çevrimyazı |
+|---|---|
+| بو محاوره آرتق قرین خاتمه اولمش ایدی (s. 109) | "karîn-i hâtime olmuş idi" |
+| تصور ایتمش ایدی · بوش ایدی · بی‌تکلف ایدی (s. 188–189) | "tasavvur etmiş idi" · "boş idi" · "bî-teklîf idi" |
+| کورمه‌مشدی · ایستردی (s. 188–189) | "görmemişdi" · "isterdi" (bitişik) |
+| حدت ایتمش ایدی‌که (s. 338) | "hiddet etmiş idi ki" |
+| آتیله‌یوره‌جك کبی ایدی · کچیورلردی (s. 144) | "atılıverecek gibi idi" · "geçiyorlardı" |
+| مشغول ایکن · ایدیوردی (s. 194) | "meşgûl iken" · "ediyordu" |
+| کونی ایدی · طرفندن ایدی · یازیلی ایدی (Salon, s. 334) | "günü idi" · "tarafından idi" · "yazılı idi" |
+
+Taranan sayfalarda Halit Ziya ve Safvet Ziya "idi"yi gerçekten sık sık ayrı yazıyor; en çok "-mış idi" kalıbında ve
+isimden sonra.
+
+**Yorum.**
+- Çevrimyazılar bu açıdan güvenilir. Yüksek ayrı "idi" payı yazarların kendi yazımı, YZ'nin yarattığı bir iz değil.
+- Mehmet Rauf ise aynı dergide, aynı yıllarda "idi"yi neredeyse hep bitişik yazıyor. Yani `fw_idi`'deki
+  Rauf ↔ Halit Ziya/Safvet Ziya farkı büyük ölçüde gerçek bir üslup farkı, baskı izi değil. Rauf'un Erken
+  Cumhuriyet'e kaymasının bir nedeni bu özgün bitişik yazım olabilir (yorumdur, ayrıca sınanmadı).
+- Edisyon tahmininde "dönem artığı 1,000" uyarısı yine de duruyor. Ama en azından "idi" özelliği için bu sonuç
+  baskıdan değil yazardan geliyor gibi görünüyor.
+
+Sınırlılık: Eylül örneklemi küçük (5 sayfa, 2 ayrı vaka); çevrimyazı kontrolü 15 vaka (Mai ve Siyah 11, Salon 3, ayrıca "salıyorlardı"). Sonuçlar yön gösterir, kesin oran vermez.
