@@ -1,6 +1,6 @@
 {
- "sürüm": 1,
- "tarih": "2026-12-08",
+ "sürüm": 2,
+ "tarih": "2026-12-11",
  "not": "Özellik sırası: aşağıdaki 'özellikler' listesi; 'işlev' grubu yerine islev_sozcukleri.json'daki sözcükler aynı sırayla gelir. Tanımların kesin hâli shared/spec/metin_kurallari.md ve shared/spec/ozellikler.md içindedir.",
  "gruplar": {
   "uzunluk": "Cümle ve kelime uzunluğu",
@@ -89,9 +89,9 @@
   },
   {
    "id": "ek_mekte", "grup": "ek", "ad": "-mekte/-makta", "birim": "100 kelimede",
-   "ne_olcer": "-mekte/-makta içeren kelimelerin 100 kelimedeki sayısı.",
+   "ne_olcer": "-mekte/-makta (eski imlada -mekde/-makda) içeren kelimelerin 100 kelimedeki sayısı.",
    "edebi_karsilik": "Resmî, yazılı dilin şimdiki zamanı; anlatıda '-yor' ile karşılaştırılır.",
-   "siniri": "'-mekten', '-maktan' gibi biçimler sayılmaz."
+   "siniri": "Harf dizisine bakar: '-mekten', '-maktan' da sayılır; 'mektep' sayılmaz."
   }
  ]
 }

@@ -61,6 +61,8 @@
    "beklenen": {"mattr": 0.5}},
   {"ad": "tek kelime -makta", "metin": "okumakta",
    "beklenen": {"ek_mekte": 100.0}},
+  {"ad": "eski imla -makda/-mekde, mekteb sayılmaz", "metin": "Gelmekde olan mektebde olmakda idi.",
+   "beklenen": {"ek_mekte": 40.0}},
   {"ad": "izafet ve birleşik kelime", "metin": "Nur-ı dil-küşa",
    "beklenen": {"ek_izafet": 50.0}},
   {"ad": "kısa 'hane' sayılmaz", "metin": "Hane kahvehanede.",

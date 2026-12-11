@@ -30,18 +30,18 @@ Cumhuriyet) açıklanabilir dil özellikleriyle tahmin eden model + bunu öğret
 
 **Derlem** (`reports/derlem_ozeti.csv`): Tanzimat 3 yazar (Ahmet Mithat 13 pasaj · Recaizade · Nabizade Nazım),
 Servet-i Fünun 3 (Halit Ziya — Mai ve Siyah 1–3 YZ çevrimyazısı · Mehmet Rauf — Eylül TDK · Safvet Ziya — Salon
-Köşelerinde 1. tefrika, YZ, 20 pasaj), Millî Edebiyat 1 (Ahmet Hikmet → değerlendirme dışı), Erken Cumhuriyet 3 (hepsi
+Köşelerinde 1. tefrika, YZ, 20 pasaj), Millî Edebiyat 0 (11 Ara: Ahmet Hikmet kullanıcı kararıyla Servet-i Fünun; Çağlayanlar dışlandı, SF hikâyeleri Opus'ta), Erken Cumhuriyet 3 (hepsi
 YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telifli. Köken sözlüğü **sürüm 6** (777 girdi).
 
 **Son sonuç** (`reports/degerlendirme.md`, yazar dışarıda, yazar başına ≤ 60 pasaj, tohum 2027):
 
 | model | makro-F1 | %95 GA | oylama |
 |---|---|---|---|
-| `lr` (ana, önceden belirlendi) | **0,639** | 0,506–0,756 | 7/9 |
-| `lr_noktalamasiz` | 0,612 | 0,440–0,765 | 7/9 |
-| `lr_izafetsiz` | 0,609 | 0,483–0,715 | 7/9 |
-| `lr_baskiya_duyarsiz` (sonradan eklendi) | 0,521 | 0,367–0,659 | 7/9 |
-| `agac` · `karakter` | 0,536 · 0,563 | | 6/9 · 6/9 |
+| `lr` (ana, önceden belirlendi) | **0,626** | 0,502–0,733 | 7/9 |
+| `lr_noktalamasiz` | 0,622 | 0,474–0,740 | 7/9 |
+| `lr_izafetsiz` | 0,591 | 0,473–0,692 | 7/9 |
+| `lr_baskiya_duyarsiz` (sonradan eklendi) | 0,483 | 0,357–0,610 | 7/9 |
+| `agac` · `karakter` | 0,553 · 0,563 | | 6/9 · 6/9 |
 | `sans` (beklenen) · `cogunluk` | 0,332 · 0,000 (yapısal, yanıltıcı) | | |
 
 Yanlış yazarlar: Mehmet Rauf (%37) ve Recaizade (%30), ikisi de → Erken Cumhuriyet.
@@ -110,7 +110,8 @@ doldur ve **kullanıcıya sor** (şimdiye kadar hep "katsın" dedi ama karar onu
 
 ## 7. Sıradaki adımlar (öncelik sırası)
 
-1. **Kullanıcı kitap gönderirse önce onu işle** (Faz A, 20 Ara'ya kadar). Değerli adaylar: Salon Köşelerinde'nin
+1. **Kullanıcı kitap gönderirse önce onu işle** (Faz A, 20 Ara'ya kadar). 9 Ara: Servet-i Fünun veritabanından 262 sayfa indirildi
+   (`data/yerel/raw/servetifunun/birlesik/`, KITAP_LISTESI §5); kullanıcı Opus'a çevirtip gönderecek. Gelince §4 kontrolü + `works.csv`. Değerli adaylar: Salon Köşelerinde'nin
    sonraki tefrikaları (Safvet Ziya'yı 20 pasajdan büyütür), 
    Tanzimat'ı uzatacak metinler, Millî Edebiyat 2. yazar.
 2. ✅ **Eylül 'idi' sorusu** (9 Ara): Osmanlıca tefrika ~%4 ayrı, TDK ~%0,7 → Rauf zaten bitişik yazıyor, TDK kalanı

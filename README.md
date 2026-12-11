@@ -16,16 +16,17 @@ Görev: bir pasajın dönemini tahmin etmek (Tanzimat / Servet-i Fünun / Erken 
 yazar olduğu için bu dönem değerlendirmeye girmiyor. Değerlendirme **yazar dışarıda** yapılıyor: her katmanda bir
 yazar bütünüyle test için ayrılıyor, aynı yazar hiçbir zaman hem eğitimde hem testte olmuyor. 9 yazar, 9 katman,
 yazar başına en çok 60 pasaj (toplam 453), tohum 2027. %95 güven aralığı yazarların küme bootstrap'ıyla (2000 tekrar)
-hesaplandı. Ayrıntılar: [reports/degerlendirme.md](reports/degerlendirme.md).
+hesaplandı. 11 Aralık: `ek_mekte` eski imlayı (`-makda/-mekde`) da sayacak şekilde düzeltildi (özellik sürümü 2),
+sayılar buna göre güncellendi; önceki sürümde LR 0,639 idi. Ayrıntılar: [reports/degerlendirme.md](reports/degerlendirme.md).
 
 | model | makro-F1 | %95 GA | doğruluk | yazar oylaması |
 |---|---|---|---|---|
-| **`lr`**: lojistik regresyon, 55 açıklanabilir özellik (ana model, önceden belirlendi) | **0,639** | 0,506–0,756 | 0,649 | 7/9 |
-| `lr_noktalamasiz`: noktalama özellikleri yok | 0,612 | 0,440–0,765 | 0,625 | 7/9 |
-| `lr_izafetsiz`: tireli izafet sayımı yok | 0,609 | 0,483–0,715 | 0,616 | 7/9 |
-| `lr_baskiya_duyarsiz`: noktalama, izafet ve idi/imiş/ise/iken/ile yok *(sonradan eklendi)* | 0,521 | 0,367–0,659 | 0,530 | 7/9 |
+| **`lr`**: lojistik regresyon, 55 açıklanabilir özellik (ana model, önceden belirlendi) | **0,626** | 0,502–0,733 | 0,638 | 7/9 |
+| `lr_noktalamasiz`: noktalama özellikleri yok | 0,622 | 0,474–0,740 | 0,634 | 7/9 |
+| `lr_izafetsiz`: tireli izafet sayımı yok | 0,591 | 0,473–0,692 | 0,600 | 7/9 |
+| `lr_baskiya_duyarsiz`: noktalama, izafet ve idi/imiş/ise/iken/ile yok *(sonradan eklendi)* | 0,483 | 0,357–0,610 | 0,499 | 7/9 |
 | `karakter`: karakter 2–4-gram TF-IDF + LR | 0,563 | 0,363–0,722 | 0,598 | 6/9 |
-| `agac`: karar ağacı, 55 özellik | 0,536 | 0,387–0,691 | 0,567 | 6/9 |
+| `agac`: karar ağacı, 55 özellik | 0,553 | 0,415–0,693 | 0,581 | 6/9 |
 | şans düzeyi (sınıf paylarına göre beklenen) | 0,332 | — | 0,333 | — |
 
 - Açıklanabilir 55 özellikli LR, kara kutuya daha yakın karakter n-gram modelinden daha iyi sonuç veriyor.

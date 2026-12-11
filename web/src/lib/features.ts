@@ -19,7 +19,7 @@ const STEM_MAX_SUFFIX = 6;
 const HARDEN: Record<string, string> = { b: 'p', c: 'ç', d: 't', ğ: 'k' };
 const IZAFET_TAILS = new Set(['ı', 'i', 'u', 'ü', 'yı', 'yi', 'yu', 'yü']);
 const AR_PATTERN = /(?:iyyet|iyet|iyat|ıyat|hane|perver|engiz|zade)\p{L}{0,5}$/u;
-const MEKTE = /m(?:ekte|akta)(?![pb])/u;
+const MEKTE = /m(?:ekte|akta|ekde|akda)(?![pb])/u;
 const PUNCT: [string, string][] = [
   ['p_virgul', ','], ['p_noktali_virgul', ';'], ['p_iki_nokta', ':'], ['p_uc_nokta', '…'],
   ['p_unlem', '!'], ['p_soru', '?'], ['p_tire', '—'], ['p_tirnak', '"'],

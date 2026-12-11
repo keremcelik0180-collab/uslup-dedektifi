@@ -34,15 +34,15 @@ yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; 
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım | 69.900 | YZ çevrimyazısı (§4; 2. ve 3. kısım %1,7, kullanıcı kararıyla) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin) | 69.900 | Can parçası dışlandı |
 | Servet-i Fünun | Safvet Ziya | Salon Köşelerinde, 1. tefrika | 1.900 | YZ çevrimyazısı %1,49, kullanıcı kararıyla; 20 pasaj |
-| Millî Edebiyat | Ahmet Hikmet | Çağlayanlar (OCR) | 26.000 | tek yazar → değerlendirme dışı |
+| ~~Millî Edebiyat~~ | ~~Ahmet Hikmet~~ | ~~Çağlayanlar (OCR)~~ | — | 11 Ara: yazar Servet-i Fünun sayıldı, Çağlayanlar dışlandı |
 | Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver (YKY) | 105.600 | |
 
 Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfettin (Vikikaynak; baskısı doğrulanmadı),
 Salon Köşelerinde'nin sonraki tefrikaları (tarama `Downloads\salon koselerinde.pdf`, 46 sayfa).
 
-**Güncel sonuç (9 Ara, 3 dönem, 9 yazar):** LR makro-F1 **0,639** [%95 GA 0,506–0,756], yazar oylaması 7/9; şans
-0,332. Noktalamasız 0,612 · izafetsiz 0,609 · baskıya duyarlı özellikler çıkarılınca 0,521 [0,367–0,659] · karar ağacı
-0,536 · karakter n-gram 0,563. Yanlış yazarlar: Mehmet Rauf ve Recaizade (ikisi de → Erken Cumhuriyet).
+**Güncel sonuç (11 Ara, 3 dönem, 9 yazar; özellik sürümü 2):** LR makro-F1 **0,626** [%95 GA 0,502–0,733], yazar oylaması 7/9; şans
+0,332. Noktalamasız 0,622 · izafetsiz 0,591 · baskıya duyarlı özellikler çıkarılınca 0,483 [0,357–0,610] · karar ağacı
+0,553 · karakter n-gram 0,563. Yanlış yazarlar: Mehmet Rauf ve Recaizade (ikisi de → Erken Cumhuriyet).
 **Açık uyarı:** edisyon tahmini (YKY vs YZ çevrimyazısı) dönem artığında 1,000 — edisyon dönemle çakışık olduğu için
 yazar/edisyon ayrılamıyor. Eylül TDK'da ayrı "idi" az: Osmanlıca tefrika (1900) da büyük ölçüde bitişik yazıyor
 (~%4 ayrı), TDK kalanları birleştirmiş (~%0,7) → `reports/eylul_osmanlica_idi.md`, §7.
@@ -201,9 +201,13 @@ raporda açıkça yazılır. Koşullar:
 | 9 Ara | Salon Köşelerinde 1. tefrika (Safvet Ziya, Opus 5.5 çevrimyazısı, ≈1.900 kelime) geldi: §4 kontrolü 5 rastgele sütun, 536 kelimede 8 hata = %1,49 > %1 → şimdilik `dışla`; kullanıcı kararı bekleniyor. Safvet Ziya → Servet-i Fünun (Claude seçti) |
 | 9 Ara | Eylül Osmanlıca tefrika taraması (Servet-i Fünun, 1900) geldi: 5 tohumlu sayfada ~51 bitişik, 2 ayrı ایدی (~%4). TDK 2024 baskısında bu iki ayrı 'idi'nin ikisi de birleştirilmiş ("ciddiyeti idi"→"ciddiyetiydi", "mi idi"→"miydi"). Sonuç: TDK'daki düşük oranın asıl nedeni yazarın yazımı; baskı müdahalesi küçük ama var (sınırlılık). Aynı dergi sayısındaki başka bir tefrika 'idi'yi ayrı yazıyor → bitişik yazım yazara özgü. Derlem değişmedi (tarama dönem metni olarak eklenmedi) |
 | 9 Ara | YZ çevrimyazılarında 'idi' kontrolü: Mai ve Siyah (tohum 20261209; s. 109, 144–145, 188–189, 194–195, 338) ve Salon Köşelerinde (s. 334) taramalarıyla karşılaştırıldı; bakılan 15 ek-fiil vakasının hepsi taramayla aynı (ayrı→ayrı, bitişik→bitişik). Halit Ziya ve Safvet Ziya 'idi'yi gerçekten sık ayrı yazıyor; Rauf bitişik → fw_idi farkı üslup farkı, baskı/YZ izi değil |
+| 9 Ara | servetifunundergisi.com'dan (Boğaziçi, açık lisans yok → yerel) 262 sayfa indirildi, eser başına PDF'te birleştirildi (`data/yerel/raw/servetifunun/birlesik/`). Öncelik: Salon Köşelerinde devam (53 s.), Sezai Mihriban (Tanzimat 4. yazar), Tevfik Fikret (SF yeni yazar). Ahmet Hikmet SF dönemi hikâyeleri (34 s.) ve Ali Ekrem (35 s.) için dönem etiketi danışmana sorulacak. Hüseyin Cahit telifli (2028). Çevrimyazıyı kullanıcı Opus ile yapacak; §4 protokolü geçerli. Ayrıntı: KITAP_LISTESI §5 |
 | 9 Ara | Yazım ablation'ları: izafetsiz 0,570 (≈ LR 0,576 → tireli izafete dayanmıyor); noktalamasız 0,563; baskıya duyarlı tüm özellikler çıkarılınca 0,497 [0,344–0,636], şans 0,331, oylama yine 6/8 → sinyalin bir kısmı baskıya duyarlı özelliklerden, ama onlarsız da şansın üstünde (GA alt sınırı şansa yakın) |
 | 8 Ara | Sonuç LR 0,576 [0,449–0,680]. Çoğunluk tabanı yazar dışarıda düzende yapısal olarak 0 → raporda şans düzeyi (1/3) de verilecek (sonradan eklendi, rapor biçimi). Tanzimat sonucu baskıların ayrı yazılan idi/ile/ise'yi korumasına duyarlı: sınırlılık |
 | 8 Ara | Araba Sevdası: Özgür Yayınları baskısı (orijinal metin, köşeli ayraç açıklamalar silinir) tam metin derleme girdi. Can parçasıyla hizalama ~%8,7 farklı; Can "başlamış idi"→"başlamıştı", "ile"→"-la", "ise"→"-se" yapmış (fw_idi/fw_ile/fw_ise'yi doğrudan etkiler). Can parçası `dışla`; önceki "Araba Sevdası (Can) kalır" kararı bununla geçersiz. Köken sözlüğü sürüm 5 |
 | 8 Ara | Mai ve Siyah 3 (Opus 5.5): §4 kontrolü %1,7; kullanıcı derlemde kalmasını onayladı (2. kısımla aynı istisna). Köken sözlüğü sürüm 4 |
 | 8 Ara | Eylül: TDK 2024 baskısı (1901 ilk baskı esas, müdahalesiz, sözlük dipnotlu) tam metin derleme girdi; Can'ın 7 sayfalık parçası yinelenmesin diye `dışla`. Sonuç: edisyon tahmininde Can tek yazara indi → YKY dışında sınanabilir grup kalmadı. Köken sözlüğü sürüm 3 |
 | 8 Ara | Köken sözlüğü adayları güncel derlemin 9 eserinden yeniden üretildi (dondurmadan önce, sonuçlara bakılmadan; sözlük sürüm notu) |
+| 11 Ara | Kullanıcı kararı: **Ahmet Hikmet ve Ali Ekrem Servet-i Fünun yazarı.** Ahmet Hikmet'in dönemi Millî Edebiyat → Servet-i Fünun; Çağlayanlar (1922, sade dil) bu etiketle çeliştiği için `dışla` (Millî Edebiyat zaten tek yazarla değerlendirme dışıydı, sonuç değişmez). Ali Ekrem, Tevfik Fikret, Faik Âli authors.csv'ye eklendi (Fikret ve Faik Âli: Claude seçti). Metinleri §4 kontrolünden sonra girecek |
+| 11 Ara | **Özellik sürümü 2 (sonuçlara bakılmadan):** `ek_mekte` eski imlalı `-mekde/-makda`'yı da sayar. Gerekçe: Opus çevrimyazıları kısmen eski imlalı (Mai ve Siyah 3'te 70 'mekde', 0 'mekte'); özellik yazım farkını ölçüyordu. LR 0,639 → 0,626 [0,502–0,733], 7/9; baskıya duyarsız 0,521 → 0,483. Diğer eski imla farkları (-dı/-tı, kitab/kitap) özellikleri neredeyse etkilemiyor (köken aramasında yumuşama kuralı var) |
+| 11 Ara | Opus çevrimyazıları (Ahmet Hikmet 8, Fikret 3, Sezai 2, Faik Âli 3 dosya) geldi; eksik sayfaların çoğu sitede bulundu (sayfa kaydına bağlı değildi) → `birlesik_ek/` 14 PDF. Sitede de yok: 516 s.345, 289 s.36. §4 kontrolü tam set gelince |

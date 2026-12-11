@@ -23,7 +23,7 @@ _SOFTEN = {"p": "b", "ç": "c", "t": "d", "k": "ğ"}
 _HARDEN = {v: k for k, v in _SOFTEN.items()}
 _IZAFET_TAILS = frozenset({"ı", "i", "u", "ü", "yı", "yi", "yu", "yü"})
 _AR_PATTERN = re.compile(r"(?:iyyet|iyet|iyat|ıyat|hane|perver|engiz|zade)[^\W\d_]{0,5}$")
-_MEKTE = re.compile(r"m(?:ekte|akta)(?![pb])")
+_MEKTE = re.compile(r"m(?:ekte|akta|ekde|akda)(?![pb])")
 PUNCT = {
     "p_virgul": ",", "p_noktali_virgul": ";", "p_iki_nokta": ":", "p_uc_nokta": "…",
     "p_unlem": "!", "p_soru": "?", "p_tire": "—", "p_tirnak": '"',

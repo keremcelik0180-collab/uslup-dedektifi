@@ -1,4 +1,4 @@
-# Özellik tanımları — Python ve TypeScript ortak spesifikasyonu (sürüm 1)
+# Özellik tanımları — Python ve TypeScript ortak spesifikasyonu (sürüm 2)
 
 Terimler `metin_kurallari.md`'dedir. `W` = `words(metin)`, `N = |W|`, `S = sentences(metin)`.
 `anahtar(w) = strip_circumflex(tr_lower(w))`. "100 kelimede" = `100 × sayı / N` (N = 0 ise 0).
@@ -43,5 +43,6 @@ sayımına girmez; bunlar ayrı özelliklerdir).
 - `ek_arapca_kalip`: `len(k) ≥ 6` ve `k`, `(iyyet|iyet|iyat|ıyat|hane|perver|engiz|zade)` ardından
   en çok 5 harf ile bitiyor (düzenli ifade `(iyyet|iyet|iyat|ıyat|hane|perver|engiz|zade)\p{L}{0,5}$`).
   Önce `-` varsa son parçaya değil **tüm anahtara** bakılır.
-- `ek_mekte`: `k` içinde `mekte` ya da `makta` geçiyor ve hemen ardından `p` ya da `b` gelmiyor
-  (`mektep`, `mektebe` sayılmaz).
+- `ek_mekte`: `k` içinde `mekte`, `makta`, `mekde` ya da `makda` geçiyor ve hemen ardından `p` ya da `b`
+  gelmiyor (`mektep`, `mektebe` sayılmaz). `mekde`/`makda`: eski imlalı çevrimyazılar (`olmakda`);
+  sürüm 2'de eklendi (2026-12-11), sonuçlara bakılmadan, yazım farkı özelliği bozmasın diye.

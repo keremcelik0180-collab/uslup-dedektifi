@@ -1,6 +1,6 @@
 # Kitap Listesi — derlem için istenen metinler
 
-> Güncel: 8 Aralık 2026 · **Derlem dondurma: 20 Aralık** (sonra gelenler dış test / Dedektif pasajı olur)
+> Güncel: 9 Aralık 2026 · **Derlem dondurma: 20 Aralık** (sonra gelenler dış test / Dedektif pasajı olur)
 > Plan: [PLAN.md](PLAN.md) Faz A
 
 ## 1. Dönemlere göre durum
@@ -15,8 +15,8 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv., tam metin) | ✅ |
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım (YZ çevrimyazısı, s. 1–416) | ✅ tam roman; 2. ve 3. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin, ~68.700 kelime) | ✅ |
-| Servet-i Fünun | — | **3. yazar yok** | ❌ en acil |
-| Millî Edebiyat | Ahmet Hikmet | Çağlayanlar (KTB 1987, OCR) | ✅ tek yazar → değerlendirme dışı |
+| Servet-i Fünun | Safvet Ziya | Salon Köşelerinde 1. tefrika (YZ çevrimyazısı, 20 pasaj) | ⚠️ kısa → kalan 53 sayfa indirildi (§5) |
+| ~~Millî Edebiyat~~ | ~~Ahmet Hikmet~~ | ~~Çağlayanlar (KTB 1987, OCR)~~ | 11 Ara: yazar Servet-i Fünun sayıldı → Çağlayanlar dışlandı |
 | Millî Edebiyat | Reşat Nuri | Çalıkuşu (Nurgök 1962, OCR, 60 sayfa) | ⏳ 1 Ocak 2027'de kamu malı → dış test |
 | Millî Edebiyat | Ömer Seyfettin | Vikikaynak hikâyeleri | ⏳ hangi baskıdan geldiği doğrulanmalı |
 | Erken Cumhuriyet | Esendal · Sabahattin Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver (YKY) | ✅ yeterli, yeni metin gerekmez |
@@ -76,3 +76,34 @@ Kontrol sonuçları:
 | İntibah, Cezmi, Bir Şi'r-i Hayal — Osmanlıca taramalar | Henüz çevrimyazısı yok (§4 ile yapılabilir) |
 | Felâtun Bey — Can önizlemesi | Ötüken parçasıyla aynı sayfalar; edisyon karşılaştırması için saklandı |
 | Aşk-ı Memnu, Ömer Seyfettin — Vikikaynak | Hangi baskıdan geldiği belirsiz; doğrulanana kadar dışarıda |
+
+## 5. Servet-i Fünun veritabanından indirilenler (9 Ara)
+
+Kaynak: [servetifunundergisi.com](http://www.servetifunundergisi.com) (Boğaziçi Üniv. TDE, TÜBİTAK 1001 no. 115K608).
+Bu kaynak derginin 1896–1901 sayılarının sayfa taramalarını içeriyor. Açık lisans yok, bu yüzden taramalar yerelde
+tutuluyor (`paylaşım=yerel`). Toplam 262 sayfa, eser başına birleştirildi. Yer:
+`data/yerel/raw/servetifunun/birlesik/` (git dışı). İçindekiler `icindekiler.tsv`, sayfa listesi `liste.tsv`'de.
+İndirme ve birleştirme betikleri de aynı klasörde. Her PDF'te sayfa başına "Sayı X, s. Y" yer imi var.
+
+Opus'a çevirtirken §4 kuralları geçerli. Ek olarak:
+- Her sayfanın başına `[sayı X, s. Y]` işareti konmalı.
+- Dergi sayfası iki sütunlu, sağ sütundan başlanır.
+- Aynı sayfadaki başka yazılar (haber, şiir, resim altı) atlanmalı.
+
+| # | Dosya | Sayfa | Ne kazandırır | Etiket |
+|---|---|---|---|---|
+| 1 | `safvet_ziya__salon_koselerinde_devam_386-412.pdf` | 53 | Safvet Ziya 20 → 60 pasaj (tavan) | ✅ Servet-i Fünun (Claude seçti, 9 Ara) |
+| 2 | `samipasazade_sezai__mihriban.pdf` | 5 | **Tanzimat 4. yazar** (orijinal metin; Sergüzeşt baskısı sadeleştirilmiş olduğu için dışlanmıştı) | ✅ Tanzimat (authors.csv) |
+| 3 | `_TOPLU__tevfik_fikret__kisa_hikayeler.pdf` | 7 | **Servet-i Fünun yeni yazar** (Vedia'dan Bir Parça, Tarlada, Meftur-ı Gayret; ö. 1915) | ⏳ Servet-i Fünun önerilir; danışmana sorulacak |
+| 4 | `_TOPLU__ahmet_hikmet__kisa_hikayeler.pdf` | 34 | 13 hikâye (1896–1901). Servet-i Fünun sayılırsa **yeni yazar** | ✅ 11 Ara kullanıcı kararı: Servet-i Fünun. 8 hikâye Opus'ta çevrildi; eksik sayfalar `birlesik_ek/` |
+| 5 | `_TOPLU__ali_ekrem__kisa_hikayeler.pdf` | 35 | 13 hikâye ("A. Nadir" takma adıyla; ö. 1937) | ⏳ dönemi belirsiz → danışman |
+| 6 | `_TOPLU__faik_ali__kisa_hikayeler.pdf` · `cenap_sahabettin__lane_i_elhan.pdf` · `huseyin_suat__ama.pdf` | 6 · 1 · 1 | Çok kısa; Faik Âli (ö. 1950) belki yeni yazar | ⏳ |
+| 7 | `_TOPLU__safvet_ziya__kisa_hikayeler.pdf` | 53 | Yedek: Salon Köşelerinde yetmezse | ✅ |
+| 8 | `recaizade__araba_sevdasi.pdf` | 62 | Yazar eklemez; Özgür baskısının "idi/ile/ise"yi koruduğunu kontrol eder | ✅ Tanzimat |
+
+**Eksikler:**
+- *Araba Sevdası:* 4 sayfa sitenin taramasında da yok (araba-sevdasi-2, -55, -56, -63 kayıtları).
+- *Hüseyin Cahit* (*Hayal İçinde* 50 sayfa ve hikâyeler) indirilmedi: yazar 1957'de öldü, metinleri 2028'e kadar telifli.
+
+Yeni yazarlar `authors.csv`'ye metin gelince eklenecek (ölüm yılı kaynağıyla). Tevfik Fikret ve Faik Âli
+için dönem etiketi "Claude seçti" diye işaretlenir. Ahmet Hikmet ve Ali Ekrem: kullanıcı kararıyla Servet-i Fünun (11 Ara).
