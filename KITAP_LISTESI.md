@@ -23,6 +23,10 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 
 ## 2. Öncelik sırası (20 Aralık'a kadar)
 
+> **11 Ara:** Servet-i Fünun dergisi işleri için güncel sıra **§6 "Yeni öncelik sırası"**ndadır (Fikret → Sezai → Salon devam →
+> Ahmet Hikmet yeniden → Faik Âli → Ali Ekrem). Aşağıdaki tablo kitap baskıları içindir. Millî Edebiyat artık hedef
+> değil: Ahmet Hikmet Servet-i Fünun sayıldı, Ömer Seyfettin (6. satır) tek başına sınıf kurmaz.
+
 | # | Ne | Neden | Alternatif |
 |---|---|---|---|
 | 1 | ~~Mai ve Siyah 3. kısım~~ | ✅ geldi (8 Ara) | — |
@@ -77,33 +81,62 @@ Kontrol sonuçları:
 | Felâtun Bey — Can önizlemesi | Ötüken parçasıyla aynı sayfalar; edisyon karşılaştırması için saklandı |
 | Aşk-ı Memnu, Ömer Seyfettin — Vikikaynak | Hangi baskıdan geldiği belirsiz; doğrulanana kadar dışarıda |
 
-## 5. Servet-i Fünun veritabanından indirilenler (9 Ara)
+## 6. Servet-i Fünun veritabanından indirilenler (9 Ara; öncelik 11 Ara'da güncellendi)
 
 Kaynak: [servetifunundergisi.com](http://www.servetifunundergisi.com) (Boğaziçi Üniv. TDE, TÜBİTAK 1001 no. 115K608).
-Bu kaynak derginin 1896–1901 sayılarının sayfa taramalarını içeriyor. Açık lisans yok, bu yüzden taramalar yerelde
-tutuluyor (`paylaşım=yerel`). Toplam 262 sayfa, eser başına birleştirildi. Yer:
-`data/yerel/raw/servetifunun/birlesik/` (git dışı). İçindekiler `icindekiler.tsv`, sayfa listesi `liste.tsv`'de.
-İndirme ve birleştirme betikleri de aynı klasörde. Her PDF'te sayfa başına "Sayı X, s. Y" yer imi var.
+Derginin 1896–1901 sayılarının sayfa taramaları. Açık lisans yok, bu yüzden her şey yerelde (`paylaşım=yerel`, git dışı):
 
-Opus'a çevirtirken §4 kuralları geçerli. Ek olarak:
-- Her sayfanın başına `[sayı X, s. Y]` işareti konmalı.
-- Dergi sayfası iki sütunlu, sağ sütundan başlanır.
-- Aynı sayfadaki başka yazılar (haber, şiir, resim altı) atlanmalı.
+- `data/yerel/raw/servetifunun/birlesik/` — eser başına PDF'ler (262 sayfa; `icindekiler.tsv`, `liste.tsv`).
+- `data/yerel/raw/servetifunun/birlesik_ek/` — **17 ek PDF (`*_EK.pdf`)**: sitede eser kaydına bağlı olmadığı için ilk
+  indirmede gelmeyen devam sayfaları. Opus'a ana PDF'i değil **bunları** göndermek gerekiyor. Sitede de olmayanlar:
+  İki Mektup s. 345, Bir Menekşenin Sergüzeşti s. 36. Lane-i Münkesir 533. sayıda tefrika edilmemiş görünüyor
+  (s. 200–208'de yok; s. 193–199 bakılmadı).
+- `data/yerel/raw/elle/<eser_id>.txt` — gelen çevrimyazıların **dokunulmamış** kopyaları (Faik Âli'nin ikinci
+  okumaları `*_okuma2.txt`). Düzeltmeler yalnız `data/duzeltmeler.csv`'de, taramadaki karşılığı gerekçede yazılı.
 
-| # | Dosya | Sayfa | Ne kazandırır | Etiket |
+### Çevrimyazı kontrolü (§4 örneklemi, 11 Ara, tohum 20261211)
+
+Rastgele seçilen sayfa yarılarında çevrimyazı taramayla kelime kelime karşılaştırıldı. Bulunan hataların hepsi
+`duzeltmeler.csv`'ye işlendi (13 kural). Örneklem §4'ün istediği ≥ 500 kelimenin altında; oranlar **ön sonuç**.
+
+| Yazar (dosyalar) | Kontrol edilen | Hata | Oran | Durum |
 |---|---|---|---|---|
-| 1 | `safvet_ziya__salon_koselerinde_devam_386-412.pdf` | 53 | Safvet Ziya 20 → 60 pasaj (tavan) | ✅ Servet-i Fünun (Claude seçti, 9 Ara) |
-| 2 | `samipasazade_sezai__mihriban.pdf` | 5 | **Tanzimat 4. yazar** (orijinal metin; Sergüzeşt baskısı sadeleştirilmiş olduğu için dışlanmıştı) | ✅ Tanzimat (authors.csv) |
-| 3 | `_TOPLU__tevfik_fikret__kisa_hikayeler.pdf` | 7 | **Servet-i Fünun yeni yazar** (Vedia'dan Bir Parça, Tarlada, Meftur-ı Gayret; ö. 1915) | ⏳ Servet-i Fünun önerilir; danışmana sorulacak |
-| 4 | `_TOPLU__ahmet_hikmet__kisa_hikayeler.pdf` | 34 | 13 hikâye (1896–1901). Servet-i Fünun sayılırsa **yeni yazar** | ✅ 11 Ara kullanıcı kararı: Servet-i Fünun. 8 hikâye Opus'ta çevrildi; eksik sayfalar `birlesik_ek/` |
-| 5 | `_TOPLU__ali_ekrem__kisa_hikayeler.pdf` | 35 | 13 hikâye ("A. Nadir" takma adıyla; ö. 1937) | ⏳ dönemi belirsiz → danışman |
-| 6 | `_TOPLU__faik_ali__kisa_hikayeler.pdf` · `cenap_sahabettin__lane_i_elhan.pdf` · `huseyin_suat__ama.pdf` | 6 · 1 · 1 | Çok kısa; Faik Âli (ö. 1950) belki yeni yazar | ⏳ |
-| 7 | `_TOPLU__safvet_ziya__kisa_hikayeler.pdf` | 53 | Yedek: Salon Köşelerinde yetmezse | ✅ |
-| 8 | `recaizade__araba_sevdasi.pdf` | 62 | Yazar eklemez; Özgür baskısının "idi/ile/ise"yi koruduğunu kontrol eder | ✅ Tanzimat |
+| Tevfik Fikret (3) | 436 s.311, 260 s.403 (~155 kelime) | 1 | ~%0,6 | ✅ eşiğin altında görünüyor; örneklem tamamlanacak |
+| Hüseyin Suat (1) | 274 s.220 (~40) | 0 | — | örneklem küçük |
+| Cenap Şahabettin (1) | 304 s.280 (~45) | 1 | ~%2 | örneklem küçük |
+| Sâmipaşazâde Sezai (2) | 292 s.90 (~45) | 2 | ~%4 | ⚠️ büyük olasılıkla eşiği aşar |
+| Faik Âli (3; iki ayrı okuma) | 512 s.278 (~45) | 1. okuma 2 · 2. okuma 2 | ~%4 | ⚠️ iki okuma birbirinden kelimelerin ~%13'ünde ayrışıyor |
+| Ahmet Hikmet (8) | 532 s.187, 516 s.339 (~140) | 12 | **~%8,6** | ❌ yeniden çevrimyazı gerekli |
 
-**Eksikler:**
-- *Araba Sevdası:* 4 sayfa sitenin taramasında da yok (araba-sevdasi-2, -55, -56, -63 kayıtları).
-- *Hüseyin Cahit* (*Hayal İçinde* 50 sayfa ve hikâyeler) indirilmedi: yazar 1957'de öldü, metinleri 2028'e kadar telifli.
+Gözlemler:
+- **Kalite dosya kümesine göre değişiyor.** Fikret, Sezai, Suat ve Cenap dosyaları (`.txt`, başlığında "sadeleştirme
+  yapılmamıştır" notu, tutarlı eski imla) belirgin daha iyi; Ahmet Hikmet `.md` dosyaları anlamı bozan okumalarla dolu
+  ("sayfiye" → "sefiye", "önünde" → "o günde", "geleyim, çarımı" → "koşayım, çarşı"). Ahmet Hikmet'i Fikret
+  dosyalarının yapıldığı ayarla yeniden çevirtmek en hızlı çözüm.
+- **Sistematik hata:** Opus طالغه/طالغین'i "tâli'a/tâli'gîn" okuyor; doğrusu **dalga/dalgın** (Cenap, Faik Âli
+  2. okuma; 2. okumada "hiçliğe ma'rûz bir tâli'i" de büyük olasılıkla "dağ"). Çevirtirken Opus'a bunu söyle.
+- Taramalar yalnız 880×1280 piksel; üç sütunlu sayfalarda harfler çok küçük. Hata oranının asıl sebebi bu.
+- İmla (-dı/-tı) tutarsızlığı `ek_mekte` dışında özellikleri etkilemiyor; `ek_mekte` 11 Ara'da düzeltildi (sürüm 2).
 
-Yeni yazarlar `authors.csv`'ye metin gelince eklenecek (ölüm yılı kaynağıyla). Tevfik Fikret ve Faik Âli
-için dönem etiketi "Claude seçti" diye işaretlenir. Ahmet Hikmet ve Ali Ekrem: kullanıcı kararıyla Servet-i Fünun (11 Ara).
+### Yeni öncelik sırası (20 Aralık dondurmasına 9 gün)
+
+| # | İş | Neden | Ne gerekiyor |
+|---|---|---|---|
+| 1 | **Tevfik Fikret** — 3 hikâye (~2.400 kelime) | Servet-i Fünun'a 4. yazar; kalite en iyi | `tevfik_fikret__meftur_i_gayret_EK`, `__tarlada_EK` çevirisi → örneklemi 500 kelimeye tamamla → derleme al |
+| 2 | **Sezai** — Mihriban + Musâhabe-i Edebiye (~3.300 kelime) | Tanzimat'a 4. yazar; Ahmet Mithat yalnız 13 pasaj | `samipasazade_sezai__mihriban_EK`, `__musahabe_i_edebiye_EK` çevirisi → tam §4. %1'i aşarsa: kullanıcı istisnası mı, dışarıda mı? |
+| 3 | **Salon Köşelerinde devam** (53 s.) | Safvet Ziya 20 → 60 pasaj; Servet-i Fünun'un en zayıf yazarı | Çeviri (Fikret dosyalarının ayarıyla) → §4 |
+| 4 | **Ahmet Hikmet** — 8 hikâye yeniden (~12.000 kelime) | Servet-i Fünun'a büyük yazar, ama şu anki çeviri ~%8,6 hatalı | Ana PDF + `ahmet_hikmet__*_EK.pdf`'leri iyi ayarla **yeniden** çevirt; mevcut dosyalar kullanılamaz |
+| 5 | **Faik Âli** — 3 hikâye (~2.500 kelime) | Servet-i Fünun yeni yazar | `faik_ali__*_EK` çevirisi; iki okumadan birincisi esas alındı (sistematik dalga hatası yok) → tam §4 |
+| 6 | **Ali Ekrem** — 13 hikâye (35 s.) | Etiket kesinleşti (Servet-i Fünun); henüz çevrilmedi | 4–5 bitince, zaman kalırsa |
+| 7 | Cenap Şahabettin, Hüseyin Suat, Safvet Ziya *Göksu Dönüşü* | Her biri 1–3 sayfa, ~5 pasaj; Cenap ve Suat tek başına yazar sayılamayacak kadar az | `*_EK` sayfaları; düşük öncelik |
+| 8 | `recaizade__araba_sevdasi.pdf` (62 s.) | Yazar eklemez; Özgür baskısının idi/ile/ise'yi koruduğunu sınar | Dondurmadan sonra da olur (edisyon kontrolü) |
+
+**Opus'a verilecek talimat (güncel):** her sayfanın başına `[sayı X, s. Y]`; sağ sütundan başla; aynı sayfadaki başka
+yazıları atla; sadeleştirme yok; şüpheli kelimeye `[?]`, okunamayana `[...]`; imla tutarlı olsun (eski imla:
+"etdi", "-makda" — hangisi seçilirse tüm metinde aynı); "طالغه" = dalga, "طالغین" = dalgın.
+
+**Eksikler:** *Araba Sevdası* 4 sayfa sitede de yok. *Hüseyin Cahit* (*Hayal İçinde* ve hikâyeler) 2028'e kadar
+telifli, indirilmedi.
+
+Yazarlar `authors.csv`'de: Tevfik Fikret, Faik Âli (Claude seçti), Ali Ekrem ve Ahmet Hikmet (kullanıcı kararı, 11 Ara)
+Servet-i Fünun; Sezai Tanzimat. Cenap Şahabettin ve Hüseyin Suat metinleri derleme alınırsa eklenecek.
