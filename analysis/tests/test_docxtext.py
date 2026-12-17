@@ -2,7 +2,7 @@ import zipfile
 
 import pytest
 
-from uslup.docxtext import clean_editorial_marks, docx_to_text, join_page_breaks, parse_para_spec
+from uslup.docxtext import clean_editorial_marks, docx_to_text, join_page_breaks, parse_para_spec, plain_to_text
 
 
 def test_parse_para_spec():
@@ -49,3 +49,20 @@ def test_editorial_marks_cleaned():
     assert clean_editorial_marks("olunca[ya] kadar, mühey[yâ]-yı inkişâf") == "oluncaya kadar, müheyyâ-yı inkişâf"
     assert clean_editorial_marks("te’essüs [?] edemez?") == "te’essüs edemez?"
     assert clean_editorial_marks("[s. 18] Bir") == "[s. 18] Bir"
+
+
+def test_plain_to_text_dergi_cevrimyazisi():
+    raw = """Yazar — Eser
+(açıklama)
+
+[sayı 293, s. 104]
+haşerât-ı muzırrayı besleyen bir takım
+[sayı 293, s. 105]
+rutûbeti [?] içinde [...] kalıyordu.
+[ŞİİR]
+[Not: s. 103 ile s. 106 arasında metin kopuyor.]
+— Sus! dedi.
+İmza
+"""
+    assert plain_to_text(raw, "p3-9") == (
+        "haşerât-ı muzırrayı besleyen bir takım rutûbeti içinde kalıyordu.\n\n— Sus! dedi.")

@@ -5,7 +5,7 @@
   açıklama satırlarını atlamak için), `p3-200` → 3..200.
 - Çevirmenin işaretleri: `[?]` (belirsiz okuma) ve `[okunamadı]` silinir; kelime içi tamamlamalar
   (`olunca[ya]`, `mühey[yâ]`) köşeli ayraçsız birleştirilir. Aksi hâlde `?` soru işareti sayımını şişirir.
-- Kitap sayfası işaretleri `[s. 18]` silinir. Sayfa sınırı bir paragrafı bölmüşse (önceki paragraf cümle
+- Kitap/dergi sayfası işaretleri `[s. 18]`, `[sayı 293, s. 104]` silinir. Sayfa sınırı bir paragrafı bölmüşse (önceki paragraf cümle
   sonu işaretiyle bitmiyor, yeni parça diyalog çizgisiyle başlamıyor) iki parça birleştirilir.
 """
 
@@ -18,10 +18,11 @@ from pathlib import Path
 
 _PARA = re.compile(r"<w:p[ >].*?</w:p>|<w:p/>", re.S)
 _TEXT = re.compile(r"<w:t(?: [^>]*)?>(.*?)</w:t>|<w:(tab|br)\b[^>]*/>", re.S)
-_PAGE_MARK = re.compile(r"\[s\.\s*\d+\]\s*")
+_PAGE_MARK = re.compile(r"\[(?:sayı\s*\d+,\s*)?s\.\s*\d+\]\s*")
 _PARA_SPEC = re.compile(r"p(\d+)-(\d*)")
 _SENTENCE_END = tuple(".!?…:;\"”»)")
-_UNCERTAIN = re.compile(r"\s*\[(?:\?|okunamadı)\]")
+_UNCERTAIN = re.compile(r"\s*\[(?:\?|okunamadı|\.\.\.)\]")
+_NOTE_LINE = re.compile(r"\[[^\]]*\]")  # satırın tamamı köşeli ayraç: çevirmen notu, [ŞİİR] vb.
 _COMPLETION = re.compile(r"\[([^\]\s?]{1,4})\]")
 
 
@@ -67,4 +68,18 @@ def docx_to_text(path: Path, spec: str) -> str:
     start, end = parse_para_spec(spec)
     paras = [p for p in docx_paragraphs(path) if p.strip()]
     paras = [clean_editorial_marks(p) for p in paras[start - 1:end]]
+    return "\n\n".join(join_page_breaks(paras))
+
+
+def plain_to_text(text: str, spec: str) -> str:
+    """Düz metin çevrimyazısı (kaynak `elle`): her dolu satır bir paragraf; `spec` docx'teki gibi satır
+    aralığı (başlık/imza satırlarını atlamak için). Tek başına sayfa işareti satırı sonraki satıra bağlanır."""
+    start, end = parse_para_spec(spec)
+    paras, mark = [], ""
+    for line in [ln.strip() for ln in text.splitlines() if ln.strip()][start - 1:end]:
+        if _PAGE_MARK.fullmatch(line):
+            mark = line + " "
+        elif not _NOTE_LINE.fullmatch(line):
+            paras.append(clean_editorial_marks(mark + line))
+            mark = ""
     return "\n\n".join(join_page_breaks(paras))

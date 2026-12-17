@@ -1,6 +1,6 @@
 # Kitap Listesi — derlem için istenen metinler
 
-> Güncel: 9 Aralık 2026 · **Derlem dondurma: 20 Aralık** (sonra gelenler dış test / Dedektif pasajı olur)
+> Güncel: 17 Aralık 2026 · **Derlem dondurma: 20 Aralık** (sonra gelenler dış test / Dedektif pasajı olur)
 > Plan: [PLAN.md](PLAN.md) Faz A
 
 ## 1. Dönemlere göre durum
@@ -13,30 +13,37 @@ eklemek, aynı yazarın yeni eserinden çok daha değerli. Hedef: her dönemde �
 | Tanzimat | Ahmet Mithat | Felâtun Bey ile Râkım Efendi (Ötüken, ilk bölüm, ~2.300 kelime) | ⚠️ kısa |
 | Tanzimat | Recaizade Mahmut Ekrem | Araba Sevdası (Özgür Yayınları, orijinal metin, tam roman ~44.500 kelime) | ✅ Can parçası çıkarıldı (dili güncellemiş) |
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv., tam metin) | ✅ |
+| Tanzimat | Samipaşazade Sezai | Mihriban + Musahabe-i Edebiye (YZ çevrimyazısı, 45 pasaj) | ✅ 17 Ara, §4 %0,80 |
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım (YZ çevrimyazısı, s. 1–416) | ✅ tam roman; 2. ve 3. kısım %1,7 hatalı, kullanıcı kararıyla derlemde (§4) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin, ~68.700 kelime) | ✅ |
-| Servet-i Fünun | Safvet Ziya | Salon Köşelerinde 1. tefrika (YZ çevrimyazısı, 20 pasaj) | ⚠️ kısa → kalan 53 sayfa indirildi (§5) |
+| Servet-i Fünun | Safvet Ziya | Salon Köşelerinde 1–3. tefrika (YZ çevrimyazısı, 97 pasaj) | ✅ 17 Ara, 2.–3. tefrika §4 %0,45 |
+| Servet-i Fünun | Tevfik Fikret | Vedia'dan Bir Parça, Tarlada, Meftur-ı Gayret (YZ çevrimyazısı, 27 pasaj) | ✅ 17 Ara, §4 %0,89 (sınıra yakın). Tarlada/Meftur-ı Gayret "Es'ad Necîb" imzalı → **danışmanla doğrulanacak** |
 | ~~Millî Edebiyat~~ | ~~Ahmet Hikmet~~ | ~~Çağlayanlar (KTB 1987, OCR)~~ | 11 Ara: yazar Servet-i Fünun sayıldı → Çağlayanlar dışlandı |
 | Millî Edebiyat | Reşat Nuri | Çalıkuşu (Nurgök 1962, OCR, 60 sayfa) | ⏳ 1 Ocak 2027'de kamu malı → dış test |
 | Millî Edebiyat | Ömer Seyfettin | Vikikaynak hikâyeleri | ⏳ hangi baskıdan geldiği doğrulanmalı |
-| Erken Cumhuriyet | Esendal · Sabahattin Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver (YKY) | ✅ yeterli, yeni metin gerekmez |
+| Erken Cumhuriyet | Esendal · Sabahattin Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver (YKY) | ✅ yazar yeterli; baskı kontrolü için YKY dışı ~20 sayfa isteniyor (§2) |
 
-## 2. Öncelik sırası (20 Aralık'a kadar)
+## 2. İstenen eserler (16 Ara'da güncellendi; son gün 20 Aralık)
 
-> **11 Ara:** Servet-i Fünun dergisi işleri için güncel sıra **§6 "Yeni öncelik sırası"**ndadır (Fikret → Sezai → Salon devam →
-> Ahmet Hikmet yeniden → Faik Âli → Ali Ekrem). Aşağıdaki tablo kitap baskıları içindir. Millî Edebiyat artık hedef
-> değil: Ahmet Hikmet Servet-i Fünun sayıldı, Ömer Seyfettin (6. satır) tek başına sınıf kurmaz.
+> **Servet-i Fünun: yeni eser aranmıyor** (kullanıcı kararı, 16 Ara). Eldeki taramalar yeterli; kalan iş çevrimyazı (aşağıda).
+> Millî Edebiyat hedef değil. Çalıkuşu 1 Ocak 2027'de dış test olarak eklenir (metin hazır).
 
-| # | Ne | Neden | Alternatif |
+| # | Eser | Neden | Ne kadar |
 |---|---|---|---|
-| 1 | ~~Mai ve Siyah 3. kısım~~ | ✅ geldi (8 Ara) | — |
-| 2 | **Servet-i Fünun 3. yazar:** Safvet Ziya — *Salon Köşelerinde* (9 Ara: 1. tefrika YZ çevrimyazısı derlemde, hata %1,49, kullanıcı kararıyla; sonraki tefrikalar taramada var) | Dönem değerlendirmesi 2 yazarla çok kırılgan | Ahmet Hikmet — *Haristan ve Gülistan* (1901) |
-| 3 | ~~Eylül'den daha fazla sayfa~~ | ✅ TDK baskısı geldi (8 Ara) | — |
-| 4 | **Felâtun Bey** ve **Araba Sevdası**'ndan orta/son sayfalar | Tanzimat yazarlarının ikisi çok kısa | Ahmet Mithat — *Hasan Mellah*, *Henüz On Yedi Yaşında* |
-| 5 | Tanzimat yeni yazar: Şemsettin Sami — *Taaşşuk-ı Talat ve Fitnat* (Can, açıklamalı orijinal, ISBN 9789750749414) | 4. yazar sonucu sağlamlaştırır | Fatma Aliye — *Muhadarat*; Mizancı Murat — *Turfanda mı Yoksa Turfa mı?* |
-| 6 | Ömer Seyfettin'in **baskı künyesi** (Vikikaynak sayfalarının kaynağı) | Doğrulanırsa Millî Edebiyat 2. yazar olur | Ömer Seyfettin'in orijinal metinli bir baskısı |
+| 1 | **Ahmet Mithat** — *Felâtun Bey ile Râkım Efendi*'nin kalanı; olmazsa *Henüz On Yedi Yaşında* ya da *Hasan Mellâh* | Yalnız 13 pasajla en zayıf yazar | ≥ 30 sayfa |
+| 2 | **Şemsettin Sami** — *Taaşşuk-ı Talat ve Fitnat* | Tanzimat'a 4. yazar (etiketi danışman onaylı) | ≥ 30 sayfa |
+| 3 | ***Kuyucaklı Yusuf* ya da *Semaver*'in YKY dışında bir baskısı** | Erken Cumhuriyet'in tamamı YKY; baskı etkisini ölçmek için aynı sayfaların başka baskısı gerekir | baştan ~20 sayfa |
+| 4 | (Zaman kalırsa) **Namık Kemal** — *İntibah*, sadeleştirilmemiş | Tanzimat'a 5. yazar | ≥ 30 sayfa |
 
-Safvet Ziya, Fatma Aliye, Mizancı Murat eklenirse dönem etiketlerini ben öneririm (`authors.csv`'de "Claude seçti").
+1, 2 ve 4'te Can baskısı son çare: Can'ın *Eylül* ve *Araba Sevdası* baskıları başka baskılardan ~%6,5 ve ~%8,7 farklı çıktı.
+
+**Opus'a çevrilecekler** (16 Ara; **1–3 bitti, 17 Ara'da derlemde**): `data/yerel/opus_paketi/`, istem `0_ISTEM.txt`. Yalnız hikâyenin geçtiği sütunlar okuma sırasıyla kesilip büyütüldü;
+`birlesik_ek/` yerine bunlar kullanılır. Sırayla:
+1. `1_fikret_tarlada.pdf`, `2_fikret_meftur_i_gayret.pdf` (s. 313 eklendi, hikâye orada bitiyor)
+2. `3_sezai_mihriban.pdf`, `4_sezai_musahabe.pdf`
+3. `5_salon_386-387.pdf`, `6_salon_388-389.pdf` (11 sayfa; yazar başına tavan 60 pasaj olduğundan 53 sayfanın tamamı gerekmiyor)
+
+Ahmet Hikmet, Faik Âli, Ali Ekrem, Cenap Şahabettin ve Hüseyin Suat ancak bunlar bitince ve zaman kalırsa.
 
 ## 3. Kaynak nasıl seçilir?
 
@@ -69,6 +76,11 @@ Kontrol sonuçları:
 - Mai ve Siyah 3. kısım (Opus 5.5) — s. 289, 323, 362, 374, 411 → 787 kelimede 13 hata (%1,7) → kullanıcı kararıyla
   derlemde. s. 417–418 el yazısı ve silik; çevirmen okuyamadı, alınmadı.
   Yeniden denenecekse: sayfaları tek tek ve yüksek çözünürlükte vermek, emin olunamayan kelimeyi tahmin etmeden işaretlemek.
+- 17 Ara, Servet-i Fünun dergisi çevrimyazıları (Opus 5.5, kesilmiş sütunlar; tohum 20261217, rastgele sütun kırpıntıları,
+  11 Ara örneklemiyle birlikte; düzeltmeler `duzeltmeler.csv`'de, 13 satır):
+  - Tevfik Fikret (3 hikâye) — 564 kelimede 5 hata (%0,89) → **derlemde**
+  - Sezai (Mihriban, Musahabe-i Edebiye) — 628 kelimede 5 hata (%0,80) → **derlemde** (ilk 4 kırpıntı < 500 kelime olduğundan aynı tohumla 2 kırpıntı eklendi)
+  - Salon Köşelerinde 2.–3. tefrika (sayı 386–389) — 662 kelimede 3 hata (%0,45) → **derlemde**
 
 ## 5. Kullanılamayanlar (kayıt için)
 
@@ -118,7 +130,7 @@ Gözlemler:
 - Taramalar yalnız 880×1280 piksel; üç sütunlu sayfalarda harfler çok küçük. Hata oranının asıl sebebi bu.
 - İmla (-dı/-tı) tutarsızlığı `ek_mekte` dışında özellikleri etkilemiyor; `ek_mekte` 11 Ara'da düzeltildi (sürüm 2).
 
-### Yeni öncelik sırası (20 Aralık dondurmasına 9 gün)
+### Öncelik sırası (11 Ara; güncel sıra §2'de)
 
 | # | İş | Neden | Ne gerekiyor |
 |---|---|---|---|

@@ -1,11 +1,15 @@
 varyant,yazar,dönem,gercek,oy,pasaj_dogrulugu,pasaj
-ham,Halit Ziya Uşaklıgil,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,0.7667,60
-ham,Memduh Şevket Esendal,Erken Cumhuriyet,YKY,YKY,0.8833,60
-ham,Sabahattin Ali,Erken Cumhuriyet,YKY,YKY,0.8667,60
-ham,Safvet Ziya,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,0.6000,20
-ham,Sait Faik Abasıyanık,Erken Cumhuriyet,YKY,YKY,0.9667,60
-donem_artigi,Halit Ziya Uşaklıgil,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,1.0000,60
-donem_artigi,Memduh Şevket Esendal,Erken Cumhuriyet,YKY,YKY,1.0000,60
-donem_artigi,Sabahattin Ali,Erken Cumhuriyet,YKY,YKY,1.0000,60
-donem_artigi,Safvet Ziya,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,1.0000,20
-donem_artigi,Sait Faik Abasıyanık,Erken Cumhuriyet,YKY,YKY,1.0000,60
+ham,Halit Ziya Uşaklıgil,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,0.9667,60
+ham,Memduh Şevket Esendal,Erken Cumhuriyet,YKY,YKY,0.9167,60
+ham,Sabahattin Ali,Erken Cumhuriyet,YKY,YKY,0.7667,60
+ham,Safvet Ziya,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,0.6667,60
+ham,Sait Faik Abasıyanık,Erken Cumhuriyet,YKY,YKY,0.8500,60
+ham,Samipaşazade Sezai,Tanzimat,YZ çevrimyazısı,YZ çevrimyazısı,0.7778,45
+ham,Tevfik Fikret,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,0.8519,27
+donem_artigi,Halit Ziya Uşaklıgil,Servet-i Fünun,YZ çevrimyazısı,YZ çevrimyazısı,0.5000,60
+donem_artigi,Memduh Şevket Esendal,Erken Cumhuriyet,YKY,YZ çevrimyazısı,0.4833,60
+donem_artigi,Sabahattin Ali,Erken Cumhuriyet,YKY,YKY,0.8833,60
+donem_artigi,Safvet Ziya,Servet-i Fünun,YZ çevrimyazısı,YKY,0.4333,60
+donem_artigi,Sait Faik Abasıyanık,Erken Cumhuriyet,YKY,YKY,0.6833,60
+donem_artigi,Samipaşazade Sezai,Tanzimat,YZ çevrimyazısı,YZ çevrimyazısı,0.9778,45
+donem_artigi,Tevfik Fikret,Servet-i Fünun,YZ çevrimyazısı,YKY,0.4444,27

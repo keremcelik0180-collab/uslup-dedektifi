@@ -1,10 +1,10 @@
 pasaj,eylul (Can Yayınları),eylul_tdk (Türk Dil Kurumu 2024),ayni
-1,Erken Cumhuriyet,Erken Cumhuriyet,True
-2,Servet-i Fünun,Servet-i Fünun,True
+1,Servet-i Fünun,Tanzimat,False
+2,Tanzimat,Servet-i Fünun,False
 3,Servet-i Fünun,Servet-i Fünun,True
 4,Erken Cumhuriyet,Servet-i Fünun,False
-5,Servet-i Fünun,Tanzimat,False
-6,Erken Cumhuriyet,Erken Cumhuriyet,True
+5,Tanzimat,Tanzimat,True
+6,Servet-i Fünun,Servet-i Fünun,True
 7,Erken Cumhuriyet,Erken Cumhuriyet,True
 8,Servet-i Fünun,Servet-i Fünun,True
 9,Erken Cumhuriyet,Erken Cumhuriyet,True

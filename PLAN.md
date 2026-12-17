@@ -24,23 +24,30 @@ yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; 
 | 5 — Web | ⬜ Yalnız iskelet |
 | — Başvuru raporu | ⬜ İlk planda **yoktu**; eklendi (Faz E) |
 
-**Derlem (12 eser, 2.835 pasaj; değerlendirmede yazar başına ≤ 60 pasaj):**
+**Derlem (22 metin dosyası, 2.755 pasaj; değerlendirmede yazar başına ≤ 60 pasaj):**
 
 | Dönem | Yazar | Eser (baskı) | Kelime | Not |
 |---|---|---|---|---|
 | Tanzimat | Ahmet Mithat | Felâtun Bey (Ötüken, parça) | 2.300 | kısa (13 pasaj) |
 | Tanzimat | Recaizade | Araba Sevdası (Özgür, tam metin) | 46.000 | Can parçası dışlandı (dili güncellemiş) |
 | Tanzimat | Nabizade Nazım | Karabibik (Anadolu Üniv.) | 7.200 | |
+| Tanzimat | Samipaşazade Sezai | Mihriban, Musahabe-i Edebiye (dergi) | 5.300 | YZ çevrimyazısı %0,80; 45 pasaj (17 Ara) |
 | Servet-i Fünun | Halit Ziya | Mai ve Siyah 1–3. kısım | 69.900 | YZ çevrimyazısı (§4; 2. ve 3. kısım %1,7, kullanıcı kararıyla) |
 | Servet-i Fünun | Mehmet Rauf | Eylül (TDK 2024, tam metin) | 69.900 | Can parçası dışlandı |
-| Servet-i Fünun | Safvet Ziya | Salon Köşelerinde, 1. tefrika | 1.900 | YZ çevrimyazısı %1,49, kullanıcı kararıyla; 20 pasaj |
+| Servet-i Fünun | Safvet Ziya | Salon Köşelerinde, 1–3. tefrika | 8.300 | YZ çevrimyazısı; 1. tefrika %1,49 kullanıcı kararıyla, 2.–3. %0,45; 97 pasaj |
+| Servet-i Fünun | Tevfik Fikret | Vedia'dan Bir Parça, Tarlada, Meftur-ı Gayret (dergi) | 3.200 | YZ çevrimyazısı %0,89; 27 pasaj (17 Ara). "Es'ad Necîb" imzası danışmana |
 | ~~Millî Edebiyat~~ | ~~Ahmet Hikmet~~ | ~~Çağlayanlar (OCR)~~ | — | 11 Ara: yazar Servet-i Fünun sayıldı, Çağlayanlar dışlandı |
 | Erken Cumhuriyet | Esendal · S. Ali · Sait Faik | Otlakçı · Kuyucaklı Yusuf · Semaver (YKY) | 105.600 | |
 
-Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfettin (Vikikaynak; baskısı doğrulanmadı),
-Salon Köşelerinde'nin sonraki tefrikaları (tarama `Downloads\salon koselerinde.pdf`, 46 sayfa).
+Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfettin (Vikikaynak; baskısı doğrulanmadı).
 
-**Güncel sonuç (11 Ara, 3 dönem, 9 yazar; özellik sürümü 2):** LR makro-F1 **0,626** [%95 GA 0,502–0,733], yazar oylaması 7/9; şans
+**Güncel sonuç (17 Ara, 3 dönem, 11 yazar, 565 pasaj; özellik sürümü 2, köken sözlüğü 1.042 girdi):** LR makro-F1 **0,606**
+[%95 GA 0,516–0,678], yazar oylaması 9/11; noktalamasız 0,505 · izafetsiz 0,581 · baskıya duyarsız 0,442 [0,395–0,506] ·
+karar ağacı 0,775 [0,717–0,834], 11/11 · karakter n-gram 0,606. Yanlış yazarlar (LR): Ahmet Mithat (→ EC), Sezai (→ SF).
+Edisyon tahmini (YKY vs YZ çevrimyazısı) dönem artığında 0,631 (önceki 1,000; YZ artık iki dönemde) → hâlâ uyarı.
+Ana model LR (Faz B'de sabit); ağacın sıçraması sonuca bakılarak model değiştirme gerekçesi değildir.
+
+Önceki sonuç (11 Ara, 3 dönem, 9 yazar; özellik sürümü 2): LR makro-F1 **0,626** [%95 GA 0,502–0,733], yazar oylaması 7/9; şans
 0,332. Noktalamasız 0,622 · izafetsiz 0,591 · baskıya duyarlı özellikler çıkarılınca 0,483 [0,357–0,610] · karar ağacı
 0,553 · karakter n-gram 0,563. Yanlış yazarlar: Mehmet Rauf ve Recaizade (ikisi de → Erken Cumhuriyet).
 **Açık uyarı:** edisyon tahmini (YKY vs YZ çevrimyazısı) dönem artığında 1,000 — edisyon dönemle çakışık olduğu için
@@ -175,8 +182,8 @@ raporda açıkça yazılır. Koşullar:
 
 ## 6. Açık sorular (kullanıcı / danışman)
 
-- **S1 — Başvuru biçimi:** 4 Ocak'ta tamamlanmış proje raporu mu, öneri mi? Deney sonucu isteniyorsa etik/izin
-  süreci hemen başlamalı. Güncel çağrı metnini danışmanla kontrol et.
+- **S1 — Başvuru biçimi:** ✅ (16 Ara, çağrı metni) Tamamlanmış proje raporu: PDF, 2–20 sayfa, özet 150–250 kelime. Ek belge ve
+  video (mp4, ≤ 3 dk, ≤ 10 MB) isteğe bağlı. Sistem 4 Ocak 17.30'da kapanır. Taslak: `reports/basvuru/rapor_taslak.md`.
 - **S2 — Danışman onayı:** "Claude seçti" etiketleri (Nabizade Nazım, Esendal, Ahmet Hikmet, Reşat Nuri,
   Samipaşazade, Safvet Ziya — ölüm yılı 1929 da doğrulanmalı) ve YZ çevrimyazısı yönteminin danışmana gösterilmesi.
 - **S3 — Millî Edebiyat:** 20 Ara'ya kadar 2. yazar bulunamazsa ana modelden çıkarılması (öneri: çıkar, dış testte
@@ -213,3 +220,4 @@ raporda açıkça yazılır. Koşullar:
 | 11 Ara | Opus çevrimyazıları (Ahmet Hikmet 8, Fikret 3, Sezai 2, Faik Âli 3 dosya) geldi; eksik sayfaların çoğu sitede bulundu (sayfa kaydına bağlı değildi) → `birlesik_ek/` 14 PDF. Sitede de yok: 516 s.345, 289 s.36. §4 kontrolü tam set gelince |
 | 11 Ara | Faik Âli'nin 3 hikâyesi (512, 419, 471) Opus'a iki kez bağımsız çevrildi → iki okuma, imla farkları eşitlendikten sonra bile kelimelerin ~%12–14'ünde ayrışıyor (harf düzeyinde %3–4); aralarında anlam değiştirenler var (istedim/istemedim, özene özene/uzun uzun). Üç sütunlu dergi taramaları Mai ve Siyah/Salon'dan (%1,5–1,7) belirgin zor → §4 kontrolünde %1 eşiğini geçmeleri beklenmiyor; karar kontrol sonucuna göre. Yeni gelen: Cenap Lâne-i Elhân, Hüseyin Suat Âmâ, Safvet Ziya Göksu Dönüşü; eksik sayfaları `birlesik_ek/`'e eklendi |
 | 11 Ara | Yeni Servet-i Fünun çevrimyazıları §4 örneklemi (tohum 20261211, ön sonuç, < 500 kelime): Fikret ~%0,6, Sezai ~%4, Faik Âli ~%4, Ahmet Hikmet ~%8,6 (yeniden çevrilecek), Cenap/Suat örneklem küçük. Bulunan 13 hata `duzeltmeler.csv`'de; ham kopyalar `data/yerel/raw/elle/`. Opus'un sistematik طالغ → "tâli'" (doğrusu dalga/dalgın) hatası. Öncelik: KITAP_LISTESI §6 |
+| 17 Ara | Opus çevrimyazıları (Fikret 3 hikâye, Sezai 2 metin, Salon 2.–3. tefrika) §4 kontrolünden geçti: Fikret 564 kelimede 5 hata %0,89, Sezai 628/5 %0,80, Salon 662/3 %0,45 (tohum 20261217); 13 düzeltme `duzeltmeler.csv`'de. 11 metin dosyası derleme girdi → 22 dosya, 2.755 pasaj, 11 yazar. Kod: `elle` kaynakları dergi sayfa işaretli düz metin (`plain_to_text`); `elle` + "YZ çevrimyazısı" edisyonu YZ grubuna. Köken sözlüğü yeniden kuruldu (1.042 girdi); TDK gövde tahmini turu 3 sa 19 dk sonra kullanıcı kararıyla yarıda kesildi, eksik kalan gövdeler "TDK'da yok" sayıldı. Sonuç LR 0,606 [0,516–0,678], 9/11; ağaç 0,553 → 0,775 (ana model değişmez). Fikret'in 2 hikâyesindeki "Es'ad Necîb" imzası danışmanla doğrulanacak |

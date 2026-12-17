@@ -38,7 +38,7 @@ VARIANTS = ("ham", "donem_artigi")
 
 def edition_group(kaynak: str, edisyon: str) -> str:
     """Eserin edisyon grubu: kaynak türü, yayınevi PDF'lerinde yayınevi."""
-    if kaynak == "docx":
+    if kaynak == "docx" or (kaynak == "elle" and "YZ çevrimyazısı" in edisyon):
         return "YZ çevrimyazısı"
     if kaynak == "pdf_ocr":
         return "OCR tarama"

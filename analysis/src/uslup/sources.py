@@ -6,7 +6,8 @@
 Kaynaklar:
 - vikikaynak: `kaynak_kimlik` = " | " ile ayrılmış sayfa başlıkları (sırayla birleştirilir).
   Her sayfanın revizyon kimliği manifest'e yazılır; derlem aynı sürümle yeniden üretilebilir.
-- elle: data/raw/elle/<eser_id>.txt (UTF-8 düz metin) elle konur; fetch onu indirmez.
+- elle: data/raw/elle/<eser_id>.txt (UTF-8 düz metin) elle konur; fetch onu indirmez. `kaynak_kimlik` =
+  dolu satır aralığı ("p4-", "p2-40"); `[?]`, `[sayı X, s. Y]` ve not satırları docxtext kurallarıyla silinir.
 - pdf : data/yerel/raw/pdf/<eser_id>.pdf elle konur; `kaynak_kimlik` = roman metninin sayfaları
   ("s24-34"). Ham dosyanın sha256'sı ilk prepare'de manifest'e yazılır.
 
@@ -154,7 +155,9 @@ def raw_to_text(work: Work, raw: Path, data_dir: Path = DATA_DIR) -> str:
         from .docxtext import docx_to_text
 
         return docx_to_text(raw, work.kaynak_kimlik)
-    return raw.read_text(encoding="utf-8")
+    from .docxtext import plain_to_text
+
+    return plain_to_text(raw.read_text(encoding="utf-8"), work.kaynak_kimlik)
 
 
 def cmd_prepare(data_dir: Path, only: set[str] | None) -> int:
