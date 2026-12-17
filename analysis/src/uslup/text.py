@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import unicodedata
-
 from .normalize import strip_circumflex
 
 __all__ = ["is_letter", "tr_lower", "words", "letter_count", "sentences", "ABBREVIATIONS", "strip_circumflex"]
@@ -15,7 +13,8 @@ _JOINERS = "'-"
 
 
 def is_letter(c: str) -> bool:
-    return unicodedata.category(c).startswith("L")
+    # str.isalpha = Unicode L* kategorileri (tüm kod noktalarında denetlendi), category() çağrısından çok hızlı
+    return c.isalpha()
 
 
 def tr_lower(s: str) -> str:

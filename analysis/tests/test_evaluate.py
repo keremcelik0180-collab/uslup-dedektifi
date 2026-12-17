@@ -58,6 +58,7 @@ def test_edition_group_mapping():
     assert edition_group("pdf", "Can Yayınları 2019 (Can Miras)") == "Can"
     assert edition_group("docx", "Can Yayınları") == "YZ çevrimyazısı"
     assert edition_group("pdf_ocr", "Kültür Bakanlığı") == "OCR tarama"
+    assert edition_group("elle", "YZ çevrimyazısı (Claude Opus 5.5), Servet-i Fünun") == "YZ çevrimyazısı"
     assert edition_group("pdf", "Bilinmeyen Yayınevi") == "diğer yayınevi"
 
 
@@ -105,3 +106,17 @@ def test_ablation_feature_sets_exist():
     from uslup.evaluate import IZAFET_FEATURES, SEPARABLE_FEATURES
     from uslup.features import feature_ids
     assert set(IZAFET_FEATURES + SEPARABLE_FEATURES) <= set(feature_ids())
+
+
+def test_bootstrap_f1_sayimlari_sklearn_ile_ayni():
+    import numpy as np
+    import pandas as pd
+
+    from uslup.evaluate import _class_counts, _macro_f1_from_counts, macro_f1
+
+    rng = np.random.default_rng(0)
+    labels = ["A", "B", "C"]
+    for _ in range(200):
+        n = int(rng.integers(1, 30))
+        pred = pd.DataFrame({"gercek": rng.choice(labels, n), "tahmin": rng.choice(labels[:2], n)})
+        assert abs(_macro_f1_from_counts(_class_counts(pred, labels)) - macro_f1(pred, labels)) < 1e-12

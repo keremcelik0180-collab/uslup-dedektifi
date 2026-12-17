@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass
-from functools import cache
+from functools import cache, lru_cache
 from pathlib import Path
 
 from .paths import REPO_ROOT
@@ -30,6 +30,7 @@ PUNCT = {
 }
 
 
+@cache
 def key(word: str) -> str:
     return strip_circumflex(tr_lower(word))
 
@@ -86,7 +87,41 @@ def origin(word: str, lexicon: dict[str, str]) -> str | None:
     return None
 
 
-def _mattr(keys: list[str]) -> float:
+@cache
+def _all_forms(fws: tuple[FunctionWord, ...]) -> frozenset[str]:
+    return frozenset().union(*(fw.forms for fw in fws))
+
+
+@lru_cache(maxsize=8192)
+def tokens(text: str) -> tuple[tuple[str, ...], tuple[str, ...]]:
+    """Kelimeler ve anahtarları; değerlendirmede aynı pasaj her katmanda yeniden işlenmesin diye önbellekli."""
+    ws = tuple(words(text))
+    return ws, tuple(key(w) for w in ws)
+
+
+def origin_features(text: str, lexicon: dict[str, str], fws: tuple[FunctionWord, ...] | None = None,
+                    memo: dict[str, str | None] | None = None) -> dict[str, float]:
+    """`koken_ar_fa` ve `koken_diger` (100 kelimede). İşlev sözcükleri kökene bakılmadan atlanır.
+    `memo`: aynı sözlükle çok pasaj işlenirken anahtar → köken önbelleği."""
+    ws, keys = tokens(text)
+    n = len(ws)
+    if not n:
+        return {"koken_ar_fa": 0.0, "koken_diger": 0.0}
+    all_fw = _all_forms(function_words() if fws is None else fws)
+    memo = {} if memo is None else memo
+    ar_fa = other = 0
+    for w, k in zip(ws, keys, strict=True):
+        if k in all_fw:
+            continue
+        if k not in memo:
+            memo[k] = origin(w, lexicon)
+        o = memo[k]
+        ar_fa += o in ("arapça", "farsça")
+        other += o == "diğer"
+    return {"koken_ar_fa": 100.0 * ar_fa / n, "koken_diger": 100.0 * other / n}
+
+
+def _mattr(keys: tuple[str, ...]) -> float:
     n = len(keys)
     if n == 0:
         return 0.0
@@ -103,9 +138,8 @@ def extract(text: str, lexicon: dict[str, str] | None = None,
     """Normalize edilmiş bir pasajın özellikleri, `feature_ids()` sırasıyla."""
     lexicon = origin_lexicon() if lexicon is None else lexicon
     fws = function_words() if fws is None else fws
-    ws = words(text)
+    ws, keys = tokens(text)
     n = len(ws)
-    keys = [key(w) for w in ws]
 
     def per100(count: int) -> float:
         return 100.0 * count / n if n else 0.0
@@ -118,12 +152,9 @@ def extract(text: str, lexicon: dict[str, str] | None = None,
     out["mattr"] = _mattr(keys)
     for fid, ch in PUNCT.items():
         out[fid] = per100(text.count(ch))
-    all_fw = frozenset().union(*(fw.forms for fw in fws))
     for fw in fws:
         out[fw.id] = per100(sum(1 for k in keys if k in fw.forms))
-    origins = [None if k in all_fw else origin(w, lexicon) for w, k in zip(ws, keys)]
-    out["koken_ar_fa"] = per100(sum(1 for o in origins if o in ("arapça", "farsça")))
-    out["koken_diger"] = per100(sum(1 for o in origins if o == "diğer"))
+    out.update(origin_features(text, lexicon, fws))
     out["ek_izafet"] = per100(sum(1 for k in keys if "-" in k and k.rsplit("-", 1)[1] in _IZAFET_TAILS))
     out["ek_arapca_kalip"] = per100(sum(1 for k in keys if len(k) >= 6 and _AR_PATTERN.search(k)))
     out["ek_mekte"] = per100(sum(1 for k in keys if _MEKTE.search(k)))

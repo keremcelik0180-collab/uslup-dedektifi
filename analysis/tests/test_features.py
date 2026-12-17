@@ -72,7 +72,7 @@ def test_snapshot_is_current():
     fresh = build_snapshot()
     assert stored["özellikler"] == fresh["özellikler"], "özellik listesi değişti: python -m uslup.features anlik"
     assert len(stored["vakalar"]) == len(fresh["vakalar"])
-    for s, f in zip(stored["vakalar"], fresh["vakalar"]):
+    for s, f in zip(stored["vakalar"], fresh["vakalar"], strict=False):
         assert s["metin"] == f["metin"]
         for fid in fresh["özellikler"]:
             assert math.isclose(s["çıktı"][fid], f["çıktı"][fid], rel_tol=0, abs_tol=TOL), \

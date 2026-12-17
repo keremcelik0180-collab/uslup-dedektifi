@@ -30,7 +30,8 @@ from datetime import date
 from pathlib import Path
 
 from .paths import DATA_DIR, REPO_ROOT
-from .text import strip_circumflex, tr_lower, words
+from .features import key
+from .text import words
 
 TDK_URL = "https://sozluk.gov.tr/gts?ara="
 USER_AGENT = "UslupDedektifi/0.1 (educational research; low request rate)"
@@ -39,11 +40,6 @@ CACHE_DIR = DATA_DIR / "yerel" / "raw" / "tdk"
 OUT = REPO_ROOT / "shared" / "lexicons" / "koken.json"
 MIN_LEN = 3
 ORIGINS = ("türkçe", "arapça", "farsça", "diğer")
-
-
-def key(word: str) -> str:
-    """Sözlük anahtarı: Türkçe küçük harf + şapkasız."""
-    return strip_circumflex(tr_lower(word))
 
 
 def select_candidates(texts_by_work: dict[str, str], n: int) -> dict[str, set[str]]:

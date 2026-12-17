@@ -38,7 +38,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
-from .features import extract, feature_ids, origin_lexicon
+from .features import feature_ids, origin_features, origin_lexicon
 from .paths import DATA_DIR, REPO_ROOT
 
 REPORTS = REPO_ROOT / "reports"
@@ -84,8 +84,9 @@ def fold_lexicon(entries: dict[str, str], provenance: dict[str, set[str]],
 
 
 def origin_columns(texts: pd.Series, lexicon: dict[str, str]) -> pd.DataFrame:
-    rows = [{k: f[k] for k in ORIGIN_FEATURES} for f in (extract(t, lexicon=lexicon) for t in texts)]
-    return pd.DataFrame(rows, index=texts.index)
+    memo: dict[str, str | None] = {}
+    rows = [origin_features(t, lexicon, memo=memo) for t in texts]
+    return pd.DataFrame(rows, index=texts.index, columns=list(ORIGIN_FEATURES))
 
 
 # --- veri -------------------------------------------------------------------------------------
@@ -119,19 +120,19 @@ def load_dataset(data_dir: Path, cap: int, seed: int) -> Dataset:
 def feature_model(seed: int) -> GridSearchCV:
     pipe = Pipeline([("olcek", StandardScaler()),
                      ("lr", LogisticRegression(class_weight="balanced", max_iter=5000))])
-    return GridSearchCV(pipe, {"lr__C": [0.01, 0.1, 1.0, 10.0]}, scoring="f1_macro", cv=GroupKFold(3))
+    return GridSearchCV(pipe, {"lr__C": [0.01, 0.1, 1.0, 10.0]}, scoring="f1_macro", cv=GroupKFold(3), n_jobs=-1)
 
 
 def tree_model(seed: int) -> GridSearchCV:
     tree = DecisionTreeClassifier(class_weight="balanced", random_state=seed)
-    return GridSearchCV(tree, {"max_depth": [2, 3, 4, 6]}, scoring="f1_macro", cv=GroupKFold(3))
+    return GridSearchCV(tree, {"max_depth": [2, 3, 4, 6]}, scoring="f1_macro", cv=GroupKFold(3), n_jobs=-1)
 
 
 def char_model(seed: int) -> GridSearchCV:
     pipe = Pipeline([("tfidf", TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 4), min_df=2,
                                                sublinear_tf=True)),
                      ("lr", LogisticRegression(class_weight="balanced", max_iter=5000))])
-    return GridSearchCV(pipe, {"lr__C": [0.1, 1.0, 10.0]}, scoring="f1_macro", cv=GroupKFold(3))
+    return GridSearchCV(pipe, {"lr__C": [0.1, 1.0, 10.0]}, scoring="f1_macro", cv=GroupKFold(3), n_jobs=-1)
 
 
 MODELS = {
@@ -188,15 +189,29 @@ def macro_f1(pred: pd.DataFrame, labels: list[str]) -> float:
     return float(f1_score(pred["gercek"], pred["tahmin"], labels=labels, average="macro", zero_division=0))
 
 
+def _class_counts(pred: pd.DataFrame, labels: list[str]) -> np.ndarray:
+    """Sınıf başına (tp, fp, fn); yazarlar toplanarak bootstrap'ta F1 her seferinde baştan hesaplanmaz."""
+    t, p = pred["gercek"].to_numpy(), pred["tahmin"].to_numpy()
+    return np.array([[np.sum((t == c) & (p == c)), np.sum((t != c) & (p == c)), np.sum((t == c) & (p != c))]
+                     for c in labels])
+
+
+def _macro_f1_from_counts(counts: np.ndarray) -> float:
+    """`macro_f1` ile aynı (sklearn, zero_division=0): F1 = 2tp / (2tp + fp + fn)."""
+    tp, fp, fn = counts.T
+    denom = 2 * tp + fp + fn
+    return float(np.mean(np.divide(2 * tp, denom, out=np.zeros(len(tp)), where=denom > 0)))
+
+
 def author_bootstrap(pred: pd.DataFrame, labels: list[str], reps: int, seed: int) -> tuple[float, float]:
     """Yazarları yerine koyarak yeniden örnekle (dönem içinde), makro-F1'in %95 aralığı."""
     rng = np.random.default_rng(seed)
     by_period = {d: sorted(g["yazar"].unique()) for d, g in pred.groupby("gercek")}
-    groups = {a: g for a, g in pred.groupby("yazar")}
+    counts = {a: _class_counts(g, labels) for a, g in pred.groupby("yazar")}
     vals = []
     for _ in range(reps):
         chosen = [a for authors in by_period.values() for a in rng.choice(authors, size=len(authors))]
-        vals.append(macro_f1(pd.concat([groups[a] for a in chosen]), labels))
+        vals.append(_macro_f1_from_counts(sum(counts[a] for a in chosen)))
     lo, hi = np.percentile(vals, [2.5, 97.5])
     return float(lo), float(hi)
 
