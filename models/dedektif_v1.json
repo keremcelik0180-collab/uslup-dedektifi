@@ -1,0 +1,1447 @@
+{
+ "sürüm": 1,
+ "not": "Faz D-2: Dedektif pasajları ve model tahminleri → models/dedektif_v1.json (web bunu yalnız gösterir).",
+ "tohum": 2027,
+ "pasajlar": [
+  {
+   "id": "os_bomba-0001",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Ali Süha Bey'e\nDuvarları ve tavanı uzun bir kışın isleriyle kararmış bu yer odasında mahpus gibi duran bodur ve çirkin ocak, içindeki odunları sanki hiddetle yakıyor, bir an evvel yutmaya çalışıyordu. Hızla tutuşarak uzayan ve sönen alevler, mandolinle heyecanlı sosyalist marşını çalan genç Boris'i, karşısında ezelî ve nihayet bulmaz millî çorabını ören güzel karısı Magda'yı hafif ve akıcı bir kırmızıya boyuyor, bütün odayı kaplayan büyük ve kötürüm gölgelerini titretiyordu. Dışarıda vahşi ve soğuk bir şubat gecesi vardı. Kudurmuş bir rüzgar küçük pencerenin örtülmüş kapaklarına çarpıyordu. Ortadaki kalın ayaklı kaba ve iri masanın etrafında, yine kaba ve biçimsiz sandalyeler duruyor, çalınan mandolinin keskin sesini dinler gibi uyukluyorlardı. Ocağın üstündeki harap ve ihtiyar saat gece yarısının geçmiş olduğunu gösteriyordu. Boris mandolinini duvara dayadı. Ayağa kalktı. Birden tavanı kaplayan gölgesiyle gerindi. Magda seri tığlarının ucundan güzel gözlerini kaldırdı: — Uykun mu geldi? Genç ve iri Boris gerinmesine devam ederek cevap verdi: — Hayır, hiç uykum yok… Ve tekrar oturarak ilave etti: — Bilmem niçin, içimde bu gece bir sıkıntı var. Magda birden durdu. Çorabını dizlerinin üzerine indirdi. Mütereddid ve şüpheli Slav gözleriyle kocasına baktı. Kaşlarını çatarak: — Benim de içimde bir sıkıntı var!.. Diye söylendi. Boris ancak yirmi beş yaşında vardı. Baba İstoyan'ın bir tanecik oğluydu. Köyünde, Sofya'dan gelen muallimde okuduktan sonra, genç papazın delâletiyle kendisi de Sofya'ya gitmiş, orada tahsilini bitirmişti. Beş sene nihayetinde potursuz ve kuşaksız dönen dinç ve güzel Boris, babasının evinde, ihtiyar anasının yanında çok oturmamış, bir gün dağa çekilip gitmişti. Senede ancak birkaç defa, geceleyin gelir, anasıyla babasıyla görüşür, yine kaybolurdu. Genç Türkler hiç beklenilmeyen Meşrutiyeti ilan edince, o da bütün arkadaşları gibi şehre inmiş, silahını hükümete teslim etmiş ve köyüne gelmişti. Fakat anası yoktu. O, üç ay evvel, \"Ah Boris! Ah Boris!\" diye diye ölmüştü. Gözlerinin açık kaldığını ve papaz eliyle kapamaya çalıştığı halde muvaffak olamadığını komşular söylüyorlardı. Issız ormanlarda, korkunç kayalıklarda, hep kamersiz gecelerin karanlıkları içinde geçen beş seneden sonra hür ve serbest, parlak ve yeşil köyü pek hoşuna gitmişti. Artık babası pek ihtiyardı. Tarlaları ve çifti idare edemiyor, adamları onu aldatıyorlardı. İşleri eline aldı. Zaten sa'y e karşı derin bir muhabbeti vardı. Bir gün köydeki mektebin daskaliçe sine rastgeldi. Tanıdı. Bu kızcağız da kendisi gibi Sofya'da okumuştu. Konuştular ve çok sürmedi, seviştiler. İzdivaç ettiler. Magda, Boris'e vardıktan sonra mektebi terketmiş, hayatını evine, zevcine hasretmişti. Aşkları gittikçe ziyâdeleşiyor, fikirlerinin tevafuk u onları daha şedid bir iştiyak ile birbirlerine rapteyliyordu. İşte aylardan beri böyle gece yarılarını bulurlar, konuşurlar, sevişirler, uyumak istemezlerdi.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.8137574079443884,
+     "Servet-i Fünun": 0.06807703616067083,
+     "Tanzimat": 0.11816555589494077
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ve",
+      "deger": 5.25,
+      "ortalama": 1.3637988358634876
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "fw_ancak",
+      "deger": 0.5,
+      "ortalama": 0.030755111714979154
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0002",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "🙝🙟\nBoris, tekrar mandolinini aldı. Çalmaya başladı. Magda çorabını örüyor ve düşünüyordu. Üç ay sonra çocukları olunca kimbilir ne kadar mesut olacaklardı. Tığlardan ayırdığı gözleriyle kabarmış karnına bakıyordu. Eteğinin altında, karnında, kendi içinde Boris'in yavrusu duruyordu. Dirseklerini bu şişliğe temas ettirerek saadetten titriyor ve ayıp bir şey yapıyormuş gibi gizlice Boris'e bakarak kızarıyordu. Ocaktaki odunlar çatırdayarak yıkılıyor, birden alevler çoğalıyor, sanki bütün oda kırmızı gölgelerle doluyordu. Boris yine sosyalist marşını çalıyordu. Bitirdi. Mavi gözleriyle karısına baktı ve marşın nakaratını tekrar etti: — Da jivee truda!.. Magda çok saçlı güzel başını kaldırdı. İnce kaşları, muntazam bir burnu, pembe ve taze bir rengi vardı. Geniş omuzları, kabarık göğüsleri esvabının altından taşmak istiyor gibiydi. Alevlerle aydınlanan eteklerinin altındaki kalın bacaklarından sonra ayakları pek küçük ve nazik kalıyordu. Gebelik onu daha güzelleştirmiş, daha nefis ve mükemmel bir kadın yapmıştı. Genç ve iri Boris müştak gözlerle zevcesini süzüyor, ruhundaki sıkıntıyı atmaya, bu meçhul kederi unutmaya çalışıyordu. Konuşmak istedi: — Yaşasın sa'y ü teab! dedi, değil mi Magdacığım? Çalışan mesut olur. Acaba sosyalistlerin hayali ne vakit hakikat olacak!",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.7768609420357251,
+     "Servet-i Fünun": 0.06402603366235933,
+     "Tanzimat": 0.15911302430191562
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ve",
+      "deger": 4.1420118343195265,
+      "ortalama": 1.3637988358634876
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "fw_idi",
+      "deger": 0.0,
+      "ortalama": 0.8008086979279765
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0003",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Magda başını salladı, gülümsedi:\n— Hiç, hiç, hiçbir vakit… Onların hayali hep hayal kalacak! Yine insanlar fenalar elinde esir olacak, çalışmanın faziletini birçok adamlar inkar edecek.\nBoris mandolinini kucağından bıraktı. Ellerini\npantolonunun cebine soktu. Ayaklarını uzattı:\n— Evet, ben de bu hayalin hakikat olacağına kail değilim, dedi. Lâkin bu hayaldeki insanlık fikrine meftûnum! Düşün. Muharebeler kalkacak. Cinayetler olmayacak. Hain politika unutulacak, herkes kardeş gibi… Çalışacaklar ve mesut olacaklar… — Heyhat… Boris de tekrar etti:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.4222970294410027,
+     "Servet-i Fünun": 0.3368326646860476,
+     "Tanzimat": 0.24087030587294972
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.071428571428571,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "fw_de_da",
+      "deger": 2.816901408450704,
+      "ortalama": 1.2982662744023388
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0004",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "— Benden de heyhat! Hele burada, bu pis ve vahşi yerde, bu zalim Makedonya'da rahatla çalışmak mümkün değil. Ah bu kanlı Makedonya… Magda, boynunun altında ansızın bir acı duydu. Çorabını bıraktı. Boris'in yüzüne baktı. Kalbi hızla çarpmaya başlamıştı. Rüzgarın bir küfürü andıran şiddetli gürültüsünü işitti. Ocağın üzerindeki saatin kırık bir kalp gibi vuran kuvvetsiz ve mahzun tik-taklarını duydu. Ayağa kalktı. Boris'in boynuna atıldı: — Ah, yatalım, dedi. Böyle acı şeylerden bahsetme… Boris, kolunu Magda'nın beline, kalçasının üzerine koydu. Onu kucağına çekti, oturttu. Dudaklarından öptü. Bir an, bir dakika, uzun bir dakika böyle kaldılar. Boris diğer eliyle karısının kabarık memesini tuttu. Bütün avucunu dolduran bu yumuşak ve nefis kabarıklığı yavaş yavaş, dalgalandırarak sıktı. İkisinin de gözleri küçülüyor ve titriyorlardı. Magda'nın başı Boris'in kuvvetli göğsüne düştü. Boris dudaklarını bu çok ve kumral saçların arasına koydu: — Müsterih ol, Magdacığım, artık hiç korkmayacak, mesut olacaksın!.. Genç kadın iri ve çıplak bacaklarını kocasının kavî bacaklarına dolaştırdı. Sıktı. Bütün vücudu takallûs etti ve sordu: — Ah, mesut olacak mıyız? Nasıl? Söyle, nasıl? Boris mesut ve mahzuz: — Anlatayım, inan, dedi. Artık buradan gideceğiz. — Kaçacak mıyız? — Hayır, hicret edeceğiz. — Nereye? — Amerika'ya… — Amerika'ya mı? — Evet, Amerika'ya, Magdacığım. İşte iki aydır hazırlanıyorum. Sana haber vermedim. Tam buradan çıkacağımız gün söyleyecektim. Babama nemiz varsa sattırdım. Şimdi sekizyüz liramız var. Sekizyüz lira ile Amerika'da bir insan çalışırsa çok mesut olur. Magda kocasının bacaklarını daha ziyâde sıktı, dönerek boynuna sarıldı. — Niçin benden sakladın, dedi. Oh, ne kadar mesut olacağız. Boris karısının dudaklarını öperek cevap verdi: — Sebep vardı. Korkacaktın. Senden saklamaya mecburdum. — Söyle, ne vardı? Neye korkacaktım? — Şimdi söylesem yine korkacaksın. — Söyle, korkmam. Boris tereddütle anlattı: — İki ay evvel, bir pazar gecesi eve geliyordum. Kapıda bir mektup buldum. Açtım. Bu, ihtilal komitesi tarafından yazılmıştı. — Ah… — Evet, ihtilal komitesi tarafından… \"Ey dinsiz Boris!\" diye başlıyordu. Ve \"Vaktiyle dağlarda neşretmek istediğin sosyalistliği burada öğretmeye başladın. Hainsin! Vatanımızın düşmanısın! Bil ki, o hain kafanı balta ile vücudundan koparacak, sana uyanların, seni sevenlerin eline vereceğiz.\" — Ah… — \"Yahut bize delâlet et. Bizimle beraber Balkan'a çık… Büyük vatan için çalış.\" deniyordu. O vakit anladım ki, burada seninle, senin aşkınla yaşamak benim için mümkün değil. Hemen babamı kandırdım. Her şeyi sattırdım. Magda tekrar Boris'i öperek sordu: — Ah, ne vakit gideceğiz? Söyle, buradan ne vakit gideceğiz? — O kadar yakın bir zamanda ki… Söylesem inanmazsın… — Söyle.. — Yarın! — Yarın mı? Aman yarabbi… Hızla kocasının kucağından kalktı. Sevincinden çırpındı. Tekrar kocasının dizlerine oturarak onu öpmeye başladı: — Yarın, yarın… Demek bu son kederli gecemiz… Boris karısının sevincinden memnun ve mahzuz, onu okşayarak, buseler içinde devam etti: — Evet Magdacığım. Yarın Amerika'ya gideceğiz, orada çalışacağız. Küçük, rahat, âsûde bir evimiz olacak. Ne komite, ne eşkiya, ne vahşet, ne cinayet! Yalnız çalışacağız. Gider gitmez çocuğumuz orada doğacak. Zavallı babam geçirdiği yetmiş senelik azabın mükafatını orada görecek. Kalbi rahat, yatağında ölecek. Geceleri hücum ve boğazlanmak korkusundan uzak, tatlı tatlı konuşacağız. Aşkı, hayatı, güzelliği, iyiliği, fazileti hissedeceğiz. Magda titriyordu: — Oh, ne saadet! Boris yine buseler içinde devam etti: — Göreceksin ki o zaman, insanlık ne tatlıymış! Güzel ve asayişli şehirler… Tiyatrolar! Geniş ve aydınlık sokaklar, cennet gibi köyler. Birbirine ihtiram etmesini bilen adamlar… Hiçbir sefalete müsaade etmeyen büyük şefkat müesseseleri… Hastaneler, sanatoryumlar… Mektepler, dârülfünunlar… Hâsılı cennet! Mümkün değil bunları tahayyül edemezsin. Magda daha ziyâde titreyerek dirsekleriyle şişmiş karnını, bacaklarıyla kocasının bacaklarını sıkarak: — Oh, tahayyül ediyorum! Dedi. Boris devam etti: —O vakit bazı geceler, minimini evimizde, doğacak çocuğumuz yanımızda oynarken, sa'y ve namusumuzdan emin, ansızın Makedonya'yı, bu yamyamlar memleketini hatırlayacağız. Gözümüzün önüne pis ve dar sokaklar, sefil ve uryan adamlar… Kanlarla lekelenmiş nihayetsiz karlar, kara, müstekreh ve keskin baltalar sonra siyah, müthiş Balkanlar, Pirin gelecek! Tüylerimiz ürperecek, sen yine böyle benim kucağıma kaçacaksın. Bu pis ve müthiş Makedonya'nın kabuslarını buselerimle senin gözlerinden sileceğim… Magda memnuniyet ve saadetten tatlı bir baygınlık hissediyordu. Kocasının bacaklarını sıkan dolgun bacakları gevşedi. Kolları yanına düştü. Gözleri uzak hayallere bakıyordu. Boris yine onu kucağında sıktı. Dudaklarından öpmeye başladı: — Görüyorsun ki, burada her dakikamız elem, matem, ıstırap içinde geçiyor. Bir dakika kalbimiz rahat değil. Ufak bir gürültü bizi korkutuyor. Mesela işte seni o kadar severken, sana o kadar perestiş ederken dehşetle memlû dimağımda aşkım için müsterih bir yer kalmıyor. Dudaklarının lezzetini tamamıyla duymuyorum. Hayalimde o kadar çirkin ve kanlı levhalar var ki… Hâsılı burada, daima meçhul bir tehlike karşısında tedehhüş etmiş biçare, idraksiz, şuursuz vahşi hayvanlar gibiyiz. Ocağın odunları yıkılmış, alevler sönmüştü. Yalnız ocağın üstünde küçük lamba sarı bir ziya neşrediyordu. Boris'le Magda yine birbirlerine bütün kuvvetleriyle sarıldılar. Öpüştüler.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.5557384741444275,
+     "Servet-i Fünun": 0.2771646522903904,
+     "Tanzimat": 0.1670968735651822
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.682539682539683,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "p_virgul",
+      "deger": 10.754189944134078,
+      "ortalama": 7.415767177083515
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0005",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Boris: — Artık aşkı duyacağım, diyordu, hatta şimdiden duyuyorum. Kendimi Amerika'da farzediyor, seninle yalnız, emin ve mutmain odamızdayız addediyorum. Magda'nın dudaklarındaki buseler söndü. Birden: — Oh, ben korkuyorum! Dedi. Boris hayretle sordu: — Neden? — Bilmem. Fakat o kadar korkuyorum ki… Genç kadın asabi bir teheyyüc e uğramıştı. Hakikaten korkudan titriyor ve ağlıyordu. Boris bu meçhul ve bu nâgehânî kederi teselli etmek istedi: — Korkma, haydi kalk, dedi, yatalım; müstakbelin pek yakın saadetini şimdiden yaşayalım. Bu pis odayı, bu pis ocağı, bu zulmet ve dehşet yuvasını görme, gözlerini kapa, Amerika'yı tahayyül et. Haydi kalk, korkma, gözlerini sil! — Korkuyorum Boris, korkuyorum. — Neden sevgilim? Sakin ol. Saadetimiz seni müteessir ediyor, haydi yatalım. Benim yanımda, kucağımda… Korkacak bir şey yok… İkisi de kalktılar. Boris kolunu Magda'nın boynuna attı. Magda asabi bir iştiyak ile kocasının beline sarıldı. Yürüyorlardı. Karşı karşıya duran iki kapıdan birisine girecekler ve yatacaklardı. Magda tekrar durdu: — Korkuyorum Boris, bak köpekler havlıyorlar… Boris cevap verdi: — Her vakit havlarlar. — Hayır, koşarak havlıyorlar. Birisi geliyor! Boris mütereddid ve müteaccip, durdu. Dudaklarını büktü: — Kim gelecek, gece yarısı çoktan geçti, dedi. Rüzgara karışan köpek havlamaları daha ziyâde şiddetleniyor ve daha ziyâde yaklaşıyordu. İkisi de ayakta dimdik kaldılar. Boris'in kolu Magda'nın omuzundan düştü. Magda elini Boris'in belinden çekti. Köpekler koşuyorlar ve bir yabancıya saldırarak havlıyorlardı. Boris: — Kimdir, pencereden bakalım! Dedi. Pencereye doğru yürüdü. Magda koştu, içerisi görünmesin diye lambayı söndürdü. Odaya kesif ve zenci bir karanlık doldu. Ocağın içindeki ateşler bir zebaninin dili ve kanlı dişleri gibi parlamaya başladı. Açılan pencereden şiddetli bir rüzgar giriyor, bu ateş dişleri tutuşturuyor, bu siyah ağıza görünmez tehditler söyletiyordu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.7145616605854027,
+     "Servet-i Fünun": 0.19314626869853851,
+     "Tanzimat": 0.09229207071605894
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ve",
+      "deger": 3.937007874015748,
+      "ortalama": 1.3637988358634876
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 6.0476190476190474,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0006",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Boris bağırdı: — Kimdir o? Uzak ve ince bir ses cevap verdi: — Ben!.. — Sen kimsin? — Ben, Melina… Bu, komşunun kızıydı. Acaba şimdi niçin gelmişti? Ne arıyordu? Boris yüzünü içeri çevirdi, Magda'yı aradı, göremiyordu. Yalnız ocağın içindeki ateşler gözüne çarptı. O kadar karanlıktı ki…\nTekrar dışarıya, karanlıklara baktı: — Ne istiyorsun? — Baba İstoyan'ı? Kız bu esnada yaklaşmış ve pencerenin dibine gelmişti.\nBoris, Magda'ya: — Lambayı yak! dedi. Oda aydınlandıktan sonra birbirlerinin yüzlerine baktılar. Boris sordu: — Acaba babamı ne yapacak? — Bilmem, şimdi anlarız. Ve Magda birden kapıya yürüdü. Açtı. Karanlık rüzgarla beraber genç bir kız içeri girdi. Üşümüş ve yanakları kıpkırmızı olmuştu. Ellerini futasının altına sokmuştu. Göğsü içeri çekik, bacakları içeri dönük, biraz kamburdu. Magda, bir sene ders okuttuğu bu budala kızı isticvâb a başladı: — Baba İstoyan'ı ne yapacaksın? Melina bir cevap vermedi. Evvela: — Dobra veçer! Dedi. Sonra alık alık etrafına bakındı: — Ben bir şey yapmayacağım! — Ey öyleyse ne arıyorsun? — Ben aramıyorum. — Kim arıyor? — Komitalar… Magda birden sapsarı kesildi. Düşmemek için duvara dayandı. Elini kalbinin üstüne koydu: — Komitalar mı? Melina gitmek isteyerek: — Bilmem, işte silahlı adamlar… Dedi. Magda duyulmaz ve ümitsiz bir sesle yine sordu: — Bizim köyden mi? Budala kız izah etti: — Hayır. Sarı esvaplı, tüfekli adamlar! Mutlaka Baba İstoyan'ı istiyorlar. \"Eğer gelmezse oraya gelir, hem hepsini keseriz, hem evlerini yakarız.\" diyorlar. Magda'nın dizleri çözüldü. Elleriyle duvarı tuttu, çenesi kilitlendi. Ölü ve boş bir nazarla Boris'e baktı. O da sararmış ve mütefekkir duruyordu. Pantolonunun cebinden sağ elini çıkardı. Ve uzun saçlarını kaşımaya başladı. Gözleri ayaklarında idi. Kıza bakmayarak sordu: — Bu adamlar nerde? — Bizim evde… Şarap içiyorlar. — Kaç kişi? — Daskal la beraber dört kişi.. Birden gözlerini kıza kaldırdı ve: — Haydi git söyle, ben geleceğim… dedi. \"Baba İstoyan hasta imiş\", de. Kız \"Sıs zdrave\" dedikten sonra çıktı. Kapıyı açık bırakmıştı. Şiddetli bir rüzgar giriyor, lambanın ziyasını dalgalandırıyor, Magda'nın eteklerini kımıldatıyordu. Boris karısına baktı. Bitmişti. Sanki o bu dakika ölecekti. Sapsarıydı. Yürüdü, kuvvetli kollarıyla dayandığı duvardan onu çekti. — Korkma, dedi, ben yarım saat sonra gelirim. Magda ağlamaya başladı. Ta içinden gelen hıçkırıklarla sarsılıyor: — Ah, gitme, gitme Borisciğim… Diye yalvarıyordu. Boris onu öperek teselli ve teskin etmeye çalıştı. Eğer gitmezse gelip mutlaka bir edepsizlik edeceklerini, Baba İstoyan gitse zavallı ihtiyardan hakaret ve işkencelerle para isteyeceklerini anlattı ve ilave etti: — Hainler, babamın her şeyi sattığını haber aldılar. Hicret edeceğimizi tahmin ettiler. Şimdi bütün servetimiz olan sekizyüz lirayı isteyecekler. Babam giderse işkence ve tahkir edecekler. Şimdi ben giderim. Onlarla konuşur, kendileriyle beraber dağa çıkmaya razı olduğumu söylerim. Ve paraların da henüz alınmadığını, bir hafta sonra elimize geçeceğini anlatır ve kandırırım. Yarın akşam bizi burada bulamazlar… Magda meyus ve perişan: — Ah, inanmazlar, sana bir fenalık yaparlar, dedi. Boris tekrar temin etti. Mutlaka kandıracağını, böyle hareketten başka çare olmadığını, Baba İstoyan giderse işte asıl fenalık o vakit olacağını uzun uzadıya anlattı. Magda asabi ve derin hıçkırıklarla ağlıyor, kıvranıyor, ince parmaklarıyla kumral saçlarını sıkıyordu. Boris kalpağını başına koydu. Karısını tekrar öperek ve elini sıkarak: — Haydi sevgilim, cesur ol, dedi. Yarım saat sonra gelirim, yatarız. Bu son gecenin heyecanları bize bir hatıra olur. Kapıya yürüdü. Magda da beraber yürüdü. Titrek bir sesle: — Ben de geleyim, Boris! Dedi. Lâkin kocası razı olmadı: — Sen orada, sarhoşların arasında ne yapacaksın? Burada otur, bekle, yarım saat sevgilim, cesur ol… — Ah, bari yanına rovelverini alsan.. — Muharebeye gitmiyorum ki… Konuşmaya gidiyorum, lüzumu yok! Dedi ve asabi bir istical ile dışarıya çıktı. Magda kapıda kalmıştı. Karanlık elle tutulacak ve hissolunacak kadar siyah ve kesif idi. Kocası bu karanlıkta kaybolmuştu. Sevgili Boris'ini yutan bu siyah rüzgarlı gecenin ademi andıran, ölümü ihtar eden korkutucu karanlığı gözlerinden vücuduna, damarlarına giriyor, kanına karışıyor, ruhuna nüfuz ediyordu. Başı döndü. Hıçkırıklar ve gözyaşları içinde tıkandı. Olduğu yere yıkıldı. Gözlerini vahşi ve siyah geceye dikmiş, siyah ve soğuk rüzgarın altında ağlıyor, fasılasız hışkırıklarla kıvranıyordu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6609922534043753,
+     "Servet-i Fünun": 0.14173474347947224,
+     "Tanzimat": 0.19727300311615245
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ve",
+      "deger": 3.9669421487603307,
+      "ortalama": 1.3637988358634876
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.7075471698113205,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0007",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "🙝🙟\nBaba İstoyan daima, güneş battıktan bir saat sonra yatar, hemen uyur ve sabah olmazdan iki saat evvel uyanırdı. Kuşağını sararak kapısını açtı. Gelinini bahçe kapısının eşiğinde uzanmış görünce şaşaladı: — Ne yapıyorsun orada? Dedi. Magda kayınbabasının sesini işitir işitmez kalktı. Toplandı: — Hiç! diye cevap verdi, dışarı çıkacaktım, uzanmıştım. İhtiyar ocağa doğru yürüdü. Magda kapıyı itti. Ve ocağa koştu. Odun attı, tutuşturmaya başladı. İhtiyar çubuğunu dolduruyordu. Magda ateşi yaktıktan sonra ortada, kaba ve kalın ayaklı masanın yanındaki bir sandalyeye oturdu. Dirseklerini dayadı. Başını ellerinin içine aldı. İşte yarım saat oluyordu. Boris henüz gelmemişti. Niçin bu kadar gecikmişti? Kalbi burkuluyor ve avazı çıktığı kadar haykırarak ağlamak, kendisini yerlere atmak, koşarak Melina'nın evine gitmek, Boris'i bulmak, onun kolları içine atılmak istiyordu. Baba İstoyan, kamburunu çıkarmış, sakin ve abûs çubuğunu çekiyor ve sol elinin orta parmağı ile burnunu karıştırıyordu. Harap ve eski saat, durmuş da sanki yeniden kendi kendine işlemeye başlamış gibi, hazin tik-taklarını tekrar işittiriyor, tutuşan odunlar yine odanın içine kırmızı gölgeler, kırmızı hayaller dolduruyor, soğuk rüzgar daha vahşi, daha hain haykırıyor, pencerenin kapağını daha ziyâde sarsıyordu. Magda, Boris'i düşünüyor ve gizli gizli hıçkırıyordu. Kalbi şişiyor, göğsünü acıtıyordu. Dışarıdan uzak köpek sesleri işitildi. Bunlar mutlaka komşunun köpekleriydi. Birden başını kaldırdı. İşte Boris çıkmış olacaktı. Köpekler havlıyordu. Dinledi. Oh, Boris geliyordu. Birkaç dakika kımıldamadı, öyle kaldı.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.7632361840962933,
+     "Servet-i Fünun": 0.10687472350519618,
+     "Tanzimat": 0.12988909239851043
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "fw_ve",
+      "deger": 3.7914691943127963,
+      "ortalama": 1.3637988358634876
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 6.806451612903226,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0008",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Şimdi köpek sesleri yaklaşıyordu. Kendi köpekleri de havlıyordu. Fakat niçin? Boris'e niçin havlıyorlardı? Acaba yanında bir yabancı mı vardı? Köpek sesleri daha ziyâde yaklaştı. Magda ayağa kalktı. Pencerenin yanına gitti. Kapağı açmaya cesaret edemiyor, meçhul bir korku onu hareketsiz bırakıyordu… Köpekler pek yaklaşmışlardı. Ayak sesleri işitiliyordu. Magda'nın kalbi durdu. Nefesi kesildi. Kendinden geçti.\nKapı birdenbire vurulmuştu. Baba İstoyan sıçradı ve çubuğunu düşürdü. Magda elini kalbinin üstüne koydu. Omuzlarını kaldırdı. Boynunu içeri çekti. Kapı tekrar ve daha şiddetle vuruldu. Baba İstoyan kalktı. Pencereye doğru yürüdü. Kuvvetsiz bir sesle: — Kim o? Dedi. Dışarıdan ahenksiz bir ses cevap verdi: — Aç Baba İstoyan, biziz. Konuşmaya geldik. Korkma! İhtiyar mütereddid ve korkak, tekrar sordu: — Siz kimsiniz? — Kaptan Raçof, Pançe, Sandre… İhtiyar, yıldırımla vurulmuş gibi dondu kaldı. Bunlar en müthiş, en kanlı, en merhametsiz, en gaddar komitalardı. Namları bütün ova köylerini titretiyordu. İhtiyar bir hayal gibi kapıya yürüdü. Açtı. Uzun boylu, kahverengi esvaplı, omuzunda manliher, bir adam göründü. Gözleri küçük ve kanlıydı. Zayıf ve gayet çirkin bir boynu vardı. Baba İstoyan, yalnız Bulgar köylülerine has olan o esir ve mazlum tavır ile eğildi, yine bu köylülere has olan o çolak ve sahte selamla voyvodayı selamladı. — Buyurunuz Gospodin! Dedi. Raçof'un arkasında iki kişi daha vardı. Bunlar da manliher tüfekleriyle müsellâh idiler. Bellerinde ve göğüslerinde çaprazvari fişeklikler bulunuyordu. Biri kısa boylu, esmerdi. Diğeri Raçof gibi sarı, fakat daha genç ve daha az çirkindi. Magda'nın gözleri açılmış ve yüzü bembeyaz olmuştu. Koştu. Raçof'un ayaklarına sarıldı. Öpmeye başladı, ağlayarak istirham ediyordu: — Gospodin! Boris nerede? Ah, Boris nerede? Raçof, ayaklarına kapanmış güzel kadının güzel saçlarını müteverrim ve çamurlaşmış yılanlara benzeyen parmaklarıyla okşayarak: — Kalk sosyalist daskaliçe, dedi, şimdi Boris'in gelir. Biz şimdi işimizi konuşalım… Ve yürüdü. Magda yerde kalmıştı. Masanın yanındaki sandalyeye teklifsizce oturdu. Masanın üzerine tüfeğini koydu. Öbürleri de karşısına oturdular. Esmer ve kısa boylunun elinde siyah bir beze sarılmış yuvarlak bir şey vardı. Onlar da tüfeklerini masanın üzerine koydular ve siyah beze sarılı yuvarlak şey de tüfeklerin yanına kondu. Raçof, Baba İstoyan'a döndü: — Gel bakalım çorbacı, dedi, karşıma otur. Seninle konuşacağım. Magda, sen de şöyle yanıma gel. Baban aksilik ederse bize muâvenet et ki, fenalık yapmayalım. İkisi de tereddüt etmedi. Baba İstoyan, Raçof'un karşısına oturdu. Magda da yanına… Baba İstoyan bütün bütün aptallaşmıştı. Gelininin niçin komitalardan oğlunun nerede olduğunu sormasına akıl erdirememişti. Boris evde değil miydi?",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.7298279087096353,
+     "Servet-i Fünun": 0.097036737448046,
+     "Tanzimat": 0.17313535384231873
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.371428571428571,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "fw_ve",
+      "deger": 3.723404255319149,
+      "ortalama": 1.3637988358634876
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_bomba-0009",
+   "eser": "Bomba",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Bomba",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Raçof cebinden bir tabaka çıkardı. Ortaya koydu. Bir cigara yaptı. Magda seri bir hareketle kalkarak ocaktan ateş aldı. Haydudun cigarasını yaktı. Sonra ateşi ocağa attı. Yine kalktığı yere oturdu. Raçof birkaç nefes cigarasından çekti. Ve dumanlarını seyrederek: — Ey, Baba İstoyan, dedi, şimdi evvela bize vaat et ki, çok zahmet etmeyeceksin! Uzun lafın kısası: Vakit geçirmeyelim… Sekizyüz lirayı getir. İhtiyar titredi. Altmış senedir o kadar iktisat ve eziyet ile kazanılmış bir malın semeresi… mecmû u…yekûnu… Şimdi böyle bir anda isteniyordu. Deli olacaktı. İnkar etti: — Nasıl sekizyüz lira? Voyvoda gülümsedi. Kirli ve kırık dişleri göründü. Tekrar cigarasını çekti. Başını salladı: — Anlaşıldı. Demek zahmet edeceksin. Mutlaka dayak yemeden, ayakların yanmadan, tırnakların çıkarılmadan söylemeyeceksin! Eğer yine söylemezsen oğlun Boris bizim elimizde mahpustur. Onu keseceğiz. Evini de yakacağız. Yine seni rahat bırakmayacağız. Baba İstoyan önüne bakıyordu. Hatta oturdukları evi bile satmışlardı. Bu sekizyüz lirayı verirse muhakkak açlıktan ölecekti. Bir eşeği bile kalmamıştı. Magda, Boris'in kesileceğinden bahsedildiğini duyunca ağlamaya başladı. Tekrar Kaptan Raçof'un ayaklarına kapandı: — Affet gospodin, Boris'i affet… Dedi. Raçof gülerek cevap verdi: — Güzel daskaliçe! Sen de maksada vefasız kaldın. Burada ikiniz de bizim için çalışacağınız yerde, babanıza mallarını sattırıp kaçmak istediniz. Sizin için milletin verdiği parayı çalmak arzu ettiniz. İşte biz buna müsaade etmiyoruz. Elinizden paraları alacağız. Buradan bir yere gidemeyeceksiniz. Bizim için çalışacaksınız. Ve ilave etti: — Haydi, Boris'ini seversen paraları getir. Baba İstoyan inat ederse sevgilinin kafası kesilecek. Bir daha onu ömründe göremeyeceksin. Magda Boris'in öldürülmek ihtimalini düşününce deli olacaktı. Kalktı, ağlayarak Baba İstoyan'a sarıldı: — Ver babacığım, ver, biz genciz. Boris'le çalışır, yine kazanırız. Söyle nerede, gideyim, getireyim. Raçof ve arkadaşları Magda'nın yalvarmasını seyrediyor ve gülüşüyorlardı. Baba İstoyan tamamıyla aptallaşmıştı. Sanki hiç lafları işitmiyor, mânâlarını anlamıyordu. Hasis köylü için ölmek, bu parayı vermekten daha çok ehvendi. Magda yalvarıyordu. Birden Baba İstoyan başını kaldırdı. Raçof'a dedi ki: — Kaptan, bari yüz lirasını bir ev almak için bana bırak. Âhir vaktimda açıkta kalmayayım. Raçof reddetti: — Hayır, yüz lirasını bırakmam. Oğlun genç, çalışır. Seni besler. Haydi getir diyorum. Vakit geçiyor. İhtiyar tereddüt ediyor, Magda yalvarıyordu. Raçof bir işaret etti. Kısa boylu esmer, tüfeği aldı. Dipçikle ihtiyarın sırtına dehşetli bir darbe indirdi. Raçof ayağa kalktı. Şiddetle sordu: — Haydi, Baba İstoyan, dayağa başlayacağız. Ayaklarını ateşe sokacağız. Vakit geçiyor. Paraları getirecek misin? Magda gözyaşları içinde çırpınıyor ve ihtiyara sarılıyordu. İhtiyar hiçbir şey söylemedi. Başını salladı. Yattığı odanın kapısına gitti. İçeri girdi. Bir dakika sonra kırmızı ve ağır bir çıkın ile geldi. Masanın üzerine bıraktı. Haydutlar parayı bu kadar çabuk elde ettikleri için sevindiler. Raçof hemen çıkını açtı. Saymaya başladı. — Aferin, Baba İstoyan, diyordu. Zahmet vermedin. Şimdi bize şarap çıkar, eğlenelim… Paraların sayılması bitti. Raçof liraları üçe taksim etti. Arkadaşlarıyla çantalarına koydular. — Hani şarap, hani şarap? Diye haykırdılar. Magda ayağa kalktı. Ambarın küçük kapısına koştu. Açtı ve içeri girdi. Üç bardak ile bir testi şarap getirdi. Haydutların önüne koydu. Sonra tekrar ambara girdi. Mezelik biber ve turşu çıkardı. Komitalar birbiri üzerine aceleyle içiyorlardı. Raçof: — Böyle mezeye lüzum yok, dedi. Biz cansız meze istemeyiz… Bu laftan bir şey anlamayan Magda'yı belinden tuttu ve öpmek istedi. Magda mukavemet etti ve ağlamaya başladı. Raçof, genç kadını bırakmayarak diyordu ki: — Yanaklarından meze alacağım. Sen sosyalist değil misin? Sosyalistler her şeyde iştirak isterler. Ben de senin yanaklarına Boris'le müşterekim!… Magda çırpınıyordu. Raçof çirkin ve akur sesiyle dedi ki: — Eğer böyle münasebetsizlik edersen Boris'ini göremezsin. Onu keseriz. Magda bu lafı işitince tekrar hıçkırmaya ve Raçof'a yalvarmaya başladı. Artık Raçof onun taze yanaklarından bol bol öpüyordu. Kadeh kadeh içiyor ve tekrar tekrar öpüyordu. Arkadaşlarına: — Siz de meze alınız, be!.. Dedi. Cansız bir yumak gibi Magda'yı onların kucağına attı. Bu iki kuvvetli herif bu nefis kadına yapıştılar. Bir tanesi eteklerini kaldırmak istiyordu. Diğeri daha fena sarhoştu. Dişleriyle, avucunun içinde tuttuğu bu güzel başın yanağını ısırmıştı. Magda birden haykırdı. Ve kucaklarından kurtuldu. Sağ yanağının iki yerinden kan akıyordu. Baba İstoyan bu manzarayı görmemek için ocağın kenarına çömeldi ve başını avuçlarının içine aldı. Gözlerini ateşe dikti. Magda elini yanağına koymuştu. Parmaklarının arasından mebzûliyetle kan sızıyor ve ağlıyordu. Haydutlar bu güzel kadının bu kan içinde ağlamasına bakarak sanki mahzuz oluyorlardı. Hepsi susuyorlardı. İhtiyar saat bu tecavüzden ve i'tisaf tan müteessir olmuş gibi yine tik-taklarını işittiriyor, rüzgarın gürültüsüne horoz sedâları karışıyordu. Raçof sözde acıdı: — Ağlama Magda, dedi. Şimdi Boris'in gelir. Orasını öper. Acısı kalmaz. Haydi ben mandolin çalayım, bize biraz rakset… Ve ocağın yanından mandolini alarak bir polka çalmaya başladı. Magda ağlıyor: — Ben oynamak bilmem kaptan! Diyordu. Raçof kalktı. Magda'nın yanına gitti. Kulağına müessir ve vahşi bir sesle: — Eğer oynamaz, neşemizi kırarsan, Boris'i göremezsin, gider keseriz… Magda'nın bütün vücudu sarsıldı. Gözlerinin yaşı dindi. Ve mütevekkil bir sesle: — Oynayayım, ah Boris… Dedi. Raçof oturdu. Mandolini çalmaya başladı. Diğer iki haydut, durmadan içiyorlar ve gülerek Magda'nın oynayışını seyrediyorlardı. Yanağından akan kan beyaz boynuna gidiyor, ona tekrar hayata gelmiş bir şehit manzarası veriyordu. Isıran haydut, başka bir arzu ızhar etti: — Kaptan, dedi, eteklerini kaldırsın, öyle oynasın. Bacaklarını görelim… Raçof, Magda'ya döndü: — Haydi Magda, bunu da yap! Bacaklarını görsünler! Artık gidelim, Boris'ini gönderelim.. Genç kadın bir an durdu. Baba İstoyan'a baktı. Yüzünü ateşe dikmiş, hiç onları görmüyordu. İşte bu herifler artık namusunu da tahkir ediyorlardı. Lâkin Boris'i tehlike içindeydi. Eğer arzularını yapmasa, o kadar sevdiği Boris'i kesilecekti. Bir daha onun kumral ve çok saçlarını, mavi gözlerini, küçük ve kırmızı dudaklarını, tatlı tebessümünü göremeyecekti. Gözlerini kapadı ve eteklerini kaldırdı. Çalınan polkaya ayaklarını uydurarak sıçramaya başladı. Haydutlar coştular. Kaptan daha şiddetle ve iştiyak ile çalmaya başladı. Diğerleri yerlerinde oturamıyorlar, bu beyaz ve dolgun bacaklara, onların atılışlarındaki şehveti cazip, muharrik hareketlere bakarak birbirinin boynuna sarılıyor, itişiyor, kakışıyorlardı. Kalktılar, Raçof'un yanına gittiler. Kulağına bir şey fısıldadılar. Raçof: — Olur ama, vakit geçti! Sabah oluyor! Geç kaldık! Dedi ve derin, behîmî, muharrik bir hırsla güzel kadına baktı ve: — Ah, vakit olsaydı!… Diye müteessif oldu. Kalktılar. Tüfeklerini omuzlarına geçirdiler. Sarhoştular. Adımları birbirine karışıyordu. Raçof: — Allahaısmarladık, Baba İstoyan! Dedi. İhtiyar köylü sanki ölmüştü. Hiç cevap vermedi. Magda tekrar haydudun ayaklarına kapandı: — Aman kaptan, Boris'i gönder. İşte her şeyimizi aldınız. Eğer o gelmezse açlıktan ve ümitsizlikten ölürüz. Bize acı. Bize merhamet et… Raçof güldü: — Mutlaka gelecek, mutlaka… Daha çabuk gelmesini istiyorsan, şu kanlı yanağından bir buse ver… Magda hırsla geri çekildi. Haydut tekrar kadını tuttu. Zorla kanlı yanağını öptü. Yaladı. Dışarı çıkıyorlardı. Kısa boylu esmer, beraber getirdikleri siyah beze sarılı şeyi hatırladı. — Kaptan, dedi, bombayı ne yapacağız? Raçof bir an düşündü. Geri döndü: — Magda, bana bak! Dedi. Magda yine bir i'tisâfa uğrayacak zannıyla titredi. Fakat bu haydut nazik ve mürüvvetli idi. — Şunu görüyor musun, Magda? Bu işte bir bombadır. Eğer siz eziyet edip parayı vermeyeydiniz, sizden yine zorla alacak ve mücâzat olmak üzere ikinizi biraraya bağlayacak, bu bomba ile atacaktık. Lâkin siz akıllılık ettiniz. Bize zahmet vermediniz. Mücâzata hacet kalmadı. Şimdi senden bir ricam var, bu bombayı bana saklayacaksın. Sakın jandarmalara filan verme. Nasıl vaat ediyor musun? Ben de gidip hemen Boris'i bırakayım… Magda ümit ve tehalükle cevap verdi: — Vaat ediyorum gospodin! Allah aşkınıza hemen Boris'i gönderiniz. Raçof tekrar sordu: — Göndereceğim, lâkin bu bombayı sadıkâne hıfzedecek misin? — Hıfzedeceğim. — Nerede? — Kendi çeyiz sandığımda. En gizli, en muazzez yerde! — Bravo! Memnun oldum. Öyleyse Allahısmarladık! Hepsi güzel kadının elini şiddetle sıktılar ve kapıdan çıktılar. Dışarısı hafifçe ağarıyor, esmerleşiyordu. Köpekler havlamaya başladılar. Kesif gölge halinde duran uzak binaların arasında gidiyorlar ve bir şarkı söylüyorlardı. Ah, şimdi Boris gelecekti. Genç kadın, açılmaya başlayan geceye bakıyor, köydeki bütün horozların birbirlerine cevap verir gibi öttüklerini duyuyordu. Kalbi şiddetle atıyor, Boris'ini bekliyordu. Uzaklaşan haydutlardan biri haykırdı. Bu, meşum ve mevhum bir kabus tehdidi gibiydi: — Hey, Magda, dikkat et, bomban patlayacak. Genç kadın kulak kabarttı. Bu tehdit, sanki meçhul ve vahşi uçurumlardan, adem boşluklarından aksediyormuş gibi tekerrür etti: — Hey, Magda, dikkat et, bomban patlayacak. Horozların umumi ötüşleri rüzgarı söndürmüş zannolunacaktı. Uzakta samanlıkların üstünde yalancı bir fecir, mor gözlerini açıyordu. Genç kadın şuursuz bir tefekkürle düşündü. Bu haydutlar her şeyi, akla gelmeyen vahşetleri yapabilirlerdi. İhtimal bu bombayı ateş alması için, saniyeli tıpasını tanzim etmiş, öyle bırakmışlardı. Şimdi birden patlayacak ve zavallı Borisciği gelince yıkılmış bir evle tanınmaz kanlı et ve kemik parçalarından başka bir şey bulamayacaktı. Mihânikî bir istical ile bu felaket oyuncağını kaldırmaya koştu. Ta masanın orta yerinde duruyordu. Elini uzattı. Kaldırdı. Öbür eliyle altından tutmuştu. Ilık bir ıslaklık hissetti. Eline baktı: Kanlanmıştı. Kan?.. Sonra bu tehlikeli ve tahmin ettiği kadar ağır olmayan bombayı önüne koydu. Kadranını, fitilini görmek istiyordu. Yavaşça siyah bezi çözdü. İkinci bir bez daha vardı. Bu bez kandan kıpkırmızı idi. O bezi de çözdü. Kumral saçlar meydana çıktı. Baktı, baktı, dikkatle baktı…\nVe birden öyle müthiş, öyle keskin, öyle feci, öyle korkunç bir nâra attı ki, ocağın başındaki Baba İstoyan sıçradı ve gelinine koştu. Zavallının gözleri çerçevesinden çıkmış, karışık saçları dimdik olmuş, omuzları gerilmiş, iki eliyle tuttuğu bir şeye haşyet ve dehşetle bakıyordu. Dikkat etti. O tuttuğu şey, oğlunun, güzel ve kumral Boris'in vücudundan koparılmış kesik ve kanlı kafası idi…\n",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6949732413641128,
+     "Servet-i Fünun": 0.15209554356329352,
+     "Tanzimat": 0.1529312150725936
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.607843137254902,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "koken_ar_fa",
+      "deger": 9.37062937062937,
+      "ortalama": 12.183066551757662
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kasagi-0001",
+   "eser": "Kaşağı",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kaşağı",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Ahırın avlusunda oynarken aşağıda, gümüş söğütler altında görünmeyen derenin hazin şırıltısını işitirdik. Evimiz iç çitin büyük kestane ağaçları arkasında kaybolmuş gibiydi. Annem, İstanbul'a gittiği için benden bir yaş küçük olan kardeşim Hasan'la artık Dadaruh'un yanından hiç ayrılmıyorduk. Bu, babamın seyisi, ihtiyar bir adamdı. Sabahleyin erkenden ahıra koşuyorduk. En sevdiğimiz şey atlardı. Dadaruh'la beraber onları suya götürmek, çıplak sırtlarına binmek, ne doyulmaz bir zevkti. Hasan korkar, yalnız binemezdi. Dadaruh onu kendi önüne alırdı. Torbalara arpa koymak, yemliklere ot doldurmak, gübreleri kaldırmak eğlenceli bir oyundan ziyade, bizim hoşumuza gidiyordu. Hele tımar… Bu en zevkli şeydi. Dadaruh eline kaşağıyı alıp işe başladı mı, tıpkı… tık… tık… tık… tıpkı bir saat gibi… yerimde duramaz:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6130722289172043,
+     "Servet-i Fünun": 0.28823450030094233,
+     "Tanzimat": 0.09869327078185341
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 5.454545454545454,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 6.111111111111111,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kasagi-0002",
+   "eser": "Kaşağı",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kaşağı",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "— Ben de yapacağım! diye tuttururdum.\nO vakit Dadaruh, beni Tosun'un sırtına koyar, elime kaşağıyı verir,\n— Hadi yap! derdi.\nBu demir aleti hayvanın üstüne sürter, fakat o uyumlu tıkırtıyı çıkaramazdım.\n— Kuyruğunu sallıyor mu?\n— Sallıyor.\n— Hani bakayım?..\nEğilirdim, uzanırdım. Lakin atın sağrısından kuyruğu görünmezdi.\nHer sabah ahıra gelir gelmez, — Dadaruh, tımarı ben yapacağım, derdim. — Yapamazsın. — Niçin? — Daha küçüksün de ondan… — Yapacağım. — Büyü de öyle. — Ne vakit? — Boyun at kadar olduğu vakit. —… At, ahır işlerinde yalnız tımarı beceremiyordum. Boyum atın karnına bile varmıyordu. Halbuki en keyifli, en eğlenceli şey buydu. Sanki kaşağının muntazam tıkırtısı Tosun'un hoşuna gidiyor, kulaklarını kısıyor, kuyruğunu kocaman bir püskül gibi sallıyordu. Tam tımar biteceğine yakın huysuzlanır, o zaman Dadaruh, \"Höyt..\" diye sağrısına bir tokat indirir, sonra öteki atları tımara başlardı. Ben bir gün yalnız başıma kaldım. Hasan'la Dadaruh dere kenarına inmişlerdi. İçimde bir tımar etmek hırsı uyandı. Kaşağıyı aradım, bulamadım. Ahırın köşesinde Dadaruh'un penceresiz küçük bir odası vardı. Buraya girdim. Rafları aradım. Eyerlerin arasına falan baktım. Yok, yok! Yatağın altında, yeşil tahtadan bir sandık duruyordu. Onu açtım. Az daha sevincimden haykıracaktım. Annemin bir hafta önce İstanbul'dan gönderdiği hediyeler içinden çıkan fakfon kaşağı, pırıl pırıl parlıyordu. Hemen kaptım. Tosun'un yanına koştum. Karnına sürtmek istedim. Rahat durmuyordu. — Galiba acıtıyor? dedim. Gümüş gibi parlayan bu güzel kaşağının dişlerine baktım. Çok keskin, çok sivriydi. Biraz köreltmek için duvarın taşlarına sürtmeye başladım. Dişleri bozulunca tekrar tecrübe ettim. Gene atların hiçbiri durmuyordu. Kızdım. Öfkemi sanki kaşağıdan çıkarmak istedim. On adım ilerdeki çeşmeye koştum. Kaşağıyı yalağın taşına koydum. Yerden kaldırabileceğim en ağır bir taş bularak üstüne hızlı hızlı indirmeye başladım. İstanbul'dan gelen, ihtimal, Dadaruh'un kullanmaya kıyamadığı bu güzel kaşağıyı ezdim, parçaladım. Sonra yalağın içine attım. Babam, her sabah dışarıya giderken bir kere ahıra uğrar, öteye beriye bakardı. Ben o gün gene ahırda yalnızdım. Hasan evde hizmetçimiz Pervin'le kalmıştı. Babam çeşmeye bakarken, yalağın içinde kırılmış kaşağıyı gördü; Dadaruh'a haykırdı: — Gel buraya!...... Nefesim kesilecekti, bilmem neden, çok korkmuştum. Dadaruh şaşırdı, kırılmış kaşağı meydana çıkınca, babam bunu kimin yaptığını sordu. Dadaruh: — Bilmiyorum, dedi. Babamın gözleri bana döndü, daha bir şey sormadan: — Hasan dedim. — Hasan mı? — Evet, dün Dadaruh uyurken odaya girdi. Sandıktan aldı. Sonra yalağın taşında ezdi. — Niye Dadaruh'a haber vermedin? — Uyuyordu. — Çağır şunu bakayım. —…",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.7093048250747628,
+     "Servet-i Fünun": 0.1264902104776833,
+     "Tanzimat": 0.16420496444755384
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 7.865168539325842,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.085714285714285,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kasagi-0003",
+   "eser": "Kaşağı",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kaşağı",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Çitin kapısından geçtim. Gölgeli yoldan eve doğru koştum. Hasan'ı çağırdım. Zavallının bir şeyden haberi yoktu. Koşarak arkamdan geldi. Babam pek sertti. Bir bakışından ödümüz kopardı. Hasan'a dedi ki: — Eğer yalan söylersen seni döverim! — Söylemem. — Pekala, bu kaşağıyı niye kırdın? Hasan, Dadaruh'un elinde duran alete şaşkın şaşkın baktı! Sonra sarı saçlı başını sarsarak: — Ben kırmadım, dedi. — Yalan söyleme, diyorum. — Ben kırmadım. Babam tekrar: — Doğru söyle, darılmayacağım. Yalan çok fenadır, dedi. Hasan, inkârında inat etti. Babam hiddetlendi. Üzerine yürüdü, \"Utanmaz yalancı\" diye yüzüne bir tokat indirdi. — Götür bunu eve; sakın bunu bir daha buraya sokma. Hep Pervin'le otursun! diye haykırdı. Dadaruh, ağlayan kardeşimi kucağına aldı. Çitin kapısına doğru yürüdü. Artık ahırda hep yalnız oynuyordum. Hasan evde mahpustu. Annem geldikten sonra da affedilmedi. Fırsat düştükçe, \"O yalancı\" derdi babam. Hasan yediği tokat aklına geldikçe ağlamaya başlar, güç susardı. Zavallı anneciğim benim iftira atabileceğime hiç ihtimal vermiyordu. \"Aptal Dadaruh, atlara ezdirmiş olmasın?\" derdi.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.7179911553644711,
+     "Servet-i Fünun": 0.17102477101845173,
+     "Tanzimat": 0.11098407361707716
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 4.697986577181208,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 4.65625,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kasagi-0004",
+   "eser": "Kaşağı",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kaşağı",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Ertesi sene annem, yazın gene İstanbul'a gitti. Biz yalnız kaldık. Hasan'a ahır hâlâ yasaktı. Geceleri yatakta atların ne yaptıklarını, tayların büyüyüp büyümediğini bana sorardı. Bir gün birdenbire hastalandı. Kasabaya at gönderildi. Doktor geldi. \"Kuşpalazı\" dedi. Çiftlikteki köylü kadınlar eve üşüştüler. Birtakım kuşlar getiriyorlar, kesip kardeşimin boynuna sarıyorlardı. Babam yatağın başucundan hiç ayrılmıyordu. Dadaruh çok durgundu. Pervin hüngür hüngür ağlıyordu. — Niye ağlıyorsun? diye sordum. — Kardeşin hasta. — İyi olacak. — İyi olmayacak. — Ya ne olacak? — Kardeşin ölecek! dedi. — Ölecek mi? Ben de ağlamaya başladım. O hastalandığından beri Pervin'in yanında yatıyordum. O gece hiç uyuyamadım. Dalar dalmaz, Hasan'ın hayali gözümün önüne geliyor, \"İftiracı! İftiracı!\" diye karşımda ağlıyordu. Pervin'i uyandırdım. — Ben Hasan'ın yanına gideceğim, dedim. — Niçin? — Babama bir şey söyleyeceğim. — Ne söyleyeceksin? — Kaşağıyı ben kırmıştım, onu söyleyeceğim. — Hangi kaşağıyı? — Geçen seneki. Hani babamın Hasan'a darıldığını… Lafımı tamamlayamadım. Derin hıçkırıklar içinde boğuluyordum. Ağlaya ağlaya Pervin'e anlattım. Şimdi babama söylersem, Hasan da duyacak belki beni affedecekti. — Yarın söylersin, dedi. — Hayır, şimdi gideceğim. — Şimdi baban uyuyor, yarın sabah söylersin. Hasan da uyuyor. Onu öpersin, ağlarsın, seni affeder. — Pekala! — Haydi şimdi uyu! —… Sabaha kadar gene gözlerimi kapayamadım. Hava henüz ağarırken Pervin'i uyandırdım. Kalktım. Ben içimdeki zehirden vicdan azabını boşaltmak için acele ediyordum. Yazık ki, zavallı masum kardeşim, o gece ölmüştü. Sofada çiftlik imamıyla Dadaruh'u ağlarken gördük. Babamın dışarıya çıkmasını bekliyorlardı.\n",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6756914070771204,
+     "Servet-i Fünun": 0.1095168807628919,
+     "Tanzimat": 0.21479171215998766
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 7.5829383886255926,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 3.8363636363636364,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0001",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Darvin denilen adamın sözüne inanmalı. Evet. İnsanlar mutlaka maymundan türemişler! Çünkü işte neyi görsek hemen taklit ediyoruz; oturmayı, kalkmayı, içmeyi, yürümeyi, hâsılı hâsılı her şeyi…\nNe kadar adamlar vardır ki hiç ihtiyaç yokken \"monokl\" dediğimiz tek gözlükleri takarlar. Çünkü terzide seyrettikleri moda albümlerindeki resimler tek sözlüklüdür.\nNeyse… Lâfı uzatmayalım. Ben de taklitçinin birisiyim. Her modayı yaparım. Altı yedi sene evvel, gördüm ki herkes bıyıklarını Amerikanvari kesiyor, benim de hemen kestirdiğimi tabiî tahmin edersiniz. Ah, evet ben de kestirdim; hakikaten, Darwin'in istediği gibi, ecdadıma benzedim.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.3305823068189231,
+     "Servet-i Fünun": 0.35671364650907617,
+     "Tanzimat": 0.3127040466720008
+    },
+    "gerekceler": [
+     {
+      "id": "p_noktali_virgul",
+      "deger": 2.380952380952381,
+      "ortalama": 0.8820779862191637
+     },
+     {
+      "id": "fw_ki",
+      "deger": 2.380952380952381,
+      "ortalama": 0.5512737240551565
+     },
+     {
+      "id": "p_virgul",
+      "deger": 10.714285714285714,
+      "ortalama": 7.415767177083515
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0002",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Fakat ilk zamanlar o kadar utandım ki, size tarif edemem. Hele ilk gün bir arkadaşa rastgelmeyeyim diye arka sokaklardan eve geldim. Kapıyı açan evlâtlık beni bu halde görünce dehşetli bir nâra attı. Kurt görmüş bir kısrak heyecanıyla, haykıra haykıra kaçtı. Ben kapıyı iterek yukarı çıktım. Hınzır, kız, kim bilir anneme neler söylemiş. Odama annem geldi. Ben, dişlerim ağrıyormuş gibi ağzımı tutuyor, bıyıklarımı göstermiyordum.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6733227060493047,
+     "Servet-i Fünun": 0.22025158956676352,
+     "Tanzimat": 0.10642570438393188
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 4.761904761904762,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "fw_idi",
+      "deger": 0.0,
+      "ortalama": 0.8008086979279765
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0003",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "— Ah hain, alçak! Artık benim evlâdım değilsin! dedi.\nHıçkıra hıçkıra ağlıyordu. Zavallı kansız elleri titriyor, yüreğinin şiddetli çarpmasından derin derin geğirmeler göğsünü, başım sarsıyordu.\n— Niçin anneciğim? dedim.\n— Niçin mi? diye inledi, hani bıyıkların?\n— Bıyıklarımı kesmekle niçin alçak, niçin hain olayım? Annem daha beter ağlamağa, daha beter geğirmeğe başladı:\n— Beni anlamaz mı sanıyorsun? dedi. Bıyıklarını farmasonlar keserlermiş. Demek sen de farmasonmuşsun! Verdiğim süt sana haram olsun! Ah, demek sen de farmasonmuşsun da bizim haberimiz yokmuş!..",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.8251344427251194,
+     "Servet-i Fünun": 0.0630357741484173,
+     "Tanzimat": 0.11182978312646336
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 2.7027027027027026,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "fw_de_da",
+      "deger": 4.054054054054054,
+      "ortalama": 1.2982662744023388
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 4.625,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0004",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Ben her ne kadar bu rezaleti sırf taklitçilik yüzünden, hem âdeta haberim olmadan yaptığımı anlatmağa kalktımsa da hiç para etmedi. Annem daha beter ağladı. Lâflarıma inanmıyordu. Dizlerim döverek:\n— Seni doğuracağıma keşke taşları doğuraydım!., diye çırpmıyordu.\nTam bu esnada babam gelmez mi?.. Evlâtlık kız bıyıklarımın halini ona da yetiştirmiş. Aralık kalan kapıdan onu kalın bastonuyla beraber yukarı çıkmış görünce titredim. Korkmadım desem yalan söylemiş olurum. Mahvolduğumu anladım. Babam hızla içeri girdi. Ben hâlâ ellerimle bıyıklarımı kapalı tutuyordum. Bastonunu havada savurarak:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6150839280112933,
+     "Servet-i Fünun": 0.08167538727993957,
+     "Tanzimat": 0.3032406847087672
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 6.583333333333333,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "fw_idi",
+      "deger": 0.0,
+      "ortalama": 0.8008086979279765
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0005",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "— Aç bakayım ellerini!..\ndiye bağırdı. Artık iş çatallaşmıştı. Hemen bir yalan uydurdum:\n— Babacığım, bugün sigaramı yakarken kazara bıyığımın bir tarafını tutuşturdum… Onun için kestirdim. Ama bizim ihtiyarda hacı gözü yoktu:\n— Sen bana dolma yutturamazsın, dedi, demek ki sokakları dolduran züppelerin hepsinin bıyıkları kibritle mi yandı?\nSustum. Cevap vermedim.\nBabam açtı ağzını yumdu gözünü…\nBabamın hiddeti karşısında ne yapacağımı şaşırıyor, \"bıyıklarımı keseceğime keşke kafamı keseydim!\" diye içimi çekiyordum. Babam son sözünü söyledi: Beni reddetti, evden kovdu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.5163164648909261,
+     "Servet-i Fünun": 0.3296282719306018,
+     "Tanzimat": 0.15405526317847207
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ama",
+      "deger": 1.3333333333333333,
+      "ortalama": 0.08303173762387485
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 6.25,
+      "ortalama": 12.603254241113355
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0006",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "— Hemen çık! bir daha sakın buraya geleyim, deme… Çünkü artık bıyıkların çıksa bile namusun yerine gelmez…\nNe yapalım? Çarnaçar çıktım. Gidecek yerim yoktu. Aklıma Topkapı'da bir arkadaşım geldi. \"Bari gidip ona misafir olayım\" dedim.\nTramvay yoluna doğru yürüdüm. Köşe başında bizim sporcu arkadaşları gördüm. Bana gözleri ilişince:\n— Bonjur, bonjur! diye haykırıştılar, işte şimdi adama benzedin… Neydi o pala bıyıklar?.. Mezardan kalkmış bir yeniçeri ağası gibi!..",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.48763922106505914,
+     "Servet-i Fünun": 0.15307097695267213,
+     "Tanzimat": 0.35928980198226873
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 1.5384615384615385,
+      "ortalama": 12.183066551757662
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 4.642857142857143,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.6097211835643224
+     }
+    ]
+   }
+  },
+  {
+   "id": "os_kesik_biyik-0007",
+   "eser": "Kesik Bıyık",
+   "yazar": "Ömer Seyfettin",
+   "yil": "",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Kesik_Bıyık",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Millî Edebiyat",
+   "metin": "Ne cevap, ne selâm verdim. Yürüdüm. Annemin, babamın ayrı ayrı mânalar verdiği felâketimi bu beyler çok muvafık, çok hoş buluyorlardı.\nTopkapı tramvayına bindim. İçerisi tenha idi. Kabahatli gibi bir tarafa iliştim. Geldi, yanıma abani sarıklı, kır sakallı bir hoca efendi oturdu. Biletimi aldım. Arasıra dışarı bakıyordum. Gözüm hoca efendiye kaçtı. Dikkat ettim. Dik dik bana bakıyor… Yüreğim hop etti. \"Sakın bu da bıyıklarım için küfrüme hükmetmesin\" diyordum. Gittikçe yüreğimin çarpması ziyadeleşti. Kalkmak, dışarı çıkmak istedim. Hazırlanıyordum. Hoca efendi gülümsedi:\n— Eksik olmayınız oğlum! yar olunuz! dedi. Heyecanıma şimdi hayret de karışmıştı:\n— Niçin efendim? diye sordum.\n— Sizin gibi şık gençleri sünnetli görmek, bizim için ne büyük bir iftihardır, dedi.\nHoca güldü:\n— İşte bıyıklarınızı kestirmişsiniz ya oğlum, dedi, bu sünnet-i şerif değil midir?\n",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Ömer Seyfettin imzalı hiçbir metni eğitimde görmedi (yazar derlemde yok)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6912084158028886,
+     "Servet-i Fünun": 0.14499087351930692,
+     "Tanzimat": 0.16380071067780447
+    },
+    "gerekceler": [
+     {
+      "id": "fw_cok",
+      "deger": 1.6666666666666667,
+      "ortalama": 0.14106809020473277
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 5.0,
+      "ortalama": 12.603254241113355
+     },
+     {
+      "id": "fw_o",
+      "deger": 0.0,
+      "ortalama": 0.9039674020116528
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0002",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Aralarında mesafe biraz uzanır uzanmaz, bu üç kadının kayıtsız vakarına birden halel geldi, en evvel valide — kırk beş senenin henüz izalesine muvaffak olmadığı bir şebâb vehmiyle mesirelerde etrafa dağılan tebessümleri kendi lehine isnat etmek itiyadını takip ederek — dedi ki:\n— Bu Adnan Bey de!… Artık âdet oldu, mutlaka her çıkışta tesadüf edeceğiz; bugün Kalender'de yoktu, değil mi Bihter?…\nValidesinin şikâyet şekli altında gizli bir memnuniyeti kâfi derecede saklayamayan sözlerini Bihter cevapsız bıraktı. Peyker validesine doğrudan doğruya cevap vermeyerek:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Tanzimat",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.02268909530673828,
+     "Servet-i Fünun": 0.406505145119703,
+     "Tanzimat": 0.5708057595735588
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 23.376623376623378,
+      "ortalama": 11.469670340494396
+     },
+     {
+      "id": "p_virgul",
+      "deger": 5.194805194805195,
+      "ortalama": 7.434247237861316
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 19.25,
+      "ortalama": 11.953381800937047
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0012",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Melih Bey takımında garip bir isticnas hassası vardır: hangi aile ile nisbet peyda eylerse o aile için Melih Bey takımından olmak muhakkaktır. Melih Bey takımından bir kız — galiba bu ailenin temayüz eshabının vikayesi, kadınlara müvekkel olduğundan kaderin hususî bir müsaadesiyle takımdan hemen bütün kız evlâd çıkmıştır. — bir diğer aileye intisap etmekle manevî hüviyetinin bu yeni ailenin hamiresinde mas olmamasını o isticnas hassası emniyet altına alır. Hattâ bu camekânın en -güzide çiçeklerini Firdevs Hanım — aile tarihi içinde bir hârika nev'inden — henüz on sekiz yaşında iken Rumeli sahilinin mini mini zarif bir yalısına — bugün Kalender seyranından sonra beyaz sandalın rıhtımına yanaşmak üzere olduğu açık sarı boyalı yalıya — gelin gider gitmez izdivaç hediyesi olarak oraya derhal aile unvanını götürmüş oldu; o günden başlayarak kocasının ismi silindi ve yerine:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Tanzimat",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.0027243746252738417,
+     "Servet-i Fünun": 0.033749580783923996,
+     "Tanzimat": 0.9635260445908023
+    },
+    "gerekceler": [
+     {
+      "id": "p_virgul",
+      "deger": 0.8,
+      "ortalama": 7.434247237861316
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 31.25,
+      "ortalama": 11.953381800937047
+     },
+     {
+      "id": "fw_iken",
+      "deger": 0.8,
+      "ortalama": 0.0363326222198089
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0015",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Göksu'da bundan evvel Firdevs Hanım'ın izdivacı rivayeti — ucunda ağır bir kurşun parçası sallanan olta iğnesi gibi — düştüğü noktanın etrafında gittikçe genişleye genişleye açılan dâireler tersim etmiş idi; herkes bu dâirelerin haricinde kalmak, yalnız ufak mühteriz bir temasla iğnenin ucundan biraz yem koparmış olduktan sonra kaçmak isterdi, bir safderunun avlanmasını bekleyerek yalnız temaşa halinde kalmak tercih olunurdu.\nSafderunun kim olduğu taayyün ettikten sonra merak zail olmuş, hattâ bu biçare kurbanın mevcudiyeti bile unutulmuş idi; artık ortada iğnesinin ucu kırılmış bir sayyad, avlamaktan ziyade avlanmağa müntazır ve müheyya bir Firdevs Hanım kalmış idi.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Tanzimat",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.0034634971023469905,
+     "Servet-i Fünun": 0.10475228833973782,
+     "Tanzimat": 0.8917842145579151
+    },
+    "gerekceler": [
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 45.5,
+      "ortalama": 11.953381800937047
+     },
+     {
+      "id": "fw_idi",
+      "deger": 3.2967032967032965,
+      "ortalama": 0.7774198642429261
+     },
+     {
+      "id": "p_virgul",
+      "deger": 4.395604395604396,
+      "ortalama": 7.434247237861316
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0018",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "— Evet, dedi… Bir demet, içinde de bir mektup! İstersen okuyabilirsin. Daha yırtmadım. Fakat sonra? Ne olacak sanki? Halkı çiçek atmaktan, mektup yazmaktan men edecek ben değilim. Bence yapılacak bir şey varsa cevap vermemektir.\nSonra kocasına eğilmiş ve parmağını sallayarak işaret etmiş idi:\n— Hem baksanız a, size tavsiye ederim bana kıskançlık meseleleri icat etmeyiniz, belki beni cevap yazmağa mecbur edersiniz…\nİki sene sonra Peyker, üç sene fasıla ile Bihter doğuyordu. Firdevs Hanım için bu iki vaka iki mühim musibet darbesi hükmünde idi. Kendisini böyle biri biri üstüne valide eden bu adamla artık her gün cenkleşiyor; ona, çocuklarına, kendisini gençliğinden ayırmak isteyen bu şeylere her şeyi cidal vesilesi ittihaz eder bir düşman kesiliyordu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Tanzimat",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.2364433436112909,
+     "Servet-i Fünun": 0.3143811812823118,
+     "Tanzimat": 0.4491754751063973
+    },
+    "gerekceler": [
+     {
+      "id": "fw_idi",
+      "deger": 1.8018018018018018,
+      "ortalama": 0.7774198642429261
+     },
+     {
+      "id": "ek_mekte",
+      "deger": 1.8018018018018018,
+      "ortalama": 0.46474750782479524
+     },
+     {
+      "id": "koken_ar_fa",
+      "deger": 13.513513513513514,
+      "ortalama": 11.469670340494396
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0019",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "\"Ömrüm sana çocuk yetiştirmekle mi geçecek?\" cümlesi en beklenmeyen zamanlarda kocasının yüzüne vurulacak bir kamçı idi. O, bu kamçı darbelerine yüzünü uzatır, gülerek bu müthiş kavgaların neticesini beklerdi. Karşısında bu erkeği o kadar zelil, o kadar miskin görmekten husumetine bir de teneffür rengi karışırdı. Bu, ikisinin arasında senelerce süren bir cehennem hayatı oldu…\nBir gün Firdevs Hanım İstanbul'dan eve avdet ederek odasına çıkınca birden garip bir manzara karşısında dondu: Çekmesinin gözleri kırılarak açılmış, öteye beriye çamaşırları, kordelaları, mendilleri dağıtılarak atılmış idi. Birden bunların arasında buruşturulmuş, yırtılmış, etrafa serpilmiş kâğıt parçaları gördü ve hepsini anladı.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.4713082767114904,
+     "Servet-i Fünun": 0.2403367036876191,
+     "Tanzimat": 0.28835501960089055
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.3056044265294109
+     },
+     {
+      "id": "fw_ki",
+      "deger": 0.0,
+      "ortalama": 0.5539983932666062
+     },
+     {
+      "id": "koken_ar_fa",
+      "deger": 9.574468085106384,
+      "ortalama": 11.469670340494396
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0021",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Bir hafta sonra dul kalıyordu. Dul kaldıktan sonra birden kocası hakkında bir merhamet, hattâ bir muhabbet duydu, onun ölümüne bir parça da kendisini müsebbip addediyordu. Fakat bu, bir ay sonra mesirelerde tekrar görünmeden onu menedemedi. Bu defa onun hülyasında on sene evvelki emel gayesi tekrar can bularak parlamağa başlamış idi: Bir kese bulmak, fakat öyle bir kese ki içinden avuç avuç, saymaksızın, alabilmek mümkün olsun.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.1878070128036476,
+     "Servet-i Fünun": 0.7260969099841215,
+     "Tanzimat": 0.08609607721223095
+    },
+    "gerekceler": [
+     {
+      "id": "fw_fakat",
+      "deger": 3.076923076923077,
+      "ortalama": 0.32965638303694755
+     },
+     {
+      "id": "fw_ki",
+      "deger": 1.5384615384615385,
+      "ortalama": 0.5539983932666062
+     },
+     {
+      "id": "fw_bir",
+      "deger": 10.76923076923077,
+      "ortalama": 3.5043604908826116
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0041",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Nihat Bey devam ederken Bihter'in tebessümüne bir endişe mânası ka'im oluyor ve Peyker kızarıyordu. Hikâye bitince Peyker birden itiraz etti:\n— Lâkin çocuklar! Bihter bu yaşta üvey analık mı edecek?\nBihter bu tesahubun altında gizlenen haset hissini bekliyor, muşçasına gözlerini indirerek sükût etti.\nNihat Bey cevap verdi:\n— Oh, çocuklar!…\nAdnan Bey onların da lâkırdısını etti. Küçük, oğlan, bu seneden itibaren mektebte kalacak. Kız, şimdi on ikisini geçiyor, bir kaç sene sonra o da elbette evlenmiş olacak. O halde?…",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Tanzimat",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.24440259282154606,
+     "Servet-i Fünun": 0.0310155240937821,
+     "Tanzimat": 0.7245818830846718
+    },
+    "gerekceler": [
+     {
+      "id": "fw_lakin",
+      "deger": 1.2987012987012987,
+      "ortalama": 0.04772470631388169
+     },
+     {
+      "id": "p_noktali_virgul",
+      "deger": 0.0,
+      "ortalama": 0.761219397320745
+     },
+     {
+      "id": "uzun_kelime",
+      "deger": 3.896103896103896,
+      "ortalama": 10.195544941455832
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0045",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "— Adnan! Adnan Bey!… diyordu.\nBu isim gözlerinin önüne şık, zarif, en güzide bir âleme mensup, bir çok ikbal ihtimallerine namzed, uzaktan kır mı, kumral mı fark olunamayan sakalları çenesinden hafif hatla ayrılarak iki tarafına taranmış, daima güzel giyinen, daima güzel yaşayan, ince eldivenlere mahbus parmakları altın telli gözlüğünü seri bir hareketle beyaz zarif keten bir mendilin ucuyla sildikten sonra her tesadüfte kendisine bir rica nazarıyla bakan, güzel, o kadar meharetle saklanan elli yaşına rağmen hâlâ güzel bir koca koyuyordu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Tanzimat",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.270303720533762,
+     "Servet-i Fünun": 0.049636354823337975,
+     "Tanzimat": 0.6800599246429
+    },
+    "gerekceler": [
+     {
+      "id": "koken_ar_fa",
+      "deger": 20.253164556962027,
+      "ortalama": 11.469670340494396
+     },
+     {
+      "id": "cumle_uzunlugu",
+      "deger": 19.75,
+      "ortalama": 11.953381800937047
+     },
+     {
+      "id": "p_noktali_virgul",
+      "deger": 0.0,
+      "ortalama": 0.761219397320745
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0055",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Artık bahçeyi değil, gözlerinin önünde küme küme yığılmış kumaşları, bunların üzerine dökülen mücevherleri görüyordu. Burada bir kavsi kuzah parçalanmış, ondan yeşil, mai, sarı ve al ipek tufanları serpilmiş idi ve bu renk fevvaresinin üstüne zümrütlerden, yakutlardan, elmaslardan, firuzelerden mürekkep güneş parçaları dökülüyor gibiydi.\nİşte, işte, bütün o çılgıncasına sevilip de alınamamış şeyler, işte onlar ihtiyarının kabzası önünde en küçük bir emeline münkad ve amade bekliyor, mülevven gözleriyle onu çağırıyordu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6578245649676032,
+     "Servet-i Fünun": 0.3211047829292799,
+     "Tanzimat": 0.02107065210311679
+    },
+    "gerekceler": [
+     {
+      "id": "p_virgul",
+      "deger": 17.391304347826086,
+      "ortalama": 7.434247237861316
+     },
+     {
+      "id": "fw_ve",
+      "deger": 4.3478260869565215,
+      "ortalama": 1.4694259354875319
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.3056044265294109
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0066",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Ötede kandilin titrek ziyası odanın mahrem gölgeleriyle boğuşuyor gibiydi; masanın üzerinde şişelerin irileşen, nisbet haricinde şişen gölgeleri odanın döşemesine dökülüyordu. Şimdi Bihter yatağının içinde, hakikatle hülyanın arasına cibinliğinin tül duvarını çekerek yatıyor, odanın sükûnunda bir uyku nefesi uçmağa başlıyordu. Yalnız — ufuklardan bir parça güneş istemek için yuvasının kenarında bekleyen beyaz bir güvercin yavrusu gibi- yataktan, cibinliğin arasından küçük, tombul bir ayak sarkıyor, asabı bir hırçınlıkla sallanarak şuh, çapkın bir davet mânasıyla güya bu emel yatağına takım takım hülyalar çağırıyor; \"Evet! diyordu. Buraya geliniz mutantan yalılar, beyaz kikler, maun sandallar, arabalar, kumaşlar, mücevherler, bütün o güzel şeyler, bütün o müzehhep emeller… Siz, hepiniz, buraya geliniz…\"",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.29972843325619614,
+     "Servet-i Fünun": 0.6766383361556367,
+     "Tanzimat": 0.02363323058816724
+    },
+    "gerekceler": [
+     {
+      "id": "p_virgul",
+      "deger": 15.384615384615385,
+      "ortalama": 7.434247237861316
+     },
+     {
+      "id": "p_noktali_virgul",
+      "deger": 1.9230769230769231,
+      "ortalama": 0.761219397320745
+     },
+     {
+      "id": "fw_icin",
+      "deger": 0.9615384615384616,
+      "ortalama": 0.400775310291953
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0069",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Evet, böyle daha ne kadar devam edebilirdi? îşte dört seneden beri hayatını çocuklarına hasretmiş, evin içinde bir annenin kaybolduğundan onların mini mini ruhunu mümkün mertebe gafil tutabilmek için çocuklarına valide olmuştu, fakat şimdi artık bu fedakârlıkta devama mâkul bir sebep görmüyordu. Bülent zaten mektebe gidecekti, Nihal bir kaç sene sonra gelin olacaktı. Çocuklarının rabıtaları kendisinden yavaş yavaş çözülecek, nihayet bütün çocuklarla babaların arasında açılan uçurumlar onların arasında da — hattâ şimdiki rabıtaların samimiyetine nisbetle daha büyük bir boşluk bırakarak — açılacaktı. O zaman bu boşluğun yanında yalnız, ara sıra yalnızlığına tesliyet bahşetmek için uğraşan çocuklarının birkaç tebessüm sadakasıyla metruk kalb ısınamayarak, o yalnızlığın bütün kar parçaları hayatının semereden mahrum kalmış fedakârlıklarını kalın bir kefenle örterek, evet, yapyalnız kalacaktı.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.092690886633614,
+     "Servet-i Fünun": 0.846623582782592,
+     "Tanzimat": 0.06068553058379413
+    },
+    "gerekceler": [
+     {
+      "id": "fw_artik",
+      "deger": 0.8620689655172413,
+      "ortalama": 0.13786125901369584
+     },
+     {
+      "id": "fw_icin",
+      "deger": 1.7241379310344827,
+      "ortalama": 0.400775310291953
+     },
+     {
+      "id": "fw_daha",
+      "deger": 1.7241379310344827,
+      "ortalama": 0.3515413402451952
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0073",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "— Çocuklar gelmediler mi?\nGelmediklerini anladıktan sonra bir inşirah duydu; şimdi onları hem görmek istiyor, hem görmek zamanını tehire çalışıyordu. Bugün yalnız kalmak için çocukları mürebbiyeleriyle beraber Bebek bahçesine göndermişti.\nSoyunup ev içinde giydiği ince şayaktan pantalonunu, beyaz saten gömleğini taktıktan sonra siyah alpağa ceketini aradı; asabi ellerle aynalı dolabın kapağını çekti, odanın köşesinde duran elbise askısına baktı, ceketini bulamıyordu. Eliyle zile bastı, Nesrin'e çıkıştı: \"Her şey karma karışık, hiç bir işime bakılmıyor, işte bir saattir siyah ceketimi arıyorum…\" diyordu.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.45168147394597624,
+     "Servet-i Fünun": 0.46846013661729163,
+     "Tanzimat": 0.0798583894367323
+    },
+    "gerekceler": [
+     {
+      "id": "p_noktali_virgul",
+      "deger": 2.5316455696202533,
+      "ortalama": 0.761219397320745
+     },
+     {
+      "id": "fw_icin",
+      "deger": 1.2658227848101267,
+      "ortalama": 0.400775310291953
+     },
+     {
+      "id": "fw_hic",
+      "deger": 1.2658227848101267,
+      "ortalama": 0.20412537149893575
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0078",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "O, çocuğu teskin etmiş, yatağına zorla yatırarak örtüsünü üstüne çekmiş, fakat yanından ayçılamayarak saatlerle, sakit, uyumasını beklemişti. Çocuk o gece bütün içini çekerek nefes almıştı.\nGeceleri onu bir müddet yanından ayıramaz, beraber yatardı. Şimdi bile Nihal'le Bülent aralık kapısı daima açık duran yanında bir odada yatarlardı; daha ötede mürebbiyelerinin — ihtiyar Mile de Courton'un — odası vardı. Yalnızlık bu baba ile kızı o kadar sıkı rabıtalarla bağlamıştı ki, ancak biribirinin havası muhitinde yaşamaktan haz alabiliyorlardı; mürebbiye Nihal'den ziyade Bülent'in bir refikasıydı. Gece Nihal Bülent'in uykusunu bekler, kadınla beraber çıktıktan sonra babasiyle yalnız kalmakta garip bir lezzet bulur güya hayatının bir türlü dolmayan boşluğu içinde babasiyle böyle başbaşa kalış kalbinin bütün ıssız köşelerini saadetle dolduracak bir samimiyet kesbederdi.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.4585625762526342,
+     "Servet-i Fünun": 0.31428379939114015,
+     "Tanzimat": 0.22715362435622558
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ancak",
+      "deger": 0.8695652173913043,
+      "ortalama": 0.03440918439398658
+     },
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.3056044265294109
+     },
+     {
+      "id": "fw_idi",
+      "deger": 0.0,
+      "ortalama": 0.7774198642429261
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0087",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "— Nihal! Beni seviyorsun, değil mi? Çok pek çok seviyorsun değil mi?…\nÇocuklara mahsus bir hilekârlıkla bu sualin künhünü anlamadan evvel cevap vermek istemedi.\nBabası devam etti:\n— Nihal, senin için bir şey düşünüyorum…\nBu yalanı söylerken kalbini bir pençe sıkıyordu:\n— Fakat bana vâd et, bakayım, yemin et ki itiraz etmeyeceksin, kabul edeceksin, beni sevdiğin için, evet, beni sevdiğin için…\nİkmal edemiyordu, kendi sesinde öyle bir şey fark etmişti ki soğuk bir râşe ile vücudunu titretiyordu. Cinayetini itirafa kuvvet bulamayan bir müttehün cebanetiyle bu çocuğun karşısında susdu Nihal yavaşça elini çekmişti, babasından bir hatve uzaklaştı; sukit, sapsarı, dudaklarında bir sualin ihtiraz nefesi titreyerek babasına bakdı. Bu suali irad etmedi. Niçin? Bilinemez. Hiç bir şey farketmeyerek, babasının sözlerinde hiç bir fikir keşfetmeğe çahşmayarak birden his etmişti ki şu dakikada dünyada her şeyden ziyade sevdiği bu adam, bu baba, birinci defa olarak, her vakitkine benzer bir hiç için ufak bir yalanla değil, hayatını hemen orada kırıvereoek müthiş bir yalanla kendisini aldatmak istiyor.",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.09757005878655127,
+     "Servet-i Fünun": 0.8700573071637865,
+     "Tanzimat": 0.032372634049662286
+    },
+    "gerekceler": [
+     {
+      "id": "fw_ki",
+      "deger": 1.8987341772151898,
+      "ortalama": 0.5539983932666062
+     },
+     {
+      "id": "fw_icin",
+      "deger": 2.5316455696202533,
+      "ortalama": 0.400775310291953
+     },
+     {
+      "id": "fw_hic",
+      "deger": 1.8987341772151898,
+      "ortalama": 0.20412537149893575
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0088",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Şimdi oda karanlıktı, yekdiğerini bir gölge arasından görüyorlardı, beynilerinde bir gecenin sinirleri üşüten soğuk rüzgârı uçuyor gibiydi. Baba kız, bir kelime söylemeyerek, sinirlice bir ihtiraz hissiyle hareket etmeyerek, bakışıyorlardı. Başlandıktan sonra mutlak devam etmesi lâzım gelen bu muhavere birden bir sekte ile kopmuş, kesilmiş oldu; fakat bu sükûtten çıkmalıydı. Adnan Bey şimdi kendisini muaheze ediyordu; evet, hemen bugün, henüz bir şey yapılmadan, henüz bir cevap bile alınmadan, niçin söylemeğe lüzum görmüştü?",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.41608525796947166,
+     "Servet-i Fünun": 0.5570032114254756,
+     "Tanzimat": 0.02691153060505274
+    },
+    "gerekceler": [
+     {
+      "id": "p_noktali_virgul",
+      "deger": 2.816901408450704,
+      "ortalama": 0.761219397320745
+     },
+     {
+      "id": "p_virgul",
+      "deger": 14.084507042253522,
+      "ortalama": 7.434247237861316
+     },
+     {
+      "id": "fw_bir",
+      "deger": 9.859154929577464,
+      "ortalama": 3.5043604908826116
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0096",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Şimdi Beşir'le beraber Beyoğlu'nda böyle bir araba seyram yapıyorlar, koltukların önünde tevakkuf ederek mağazalara uğruyorlar, ufak tefek alıyorlardı:\n— Arabacı! diyordu; şimdi Bon marche'ye!… Ah! geldik mi? Evet, geldik! İşte camlığın içinde bir kılıç… Baksanıza, bu kılıç kaç lira. Beş lira mı?… Hayır, pahalı! Onbeş kuruş… Amma iyi sarınız. Hazır mı?… Ne kadar da uzun! Arabaya sığmayacak…\nKim bilir bu, hayalhanesinde o kadar büyüyen kılıç, ne kadar uzun bir şey oluyordu ki, Bülent güya elinde tuttuğu paketi koyacak bir yer bulamıyordu. Sonra nihayet arabanın bir köşesine sıkıştırarak bir itminan nefesiyle, arabacıya o tekrar emir veriyordu:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.4394151579286357,
+     "Servet-i Fünun": 0.45036366145792106,
+     "Tanzimat": 0.11022118061344335
+    },
+    "gerekceler": [
+     {
+      "id": "koken_diger",
+      "deger": 3.1914893617021276,
+      "ortalama": 1.24078563099309
+     },
+     {
+      "id": "fw_kadar",
+      "deger": 3.1914893617021276,
+      "ortalama": 0.6454513199475626
+     },
+     {
+      "id": "p_uc_nokta",
+      "deger": 6.382978723404255,
+      "ortalama": 0.8767880219535307
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0098",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "O vakit büyük bir ihtiyatla güya şekerlemecinin elinden sepeti alıyor. \"Burada dursun, dizlerimin üstünde!…\" diyor. Sonra arabacıya tekrar emir veriyordu:\n— Köprü! Köprüye! Artık alınacak bir şey kalmadı… Çabuk ol, vapura yetişemeyeceğiz, koş koş… Geç kalırsak bey babama ne deriz?…\nÖteden Şayeste Beşir'e yine bağırıyordu:\n— Şimdi konsola çarpacaksın. Sen de!… Çocuğun dediğine bakıyorsun.\nBülent artık Mile de Courton'un taklidini yapıyor, iki elleriyle başını tutarak ihtiyar kızın fransızcasiyle:",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.20769686027306708,
+     "Servet-i Fünun": 0.6402579400644749,
+     "Tanzimat": 0.15204519966245808
+    },
+    "gerekceler": [
+     {
+      "id": "fw_artik",
+      "deger": 3.0303030303030303,
+      "ortalama": 0.13786125901369584
+     },
+     {
+      "id": "p_iki_nokta",
+      "deger": 4.545454545454546,
+      "ortalama": 0.9535741627656737
+     },
+     {
+      "id": "p_uc_nokta",
+      "deger": 7.575757575757576,
+      "ortalama": 0.8767880219535307
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0102",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "\"Kızım! Bu akşam yine etlerini yemiyorsun?\"\nBu her sofrada tekerrür eden bir nakarattı. O, zorla et yerdi. Adnan Bey için bu bir daimî dertti. Boğularak cevap verdi: \"Yiyorum, babacığım!…\" Ağzında lokma büyüyor, mümkün değil yutmak için kuvvet bulamıyordu. Gözlerini kaldırdı, karşısındaki Mile de Courton'a baktı. İhtiyar kız dalgın ve güya bir facianın matemini tutuyor, zanrolunacak kadar gamla dolu bir nazarla ona bakıyordu. Birden, tâyin edilemez bir rikkat, babasıyla bu ihtiyar kızın iki taraftan merhamet nazarı, o kendisine ağlıyor gibi bakan nazarları arasında bulunmaktan mütevellit derin bir mazlûmiyet yesi duydu. Bu iki nazar ona babasiyle mürebbiyesinin mülakatı neticesi göründü, daha mahiyetini keşfedemediği musibetin orada beliğ bir senedini okumuş oldu, lokmasını hâlâ yutamiyordu, birden boğazına bir şey tıkandı, ve, oraya, sofranın üzerine kapanarak, zaptolunmaya vakit bulunamadan coşan gözyaşlariyle şedit hıçkırıklarla ağladı…",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6724770221180845,
+     "Servet-i Fünun": 0.23929131077099633,
+     "Tanzimat": 0.08823166711091919
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.3056044265294109
+     },
+     {
+      "id": "fw_idi",
+      "deger": 0.0,
+      "ortalama": 0.7774198642429261
+     },
+     {
+      "id": "p_virgul",
+      "deger": 11.627906976744185,
+      "ortalama": 7.434247237861316
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0106",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Bir tesadüf —İstanbul'da mürebbiyeler için ancak tesadüfe itimat olunabilir— Adnan Bey'e o bulunamayan şeyi buldurdu: Mlle de Courton.\nMlle de Courton'un İstanbul'da bir merakı vardı: Bir Türk evine girmek, bu Türk memleketinde bir Türk hayatıyla yaşamak… Adnan Bey'in yalısına girerken asıl hülya yuvasına giriyormuşçasına kalbi sevincinden helecan içinde kalmıştı. Girdikten sonra bu helecan hayrete münkalip oldu. O, mermer mefruş azim bir sofa; taştan sütunlar üzerine kondurulmuş bir kubbe; cabeca, sedef işlenmiş, şark halılarıyla döşenmiş sedirler; bunların üzerinde elleriyle çıplak ayakları kınalı, gözleri sürmeli, başları daima yaşmaklı, sabahtan akşama kadar zenciyelerin darbukalarıyla uyuyan yahut bir kenarda küçük gümüş mangaldan amber kokuları etrafa dağılırken elmastıraş nargilelerinin yakutlara zümrütlere müstağrak marpuçlarını ellerinden bırakmayan çifte çifte kadınlar tahayyül etmiş, bütün o Garp muharrirlerinin, ressamlarının Şarka dair hurafe ve efsanelerinden hatırasında kalan uzak yadigârlarla bir Türk evinin başka bir şey olabileceğine ihtimal vermemişti. Kendisini yalının şık küçük misafir odasında görünce istifsar eden gözlerle delilesine bakmıştı: \"Sahih! Beni bir Türk evine getirdiğinizden emin misiniz?\"",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Erken Cumhuriyet",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.6695954869530591,
+     "Servet-i Fünun": 0.19057713559384434,
+     "Tanzimat": 0.13982737745309645
+    },
+    "gerekceler": [
+     {
+      "id": "ek_izafet",
+      "deger": 0.0,
+      "ortalama": 1.3056044265294109
+     },
+     {
+      "id": "fw_ancak",
+      "deger": 0.6329113924050633,
+      "ortalama": 0.03440918439398658
+     },
+     {
+      "id": "fw_idi",
+      "deger": 0.0,
+      "ortalama": 0.7774198642429261
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask_i_memnu-0135",
+   "eser": "Aşk-ı Memnu",
+   "yazar": "Halit Ziya Uşaklıgil",
+   "yil": "1900",
+   "kaynak_url": "https://tr.wikisource.org/wiki/Aşk-ı_Memnu",
+   "lisans": "Kamu malı metin; Vikikaynak düzenlemesi CC BY-SA 4.0",
+   "dogru_donem": "Servet-i Fünun",
+   "metin": "Bu latifenin müthiş bir hakikat olduğunu anladıktan sonra ihtiyar kız duramadı, ayağa kalktı, \"Lakin Nihal, lakin Nihal! Bu onu öldürür, anlıyor musunuz?\" diyordu. Sonra Adnan Bey'in gözlerini indirerek cevap vermediğini görünce hissetmişti ki Nihal'in başı ağrısa çıldıran bu babada o ihtimalin feryadı bir makes bulamıyordu. Nihayet Adnan Bey cevap verdi:\n\"Hayır,\" dedi; \"yanılıyorsunuz. Nihal'i o kadar yakından tetkik etmemişsiniz, yalnız ittihazına lüzum görülecek bazı tedbirler var. Hatta size de müracaattan maksat bu…\"",
+   "model": {
+    "aciklama": "Bu tahmini yapan model Halit Ziya Uşaklıgil imzalı hiçbir metni eğitimde görmedi (yazarın derlemdeki metinleri çıkarılarak eğitildi)",
+    "donem": "Servet-i Fünun",
+    "olasiliklar": {
+     "Erken Cumhuriyet": 0.002369051908818534,
+     "Servet-i Fünun": 0.7586284051851985,
+     "Tanzimat": 0.2390025429059831
+    },
+    "gerekceler": [
+     {
+      "id": "fw_lakin",
+      "deger": 2.7777777777777777,
+      "ortalama": 0.04772470631388169
+     },
+     {
+      "id": "p_tirnak",
+      "deger": 8.333333333333334,
+      "ortalama": 2.0209965827309335
+     },
+     {
+      "id": "fw_ki",
+      "deger": 1.3888888888888888,
+      "ortalama": 0.5539983932666062
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -26,7 +26,7 @@ Cumhuriyet) açıklanabilir dil özellikleriyle tahmin eden model + bunu öğret
 | A — Derlem | ✅ Donduruldu: 22 metin dosyası, 14 eser, **2.755 pasaj, 11 yazar** (`reports/derlem_ozeti.csv`) |
 | B — Değerlendirme | ✅ Ana sonuç, ablation'lar, edisyon testleri, eski/yeni, duyarlılık, tahmin gerekçeleri, 4 şekil |
 | C — Model JSON + TS tahmini | ✅ `models/donem_lr_v1.json`, `web/src/lib/model.ts`; 200 pasajda Python = TS |
-| D — Web | 🟡 D-1 Laboratuvar ✅ (19 Ara: `lib/Laboratuvar.svelte`, `lib/lab.ts`, TS `normalizeText` + `shared/fixtures/normalize.json`; tarayıcıda denendi; uzun metin pasajlara bölünüp olasılıklar ortalanır, dönem cetveli tasarımı). Keşif: `reports/kesif.md` (SONRADAN EKLENDİ). **Sıradaki: D-2 Dedektif** |
+| D — Web | 🟡 D-1 Laboratuvar ✅ (19 Ara: `lib/Laboratuvar.svelte`, `lib/lab.ts`, TS `normalizeText` + `shared/fixtures/normalize.json`; tarayıcıda denendi; uzun metin pasajlara bölünüp olasılıklar ortalanır, dönem cetveli tasarımı). Keşif: `reports/kesif.md` (SONRADAN EKLENDİ). D-2 Dedektif ✅ (`lib/Dedektif.svelte`, `models/dedektif_v1.json` ← `python -m uslup.dedektif`; PLAN §7). **Sıradaki: 28 Ara ağsız build testi, ekran görüntüleri, rapor Bulgular** |
 | E — Başvuru raporu | 🟡 `reports/basvuru/rapor_taslak.md`: özet, yöntem, Tablo 1–2 hazır; bulgular ve öğrenci bölümleri yok |
 
 Yol haritasında Faz C'nin tarihi 22–23 Ara idi; **3 gün öndeyiz**. Laboratuvar 24–25, Dedektif 26–27 Ara planlı.
@@ -91,13 +91,13 @@ sonuca bakıp model değiştirme gerekçesi **değil** (kullanıcıya bu yüzden
 ## 5. Komutlar (`analysis/` içinde, PowerShell; `$py = ".\.venv\Scripts\python -I -X utf8"`)
 
 ```powershell
-.\.venv\Scripts\python -I -X utf8 -m pytest -q          # 168 test
+.\.venv\Scripts\python -I -X utf8 -m pytest -q          # 169 test
 .\.venv\Scripts\python -I -X utf8 -m uslup.corpus build
 .\.venv\Scripts\python -I -X utf8 -m uslup.features derlem   # özellik/sözlük değişince önce: features anlik
 .\.venv\Scripts\python -I -X utf8 -m uslup.evaluate     # ~40 sn → reports/degerlendirme.md + sekiller/
 .\.venv\Scripts\python -I -X utf8 -m uslup.export       # → models/donem_lr_v1.json + shared/fixtures/model_tahmin.json
 ```
-`web/` içinde: `npm test` (331) · `npm run build` (svelte-check + vite) · `npm run dev`.
+`web/` içinde: `npm test` (334) · `npm run build` (svelte-check + vite) · `npm run dev`.
 
 ## 6. Çalışma notları ve tuzaklar
 

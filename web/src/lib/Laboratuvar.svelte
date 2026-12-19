@@ -1,21 +1,21 @@
 <script lang="ts">
   import { analyze, MIN_WORDS } from './lab';
+  import Gerekceler from './Gerekceler.svelte';
+  import { renk } from './donemler';
   import { ORNEK } from './ornek';
 
   // Dönem cetveli: yaklaşık yıllar ders kitabı sınırlarıdır, yalnız görsel yerleşim için.
   const PERIODS = [
-    { ad: 'Tanzimat', bas: 1860, son: 1896, renk: 'var(--tanzimat)' },
-    { ad: 'Servet-i Fünun', bas: 1896, son: 1901, renk: 'var(--sf)' },
-    { ad: 'Erken Cumhuriyet', bas: 1923, son: 1940, renk: 'var(--ec)' },
-  ];
+    { ad: 'Tanzimat', bas: 1860, son: 1896 },
+    { ad: 'Servet-i Fünun', bas: 1896, son: 1901 },
+    { ad: 'Erken Cumhuriyet', bas: 1923, son: 1940 },
+  ].map((p) => ({ ...p, renk: renk(p.ad) }));
   const START = 1860, END = 1940;
   const x = (yil: number) => ((yil - START) / (END - START)) * 100;
-  const color = (ad: string) => PERIODS.find((p) => p.ad === ad)?.renk ?? 'var(--murekkep)';
 
   let text = $state('');
   const result = $derived(text.trim() ? analyze(text) : null);
 
-  const num = (v: number) => v.toLocaleString('tr-TR', { maximumFractionDigits: 1 });
   const pct = (p: number) => `%${Math.round(p * 100)}`;
 </script>
 
@@ -31,7 +31,7 @@
 </section>
 
 {#if result}
-  <section class="sonuc" aria-live="polite" style:--vurgu={color(result.period)}>
+  <section class="sonuc" aria-live="polite" style:--vurgu={renk(result.period)}>
     <p class="olcu">
       {result.wordCount} kelime, {result.passages} pasaj
       {#if result.passages > 1}<span>— pasajların olasılıkları ortalandı</span>{/if}
@@ -70,31 +70,14 @@
         <p>Pasaj pasaj tahmin</p>
         <ol class="serit">
           {#each result.passagePeriods as d, i (i)}
-            <li style:background={color(d)} title="{i + 1}. pasaj: {d}"><span class="gizli">{i + 1}. pasaj: {d}</span></li>
+            <li style:background={renk(d)} title="{i + 1}. pasaj: {d}"><span class="gizli">{i + 1}. pasaj: {d}</span></li>
           {/each}
         </ol>
       </div>
     {/if}
 
     <h3>Neden {result.period}? Tahmine en çok iten üç özellik</h3>
-    <ol class="gerekceler">
-      {#each result.reasons as r (r.id)}
-        {@const max = Math.max(r.value, r.mean) * 1.15 || 1}
-        <li>
-          <p class="ad">{r.ad}</p>
-          <div class="kiyas" aria-hidden="true">
-            <span class="cizgi"></span>
-            <span class="ortalama" style:left="{(r.mean / max) * 100}%"></span>
-            <span class="deger" style:left="{(r.value / max) * 100}%"></span>
-          </div>
-          <p class="sayilar">
-            Bu metinde <strong>{num(r.value)}</strong>, derlem ortalaması {num(r.mean)} ({r.birim});
-            {r.value >= r.mean ? 'ortalamanın üstünde' : 'ortalamanın altında'}.
-          </p>
-          <p class="aciklama">{r.ne_olcer} {r.edebi_karsilik}</p>
-        </li>
-      {/each}
-    </ol>
+    <Gerekceler reasons={result.reasons} />
     <p class="not">
       Model, yazarını hiç görmediği tek bir pasajda dönemi her zaman bilemez (makro-F1 0,61; şans 0,33). Aynı eserden
       beş pasaj birleşince 0,74'e, on pasajda 0,79'a çıkıyor. Tahmin bir ipucudur, kesin hüküm değil.
@@ -159,16 +142,6 @@
   .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
   h3 { font: 600 1.15rem/1.3 var(--arayuz); margin: 2.4rem 0 1rem; }
-  .gerekceler { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.6rem; }
-  .gerekceler li { border-left: 3px solid var(--vurgu); padding-left: 1rem; }
-  .gerekceler .ad { font: 700 1.15rem/1.3 var(--govde); margin: 0 0 0.5rem; }
-  .kiyas { position: relative; height: 1rem; max-width: 22rem; margin-bottom: 0.4rem; }
-  .cizgi { position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--cizgi); }
-  .ortalama, .deger { position: absolute; top: 0; height: 100%; transform: translateX(-50%); }
-  .ortalama { width: 2px; background: var(--soluk); }
-  .deger { width: 0.8rem; border-radius: 50%; height: 0.8rem; top: 0.1rem; background: var(--vurgu); }
-  .sayilar { font: 0.95rem/1.5 var(--arayuz); margin: 0; }
-  .aciklama { margin: 0.4rem 0 0; color: #3b4654; line-height: 1.65; max-width: 65ch; }
   .not { margin-top: 2.4rem; font: 0.88rem/1.55 var(--arayuz); color: var(--soluk); max-width: 65ch; }
 
   @media (prefers-reduced-motion: reduce) { .dolgu { transition: none; } }
