@@ -1,5 +1,5 @@
 {
- "sürüm": 6,
+ "sürüm": 7,
  "kaynak": "TDK Güncel Türkçe Sözlük, https://sozluk.gov.tr (madde 'lisan' alanı)",
  "erişim": "2026-12-17",
  "yöntem": "Adaylar: her eserin en sık kelimeleri, dönem etiketine bakılmadan (data/koken_adaylar.csv). TDK'da bulunamayan çekimli adaylar için isim çekim ekleri atılarak gövde arandı (data/koken_govdeler.csv). Boş lisan = türkçe; Arapça/Farsça ile başlayan = arapça/farsça; diğer diller = diğer; maddeler arası tutarsız köken = sözlüğe alınmadı.",

@@ -20,7 +20,7 @@ yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; 
 | 1 — Derlem altyapısı | ✅ Vikikaynak, PDF, taranmış PDF (OCR), Word çevrimyazısı kaynakları; kamu malı kuralı, sadeleştirme filtresi, yinelenen pasaj ayıklama, eser bazlı düzeltme listesi. Yayınevi metinleri `data/yerel/` (git dışı) |
 | 2 — Özellikler | ✅ 55 özellik, yazılı spesifikasyon (`shared/spec/`), TDK kökenli köken sözlüğü (sürüm 6, 777 girdi), Python + TypeScript eşdeğer (fixture'lar + anlık görüntü testi) |
 | 3 — Değerlendirme | 🟡 Çalışıyor (17 Ara: 29 sn, tek komut): ana sonuç, şans düzeyi, noktalama/izafet/baskıya-duyarlı ablation'lar, edisyon tahmini, iki baskı karşılaştırması (Eylül Can↔TDK, Araba Sevdası Can↔Özgür). 19 Ara: eski/yeni iki sınıf, duyarlılık, tahmin gerekçeleri ve 4 şekil eklendi (`reports/sekiller/`) → Faz B tamam |
-| 4 — Dışa aktarma | 🟡 Özellik çıkarımının TS'si hazır; model JSON'u ve TS tahmini yok |
+| 4 — Dışa aktarma | ✅ (19 Ara) `models/donem_lr_v1.json` + `web/src/lib/model.ts`; 200 pasajda Python = TS (olasılık 1e-9, gerekçe birebir) |
 | 5 — Web | ⬜ Yalnız iskelet |
 | — Başvuru raporu | 🟡 Taslak `reports/basvuru/rapor_taslak.md`: özet, yöntem, Tablo 1–2 hazır; öğrenci bölümleri ve bulgular yok |
 
@@ -85,7 +85,7 @@ gider. Aşağıdaki fazların ayrıntısı ve "Bitti" ölçütleri geçerli; bu 
 |---|---|---|---|
 | 19–20 Ara | ✅ (19 Ara) Faz A kapanışı: son `corpus build` + `evaluate`, `git tag derlem-v1` | Elinde metin varsa 20 Ara akşamına kadar gönder; yoksa dondur | Etiketli dondurma commit'i |
 | 20–21 Ara | ✅ (19 Ara) Faz B: eski/yeni iki sınıf · duyarlılık (YZ çevrimyazısız, tavan 30 / sınırsız) · tahmin açıklaması · 4 grafik (`reports/sekiller/`) | Danışman görüşmesi (S2): "Claude seçti" etiketleri (Tevfik Fikret dahil), "Es'ad Necîb" imzası, YZ çevrimyazısı yöntemi | `evaluate` tüm tablo ve grafikleri üretir |
-| 22–23 Ara | Faz C: `models/donem_lr_v1.json` + TS tahmini, 200 pasajda Python = TS (1e-9) | Rapor: amaç, giriş, iş-zaman çizelgesi, kaynakça ilk sürüm | `pytest` + `vitest` yeşil |
+| 22–23 Ara | ✅ (19 Ara) Faz C: `models/donem_lr_v1.json` + TS tahmini, 200 pasajda Python = TS (1e-9) | Rapor: amaç, giriş, iş-zaman çizelgesi, kaynakça ilk sürüm | `pytest` + `vitest` yeşil |
 | 24–25 Ara | Faz D-1: **Laboratuvar** (metin yapıştır → özellikler, tahmin, 3 gerekçe) | Giriş bölümünü bitir | Laboratuvar tarayıcıda çalışıyor |
 | 26–27 Ara | Faz D-2: **Dedektif** (görülmemiş pasaj → öğrenci tahmini → model + ipucu) | Uygulamayı dene, geri bildirim | İki mod uçtan uca çalışıyor |
 | 28 Ara | Ağsız build testi, ekran görüntüleri; rapor Bulgular taslağı (Tablo 4–6, Şekil 1–4) | Bulguları oku, soruları yaz | `npm run build` ağ kapalı çalışıyor |
@@ -255,3 +255,4 @@ raporda açıkça yazılır. Koşullar:
 | 17 Ara | Opus çevrimyazıları (Fikret 3 hikâye, Sezai 2 metin, Salon 2.–3. tefrika) §4 kontrolünden geçti: Fikret 564 kelimede 5 hata %0,89, Sezai 628/5 %0,80, Salon 662/3 %0,45 (tohum 20261217); 13 düzeltme `duzeltmeler.csv`'de. 11 metin dosyası derleme girdi → 22 dosya, 2.755 pasaj, 11 yazar. Kod: `elle` kaynakları dergi sayfa işaretli düz metin (`plain_to_text`); `elle` + "YZ çevrimyazısı" edisyonu YZ grubuna. Köken sözlüğü yeniden kuruldu (1.042 girdi); TDK gövde tahmini turu 3 sa 19 dk sonra kullanıcı kararıyla yarıda kesildi, eksik kalan gövdeler "TDK'da yok" sayıldı. Sonuç LR 0,606 [0,516–0,678], 9/11; ağaç 0,553 → 0,775 (ana model değişmez). Fikret'in 2 hikâyesindeki "Es'ad Necîb" imzası danışmanla doğrulanacak |
 | 19 Ara | Hızlandırılmış yol haritası (§3 başı): iki paralel hat, gün gün iş ve ölçüt, kesme sırası. Millî Edebiyat ana modelden çıkarıldı (S3); kalan Servet-i Fünun çevrimyazıları Faz F'ye. 4 Ocak yükleme öğleden önce |
 | 19 Ara | Derlem donduruldu (`derlem-v1`). Faz B tamamlandı (analizler 9 Ara'da sabitlenmişti, sonuçlara bakılmadan): `sensitivity.py` (eski/yeni, YZ'siz, tavan 30/sınırsız; yalnız ana LR), `top_contributions` (her LR tahmini için en etkili 3 özellik, `gerekce` sütunu), `figures.py` (4 PNG). Ana sonuçlar değişmedi. YZ'siz analizde Servet-i Fünun tek yazara iniyor (bkz. §1) |
+| 19 Ara | Faz C tamam: `python -m uslup.export` son LR'yi (C=0,01, 565 pasaj, tam köken sözlüğüyle; değilse hata) `models/donem_lr_v1.json`'a yazar; fixture `shared/fixtures/model_tahmin.json` yalnız özellik değerleri içerir (metin yok, telif). Köken sözlüğü sürümü 6 → 7 (17 Ara'daki yeniden kurulumda artırılmamıştı; içerik değişmedi) |

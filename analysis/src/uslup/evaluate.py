@@ -279,8 +279,8 @@ def chance_macro_f1(y_true: pd.Series) -> float:
     return float(np.mean([2 * pc * (1 / k) / (pc + 1 / k) for pc in p]))
 
 
-def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
-    """Tüm (seçilmiş) veride eğitilmiş LR'nin standartlaştırılmış katsayıları — yalnız yorum için, skor değil."""
+def final_model(ds: Dataset, seed: int) -> tuple[GridSearchCV, pd.DataFrame, dict[str, str]]:
+    """Tüm (seçilmiş) veride eğitilmiş ana LR; döner: model, köken sütunları yeniden hesaplanmış veri, sözlük."""
     df = ds.df.copy()
     ids = list(feature_ids())
     lex = fold_lexicon(origin_lexicon(), lexicon_provenance(), set(df["eser_id"]))
@@ -288,6 +288,13 @@ def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", ConvergenceWarning)
         gs = feature_model(seed).fit(df[ids], df["dönem"], groups=df["yazar"])
+    return gs, df, lex
+
+
+def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
+    """Tüm (seçilmiş) veride eğitilmiş LR'nin standartlaştırılmış katsayıları — yalnız yorum için, skor değil."""
+    ids = list(feature_ids())
+    gs = final_model(ds, seed)[0]
     lr = gs.best_estimator_.named_steps["lr"]
     coef = pd.DataFrame(lr.coef_, index=lr.classes_, columns=ids).T
     coef["en_buyuk_mutlak"] = coef.abs().max(axis=1)

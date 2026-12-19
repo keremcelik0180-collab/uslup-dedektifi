@@ -56,7 +56,8 @@ Başvuru tarihi: **4 Ocak 2027**. Dil: kullanıcıyla ve belgelerde **Türkçe**
 - Derlem: `python -m uslup.corpus build` (Çalıkuşu için `--tarih 2027-01-01` yalnız geliştirmede)
 - Özellikler: `python -m uslup.features derlem` · anlık görüntü (özellik/sözlük değişince): `python -m uslup.features anlik`
 - Köken sözlüğü: `python -m uslup.lexicon adaylar | getir | kur` (getir ağ kullanır; TDK yavaş, arka planda çalıştır)
-- Değerlendirme: `python -m uslup.evaluate` → `reports/degerlendirme.md`
+- Değerlendirme: `python -m uslup.evaluate` → `reports/degerlendirme.md`, `reports/sekiller/`
+- Model dışa aktarma (web için): `python -m uslup.export` → `models/donem_lr_v1.json`, `shared/fixtures/model_tahmin.json`
 - Konsol cp1254: Python'u `-X utf8` ile çalıştır; git commit mesajını dosyadan ver (`git commit -F`).
 
 ## Yapı
