@@ -1,0 +1,49 @@
+{
+ "not": "analysis/src/uslup/normalize.py normalize_text çıktıları (web/src/lib/text.ts normalizeText aynısını vermeli).",
+ "vakalar": [
+  {
+   "girdi": "hâla",
+   "beklenen": "hâla"
+  },
+  {
+   "girdi": "“Gel” dedi, ‘İstanbul’a’ «git»",
+   "beklenen": "\"Gel\" dedi, 'İstanbul'a' \"git\""
+  },
+  {
+   "girdi": "a­b​c﻿d e f g\th",
+   "beklenen": "abcd e f g h"
+  },
+  {
+   "girdi": "Bir -- iki – üç ― dört",
+   "beklenen": "Bir — iki — üç — dört"
+  },
+  {
+   "girdi": "- Evet, dedi.\n-Gelmedi.\nvalide - kırk ziya-yı",
+   "beklenen": "— Evet, dedi. -Gelmedi. valide — kırk ziya-yı"
+  },
+  {
+   "girdi": "Bekle...... sonra… ve ..",
+   "beklenen": "Bekle… sonra… ve.."
+  },
+  {
+   "girdi": "satır\r\nbölündü\r\rparagraf",
+   "beklenen": "satır bölündü\n\nparagraf"
+  },
+  {
+   "girdi": "dedi ki : gel ; bak ! ne ?",
+   "beklenen": "dedi ki: gel; bak! ne?"
+  },
+  {
+   "girdi": "  boşluklar    çok  \n\n\n  ikinci   paragraf  \n   \nüçüncü",
+   "beklenen": "boşluklar çok\n\nikinci paragraf\n\nüçüncü"
+  },
+  {
+   "girdi": "",
+   "beklenen": ""
+  },
+  {
+   "girdi": "\n\n  \n",
+   "beklenen": ""
+  }
+ ]
+}

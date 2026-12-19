@@ -54,3 +54,14 @@ def test_idempotent():
 
 def test_strip_circumflex():
     assert strip_circumflex("Kâtip, dînî, Ûmit, Âşık") == "Katip, dini, Umit, Aşık"
+
+
+def test_shared_fixture_matches():
+    """shared/fixtures/normalize.json: TS normalizeText de aynı çıktıları vermeli (web/src/lib/lab.test.ts)."""
+    import json
+
+    from uslup.paths import REPO_ROOT
+
+    cases = json.loads((REPO_ROOT / "shared" / "fixtures" / "normalize.json").read_text(encoding="utf-8"))["vakalar"]
+    for c in cases:
+        assert normalize_text(c["girdi"]) == c["beklenen"]
