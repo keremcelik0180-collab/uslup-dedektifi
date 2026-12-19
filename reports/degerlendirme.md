@@ -84,6 +84,51 @@ Bölme: yazar dışarıda (leave-one-author-out), 11 katman. Yazar başına en �
 | fw_artik | -0.084 | 0.151 | -0.067 | 0.151 |
 | fw_o | -0.142 | 0.138 | 0.004 | 0.142 |
 
+## Tahmin gerekçeleri (Faz B-4)
+
+Her LR tahmininde katkısı en büyük 3 özellik (standartlaştırılmış değer × tahmin edilen dönemin katsayısı; katman modeliyle) `degerlendirme_tahminler.csv` `gerekce` sütununda. Tahmin edilen döneme göre en sık geçen 5 özellik:
+
+| tahmin | ozellik | pasaj |
+|---|---|---|
+| Erken Cumhuriyet | ek_izafet | 172 |
+| Erken Cumhuriyet | koken_ar_fa | 121 |
+| Erken Cumhuriyet | fw_idi | 74 |
+| Erken Cumhuriyet | cumle_uzunlugu | 58 |
+| Erken Cumhuriyet | p_virgul | 58 |
+| Servet-i Fünun | p_noktali_virgul | 97 |
+| Servet-i Fünun | ek_izafet | 58 |
+| Servet-i Fünun | fw_ki | 51 |
+| Servet-i Fünun | fw_artik | 37 |
+| Servet-i Fünun | p_virgul | 32 |
+| Tanzimat | p_virgul | 105 |
+| Tanzimat | p_noktali_virgul | 61 |
+| Tanzimat | fw_idi | 52 |
+| Tanzimat | fw_ise | 29 |
+| Tanzimat | ek_izafet | 28 |
+
+## İkinci soru ve duyarlılık (Faz B-2, B-3; ana LR)
+
+- `ana`: Ana değerlendirme (karşılaştırma için; yazar başına 60 pasaj)
+- `eski_yeni`: İki sınıf: Tanzimat + Servet-i Fünun = Eski, Erken Cumhuriyet = Yeni
+- `yz_cevrimyazisiz`: YZ çevrimyazısı eserler çıkarılmış
+- `tavan_30`: Yazar başına en çok 30 pasaj
+- `tavan_yok`: Yazar başına pasaj sınırı yok
+
+| analiz | sınıf | yazar | pasaj | makro_f1 | f1_alt_%95 | f1_ust_%95 | sans | yazar_oylama_dogru | dışlanan |
+|---|---|---|---|---|---|---|---|---|---|
+| ana | 3 | 11 | 565 | 0.606 | 0.516 | 0.678 | 0.333 | 9/11 | — |
+| eski_yeni | 2 | 11 | 565 | 0.729 | 0.624 | 0.826 | 0.483 | 9/11 | — |
+| yz_cevrimyazisiz | 2 | 6 | 313 | 0.782 | 0.653 | 0.914 | 0.497 | 6/6 | Servet-i Fünun: yalnız 1 yazar (en az 2 gerekli) |
+| tavan_30 | 3 | 11 | 310 | 0.620 | 0.505 | 0.724 | 0.332 | 10/11 | — |
+| tavan_yok | 3 | 11 | 2755 | 0.559 | 0.478 | 0.622 | 0.321 | 9/11 | — |
+
+## Şekiller
+
+- `reports/sekiller/sekil1_karisiklik.png`
+- `reports/sekiller/sekil2_yazar_dogrulugu.png`
+- `reports/sekiller/sekil3_katsayilar.png`
+- `reports/sekiller/sekil4_dagilim.png`
+
 ## Şişirme kontrolü — edisyon tahmini (Faz B-3)
 
 Aynı 55 özellikle, yazar dışarıda, pasajın **edisyon grubu** tahmin edildi (`uslup/edition.py`). `ham`: özellikler olduğu gibi (dönemle karışık). `donem_artigi`: her özellikten pasajın döneminin eğitim ortalaması çıkarıldı; burada şansın belirgin üstü = dönemden bağımsız edisyon izi = **uyarı**.

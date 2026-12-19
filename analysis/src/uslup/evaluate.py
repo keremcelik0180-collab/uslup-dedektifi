@@ -97,15 +97,20 @@ class Dataset:
     excluded: list[str]         # dışlanan dönemler ve nedeni
 
 
+def min_two_authors(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
+    """Yalnız ≥ 2 yazarlı dönemler (tek yazarlı dönemin yazarı dışarıda kalınca eğitimde o dönem olmaz)."""
+    n_auth = df.groupby("dönem")["yazar"].nunique()
+    excluded = [f"{d}: yalnız {n} yazar (en az 2 gerekli)" for d, n in n_auth.items() if n < 2]
+    return df[df["dönem"].isin(n_auth[n_auth >= 2].index)], excluded
+
+
 def load_dataset(data_dir: Path, cap: int, seed: int) -> Dataset:
     feats = pd.read_csv(data_dir / "yerel" / "ozellikler.csv", dtype={"pasaj_id": str})
     texts = pd.read_csv(data_dir / "yerel" / "corpus_tam.csv", dtype=str, usecols=["pasaj_id", "paragraf"])
     df = feats.merge(texts, on="pasaj_id", how="inner", validate="one_to_one")
     if len(df) != len(feats):
         raise ValueError("ozellikler.csv ile corpus_tam.csv eşleşmiyor: önce `features derlem` çalıştırın")
-    n_auth = df.groupby("dönem")["yazar"].nunique()
-    excluded = [f"{d}: yalnız {n} yazar (en az 2 gerekli)" for d, n in n_auth.items() if n < 2]
-    df = df[df["dönem"].isin(n_auth[n_auth >= 2].index)]
+    df, excluded = min_two_authors(df)
     rng = np.random.default_rng(seed)
     parts = []
     for _, g in df.groupby("yazar", sort=True):
@@ -147,6 +152,21 @@ MODELS = {
 }
 
 
+def top_contributions(model: GridSearchCV, x: pd.DataFrame, pred: np.ndarray, k: int = 3) -> list[str]:
+    """Faz B-4: her tahmin için katkısı en büyük k özellik (standartlaştırılmış değer × tahmin edilen sınıfın
+    katsayısı), ";" ile. Web'deki gerekçe cümlelerinin kaynağı."""
+    pipe = model.best_estimator_
+    z = pipe.named_steps["olcek"].transform(x)
+    lr = pipe.named_steps["lr"]
+    classes = list(lr.classes_)
+    if len(classes) == 2:  # ikili LR tek katsayı satırı tutar (ikinci sınıf yönünde)
+        coefs = np.array([lr.coef_[0] if p == classes[1] else -lr.coef_[0] for p in pred])
+    else:
+        coefs = lr.coef_[[classes.index(p) for p in pred]]
+    cols = np.asarray(x.columns)
+    return [";".join(cols[np.argsort(-c, kind="stable")[:k]]) for c in z * coefs]
+
+
 def run_folds(ds: Dataset, seed: int) -> pd.DataFrame:
     df = ds.df
     ids = list(feature_ids())
@@ -173,12 +193,13 @@ def run_folds(ds: Dataset, seed: int) -> pd.DataFrame:
         }
         for name, (model, cols) in fitted.items():
             p = model.predict(test[cols])
+            why = top_contributions(model, test[cols], p) if name == "lr" else [""] * len(p)
             preds.append(pd.DataFrame({
                 "pasaj_id": test["pasaj_id"].to_numpy(), "yazar": test["yazar"].to_numpy(),
                 "eser_id": test["eser_id"].to_numpy(), "gercek": test["dönem"].to_numpy(),
                 "model": name, "tahmin": p,
                 "secilen": json.dumps(getattr(model, "best_params_", {}), ensure_ascii=False),
-                "sozluk_boyutu": len(lex),
+                "sozluk_boyutu": len(lex), "gerekce": why,
             }))
     return pd.concat(preds, ignore_index=True)
 
@@ -274,7 +295,8 @@ def final_coefficients(ds: Dataset, seed: int) -> pd.DataFrame:
 
 
 def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: pd.DataFrame,
-                  args: argparse.Namespace, edition: dict | None = None, pairs: list[dict] | None = None) -> Path:
+                  args: argparse.Namespace, edition: dict | None = None, pairs: list[dict] | None = None,
+                  sens: pd.DataFrame | None = None, figures: list[Path] | None = None) -> Path:
     REPORTS.mkdir(exist_ok=True)
     labels = sorted(pred["gercek"].unique())
     pred.to_csv(REPORTS / "degerlendirme_tahminler.csv", index=False, encoding="utf-8", lineterminator="\n")
@@ -314,6 +336,15 @@ def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: 
         "## En etkili 12 özellik (tüm veride LR, standartlaştırılmış katsayı; yorum içindir, skor değildir)", "",
         md(coef.head(12).reset_index().rename(columns={"index": "özellik"})), "",
     ]
+    lines += _reason_section(lr, md)
+    if sens is not None:
+        sens.to_csv(REPORTS / "duyarlilik.csv", index=False, encoding="utf-8", lineterminator="\n",
+                    float_format="%.4f")
+        lines += ["## İkinci soru ve duyarlılık (Faz B-2, B-3; ana LR)", "",
+                  "\n".join(f"- `{r.analiz}`: {r.açıklama}" for r in sens.itertuples()), "",
+                  md(sens.drop(columns=["açıklama"])), ""]
+    if figures:
+        lines += ["## Şekiller", "", "\n".join(f"- `reports/{f.relative_to(REPORTS).as_posix()}`" for f in figures), ""]
     if edition is not None:
         lines += _edition_section(edition, md)
     for pr in pairs or []:
@@ -321,6 +352,17 @@ def write_reports(ds: Dataset, pred: pd.DataFrame, summary: pd.DataFrame, coef: 
     out = REPORTS / "degerlendirme.md"
     out.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return out
+
+
+def _reason_section(lr: pd.DataFrame, md) -> list[str]:
+    """Tahmin edilen döneme göre gerekçe listesinde (ilk 3) en sık geçen özellikler."""
+    ex = lr.assign(ozellik=lr["gerekce"].str.split(";")).explode("ozellik")
+    top = (ex.groupby("tahmin")["ozellik"].value_counts().groupby(level=0).head(5)
+           .rename("pasaj").reset_index())
+    return ["## Tahmin gerekçeleri (Faz B-4)", "",
+            "Her LR tahmininde katkısı en büyük 3 özellik (standartlaştırılmış değer × tahmin edilen dönemin "
+            "katsayısı; katman modeliyle) `degerlendirme_tahminler.csv` `gerekce` sütununda. Tahmin edilen döneme "
+            "göre en sık geçen 5 özellik:", "", md(top), ""]
 
 
 def _edition_section(ed: dict, md) -> list[str]:
@@ -432,11 +474,22 @@ def main(argv: list[str] | None = None) -> int:
         warnings.simplefilter("ignore", ConvergenceWarning)
         edition = run_edition_check(ds)
         pairs = [r for r in (run_edition_pair(ds, args.tohum, a, b) for a, b in EDITION_PAIRS) if r]
-    out = write_reports(ds, pred, summary, coef, args, edition, pairs)
+    from .figures import make_figures
+    from .sensitivity import run_sensitivity
+
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", ConvergenceWarning)
+        warnings.filterwarnings("ignore", message=".*least populated class.*")
+        sens = run_sensitivity(ds, pred, args)
+    figures = make_figures(ds, pred, coef, REPORTS / "sekiller")
+    out = write_reports(ds, pred, summary, coef, args, edition, pairs, sens, figures)
     print(summary.drop(columns=["açıklama"]).to_string(index=False, float_format=lambda v: f"{v:.3f}"))
     print("edisyon tahmini:")
     print(edition["ozet"].to_string(index=False, float_format=lambda v: f"{v:.3f}")
           if not edition["ozet"].empty else "  sınanabilir edisyon grubu yok")
+    print("duyarlılık:")
+    print(sens[["analiz", "makro_f1", "f1_alt_%95", "f1_ust_%95", "sans", "yazar_oylama_dogru"]]
+          .to_string(index=False, float_format=lambda v: f"{v:.3f}"))
     print(f"rapor -> {out.relative_to(REPO_ROOT)}")
     return 0
 

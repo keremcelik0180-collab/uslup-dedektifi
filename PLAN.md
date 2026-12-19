@@ -19,7 +19,7 @@ yazar üzerinde) yalnız üslup özellikleriyle ne ölçüde ayırt edilebilir; 
 | 0 — Ortam | ✅ Python 3.12, Node, git, GitHub (açık depo), Tesseract (Türkçe) |
 | 1 — Derlem altyapısı | ✅ Vikikaynak, PDF, taranmış PDF (OCR), Word çevrimyazısı kaynakları; kamu malı kuralı, sadeleştirme filtresi, yinelenen pasaj ayıklama, eser bazlı düzeltme listesi. Yayınevi metinleri `data/yerel/` (git dışı) |
 | 2 — Özellikler | ✅ 55 özellik, yazılı spesifikasyon (`shared/spec/`), TDK kökenli köken sözlüğü (sürüm 6, 777 girdi), Python + TypeScript eşdeğer (fixture'lar + anlık görüntü testi) |
-| 3 — Değerlendirme | 🟡 Çalışıyor (17 Ara: 29 sn, tek komut): ana sonuç, şans düzeyi, noktalama/izafet/baskıya-duyarlı ablation'lar, edisyon tahmini, iki baskı karşılaştırması (Eylül Can↔TDK, Araba Sevdası Can↔Özgür). Eksik: duyarlılık analizleri, eski/yeni iki sınıf, grafikler, tahmin açıklaması |
+| 3 — Değerlendirme | 🟡 Çalışıyor (17 Ara: 29 sn, tek komut): ana sonuç, şans düzeyi, noktalama/izafet/baskıya-duyarlı ablation'lar, edisyon tahmini, iki baskı karşılaştırması (Eylül Can↔TDK, Araba Sevdası Can↔Özgür). 19 Ara: eski/yeni iki sınıf, duyarlılık, tahmin gerekçeleri ve 4 şekil eklendi (`reports/sekiller/`) → Faz B tamam |
 | 4 — Dışa aktarma | 🟡 Özellik çıkarımının TS'si hazır; model JSON'u ve TS tahmini yok |
 | 5 — Web | ⬜ Yalnız iskelet |
 | — Başvuru raporu | 🟡 Taslak `reports/basvuru/rapor_taslak.md`: özet, yöntem, Tablo 1–2 hazır; öğrenci bölümleri ve bulgular yok |
@@ -46,6 +46,11 @@ Bekleyen: Çalıkuşu (OCR hazır; **1 Ocak 2027**'de kamu malı), Ömer Seyfett
 karar ağacı 0,775 [0,717–0,834], 11/11 · karakter n-gram 0,606. Yanlış yazarlar (LR): Ahmet Mithat (→ EC), Sezai (→ SF).
 Edisyon tahmini (YKY vs YZ çevrimyazısı) dönem artığında 0,631 (önceki 1,000; YZ artık iki dönemde) → hâlâ uyarı.
 Ana model LR (Faz B'de sabit); ağacın sıçraması sonuca bakılarak model değiştirme gerekçesi değildir.
+**İkinci soru ve duyarlılık (19 Ara, ana LR):** eski/yeni iki sınıf 0,729 [0,624–0,826], şans 0,483, 9/11 ·
+tavan 30: 0,620 [0,505–0,724], 10/11 · tavan yok: 0,559 [0,478–0,622], 9/11 · YZ çevrimyazısız: Servet-i Fünun'da
+yalnız Mehmet Rauf kalıyor → dönem düşüyor, Tanzimat ↔ Erken Cumhuriyet iki sınıf 0,782 [0,653–0,914], 6/6. Bu son
+sonuç ana sonuçla karşılaştırılamaz (sınıf sayısı farklı); YZ çevrimyazısının Servet-i Fünun sonucuna etkisi bu
+derlemle ayrıca ölçülemiyor → sınırlılık.
 
 Önceki sonuç (11 Ara, 3 dönem, 9 yazar; özellik sürümü 2): LR makro-F1 **0,626** [%95 GA 0,502–0,733], yazar oylaması 7/9; şans
 0,332. Noktalamasız 0,622 · izafetsiz 0,591 · baskıya duyarlı özellikler çıkarılınca 0,483 [0,357–0,610] · karar ağacı
@@ -79,7 +84,7 @@ gider. Aşağıdaki fazların ayrıntısı ve "Bitti" ölçütleri geçerli; bu 
 | Gün | Claude (kod, analiz) | Kullanıcı (rapor, danışman) | Gün sonu ölçütü |
 |---|---|---|---|
 | 19–20 Ara | ✅ (19 Ara) Faz A kapanışı: son `corpus build` + `evaluate`, `git tag derlem-v1` | Elinde metin varsa 20 Ara akşamına kadar gönder; yoksa dondur | Etiketli dondurma commit'i |
-| 20–21 Ara | Faz B: eski/yeni iki sınıf · duyarlılık (YZ çevrimyazısız, tavan 30 / sınırsız) · tahmin açıklaması · 4 grafik (`reports/sekiller/`) | Danışman görüşmesi (S2): "Claude seçti" etiketleri (Tevfik Fikret dahil), "Es'ad Necîb" imzası, YZ çevrimyazısı yöntemi | `evaluate` tüm tablo ve grafikleri üretir |
+| 20–21 Ara | ✅ (19 Ara) Faz B: eski/yeni iki sınıf · duyarlılık (YZ çevrimyazısız, tavan 30 / sınırsız) · tahmin açıklaması · 4 grafik (`reports/sekiller/`) | Danışman görüşmesi (S2): "Claude seçti" etiketleri (Tevfik Fikret dahil), "Es'ad Necîb" imzası, YZ çevrimyazısı yöntemi | `evaluate` tüm tablo ve grafikleri üretir |
 | 22–23 Ara | Faz C: `models/donem_lr_v1.json` + TS tahmini, 200 pasajda Python = TS (1e-9) | Rapor: amaç, giriş, iş-zaman çizelgesi, kaynakça ilk sürüm | `pytest` + `vitest` yeşil |
 | 24–25 Ara | Faz D-1: **Laboratuvar** (metin yapıştır → özellikler, tahmin, 3 gerekçe) | Giriş bölümünü bitir | Laboratuvar tarayıcıda çalışıyor |
 | 26–27 Ara | Faz D-2: **Dedektif** (görülmemiş pasaj → öğrenci tahmini → model + ipucu) | Uygulamayı dene, geri bildirim | İki mod uçtan uca çalışıyor |
@@ -249,3 +254,4 @@ raporda açıkça yazılır. Koşullar:
 | 11 Ara | Yeni Servet-i Fünun çevrimyazıları §4 örneklemi (tohum 20261211, ön sonuç, < 500 kelime): Fikret ~%0,6, Sezai ~%4, Faik Âli ~%4, Ahmet Hikmet ~%8,6 (yeniden çevrilecek), Cenap/Suat örneklem küçük. Bulunan 13 hata `duzeltmeler.csv`'de; ham kopyalar `data/yerel/raw/elle/`. Opus'un sistematik طالغ → "tâli'" (doğrusu dalga/dalgın) hatası. Öncelik: KITAP_LISTESI §6 |
 | 17 Ara | Opus çevrimyazıları (Fikret 3 hikâye, Sezai 2 metin, Salon 2.–3. tefrika) §4 kontrolünden geçti: Fikret 564 kelimede 5 hata %0,89, Sezai 628/5 %0,80, Salon 662/3 %0,45 (tohum 20261217); 13 düzeltme `duzeltmeler.csv`'de. 11 metin dosyası derleme girdi → 22 dosya, 2.755 pasaj, 11 yazar. Kod: `elle` kaynakları dergi sayfa işaretli düz metin (`plain_to_text`); `elle` + "YZ çevrimyazısı" edisyonu YZ grubuna. Köken sözlüğü yeniden kuruldu (1.042 girdi); TDK gövde tahmini turu 3 sa 19 dk sonra kullanıcı kararıyla yarıda kesildi, eksik kalan gövdeler "TDK'da yok" sayıldı. Sonuç LR 0,606 [0,516–0,678], 9/11; ağaç 0,553 → 0,775 (ana model değişmez). Fikret'in 2 hikâyesindeki "Es'ad Necîb" imzası danışmanla doğrulanacak |
 | 19 Ara | Hızlandırılmış yol haritası (§3 başı): iki paralel hat, gün gün iş ve ölçüt, kesme sırası. Millî Edebiyat ana modelden çıkarıldı (S3); kalan Servet-i Fünun çevrimyazıları Faz F'ye. 4 Ocak yükleme öğleden önce |
+| 19 Ara | Derlem donduruldu (`derlem-v1`). Faz B tamamlandı (analizler 9 Ara'da sabitlenmişti, sonuçlara bakılmadan): `sensitivity.py` (eski/yeni, YZ'siz, tavan 30/sınırsız; yalnız ana LR), `top_contributions` (her LR tahmini için en etkili 3 özellik, `gerekce` sütunu), `figures.py` (4 PNG). Ana sonuçlar değişmedi. YZ'siz analizde Servet-i Fünun tek yazara iniyor (bkz. §1) |

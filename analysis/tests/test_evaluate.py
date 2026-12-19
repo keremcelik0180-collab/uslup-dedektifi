@@ -120,3 +120,22 @@ def test_bootstrap_f1_sayimlari_sklearn_ile_ayni():
         n = int(rng.integers(1, 30))
         pred = pd.DataFrame({"gercek": rng.choice(labels, n), "tahmin": rng.choice(labels[:2], n)})
         assert abs(_macro_f1_from_counts(_class_counts(pred, labels)) - macro_f1(pred, labels)) < 1e-12
+
+
+def test_top_contributions_belirleyici_ozelligi_bulur():
+    import numpy as np
+    import pandas as pd
+
+    from uslup.evaluate import feature_model, top_contributions
+
+    rng = np.random.default_rng(1)
+    n = 90
+    y = np.repeat(["A", "B", "C"], n // 3)
+    x = pd.DataFrame(rng.normal(size=(n, 4)), columns=["g1", "g2", "g3", "isaret"])
+    x["isaret"] += np.select([y == "A", y == "B"], [-4.0, 0.0], 4.0)
+    model = feature_model(0).fit(x, y, groups=np.arange(n) % 6)
+    pred = model.predict(x)
+    why = top_contributions(model, x, pred)
+    assert all(len(w.split(";")) == 3 for w in why)
+    ends = [w.split(";")[0] for w, p in zip(why, pred, strict=True) if p != "B"]
+    assert sum(e == "isaret" for e in ends) / len(ends) > 0.9

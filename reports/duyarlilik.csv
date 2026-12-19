@@ -1,0 +1,6 @@
+analiz,açıklama,sınıf,yazar,pasaj,makro_f1,f1_alt_%95,f1_ust_%95,sans,yazar_oylama_dogru,dışlanan
+ana,Ana değerlendirme (karşılaştırma için; yazar başına 60 pasaj),3,11,565,0.6057,0.5157,0.6784,0.3329,9/11,—
+eski_yeni,"İki sınıf: Tanzimat + Servet-i Fünun = Eski, Erken Cumhuriyet = Yeni",2,11,565,0.7293,0.6244,0.8260,0.4830,9/11,—
+yz_cevrimyazisiz,YZ çevrimyazısı eserler çıkarılmış,2,6,313,0.7824,0.6534,0.9141,0.4972,6/6,Servet-i Fünun: yalnız 1 yazar (en az 2 gerekli)
+tavan_30,Yazar başına en çok 30 pasaj,3,11,310,0.6199,0.5048,0.7245,0.3324,10/11,—
+tavan_yok,Yazar başına pasaj sınırı yok,3,11,2755,0.5590,0.4776,0.6222,0.3207,9/11,—
