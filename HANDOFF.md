@@ -1,133 +1,141 @@
 # HANDOFF — oturum devri
 
-> Son güncelleme: **9 Aralık 2026** (bu dosyayla birlikte commit edildi ve `origin`'e push edildi; çalışma ağacı temiz).
-> Kalıcı kurallar **CLAUDE.md**'de, rota/kararlar/sonuçlar **PLAN.md**'de (§1 durum, §4 YZ protokolü, §7 karar günlüğü).
-> Bu dosya yalnız "nerede kaldık". Kullanıcıyla **Türkçe** konuş; kullanıcı lise öğrencisi, danışman öğretmeni var.
-> Başvuru **4 Ocak 2027** · derlem dondurma **20 Aralık 2026**.
+> Son güncelleme: **19 Aralık 2026 akşamı**. Bu dosyayla birlikte commit edilip `origin`'e push edildi; çalışma ağacı temiz.
+> Kalıcı kurallar **CLAUDE.md**'de; rota, kararlar ve sonuçlar **PLAN.md**'de (§3 başında **gün gün yol haritası**,
+> §4 YZ protokolü, §7 karar günlüğü). Bu dosya yalnız "nerede kaldık ve sıradaki iş".
+> Kullanıcıyla **Türkçe** konuş; kullanıcı lise öğrencisi, danışman öğretmeni var. Hızlı ilerlemek istiyor.
+> Başvuru **4 Ocak 2027**, sistem **17.30**'da kapanır. Derlem **19 Ara'da donduruldu** (`git tag derlem-v1`).
 
 ## 1. Proje özeti
 
 Telif süresi dolmuş Türkçe edebî düzyazıdan bir pasajın **edebî dönemini** (Tanzimat / Servet-i Fünun / Erken
-Cumhuriyet) açıklanabilir dil özellikleriyle tahmin eden model + bunu öğreten çevrimdışı web uygulaması
-(TÜBİTAK 2204-A). GitHub: `keremcelik0180-collab/uslup-dedektifi` (açık depo; `data/yerel/` git dışı).
+Cumhuriyet) açıklanabilir dil özellikleriyle tahmin eden model + bunu öğreten **çevrimdışı** web uygulaması
+(TÜBİTAK 2204-A, Türk Dili ve Edebiyatı). GitHub: `keremcelik0180-collab/uslup-dedektifi` (açık depo; `data/yerel/` git dışı).
 
 | Katman | Teknoloji |
 |---|---|
-| Analiz | Python 3.12, paket `uslup` (`analysis/`, venv `analysis/.venv`), pandas, scikit-learn, pymupdf, pytest |
-| Web | Vite + Svelte 5 + TypeScript, vitest (`web/`) — henüz iskelet |
+| Analiz | Python 3.12, paket `uslup` (`analysis/`, venv `analysis/.venv`), pandas, scikit-learn, matplotlib, pymupdf, pytest |
+| Web | Vite 8 + Svelte 5 + TypeScript 6, vitest (`web/`) |
 | OCR | Tesseract 5.4 (`C:\Program Files\Tesseract-OCR\tesseract.exe`), tessdata `C:\Users\kerem\tessdata` |
 | Ortam | Windows 11; PowerShell 5.1 + Git Bash. Konsol cp1254 → Python her zaman `-I -X utf8` |
 
-## 2. Durum (9 Ara akşamı)
+## 2. Durum (19 Ara)
 
-| Faz (PLAN.md §3) | Durum |
+| Faz (PLAN §3) | Durum |
 |---|---|
-| A — Derlem | 🟡 12 eser, 2.835 pasaj; 20 Ara'ya kadar kullanıcı kitap gönderebilir |
-| B — Değerlendirme | 🟡 ana sonuç + ablation'lar + edisyon testleri bitti; duyarlılık, eski/yeni, grafikler, açıklama kaldı |
-| C — Model JSON + TS tahmini | ⬜ (`models/` boş) |
-| D — Web | ⬜ (`web/src/App.svelte` iskelet; `web/src/lib/text.ts`, `features.ts` Python'la eşdeğer ve testli) |
-| E — Başvuru raporu | ⬜ |
+| A — Derlem | ✅ Donduruldu: 22 metin dosyası, 14 eser, **2.755 pasaj, 11 yazar** (`reports/derlem_ozeti.csv`) |
+| B — Değerlendirme | ✅ Ana sonuç, ablation'lar, edisyon testleri, eski/yeni, duyarlılık, tahmin gerekçeleri, 4 şekil |
+| C — Model JSON + TS tahmini | ✅ `models/donem_lr_v1.json`, `web/src/lib/model.ts`; 200 pasajda Python = TS |
+| D — Web | ⬜ **Sıradaki iş.** `web/src/App.svelte` hâlâ iskelet; `text.ts`, `features.ts`, `model.ts` hazır ve testli |
+| E — Başvuru raporu | 🟡 `reports/basvuru/rapor_taslak.md`: özet, yöntem, Tablo 1–2 hazır; bulgular ve öğrenci bölümleri yok |
 
-**Derlem** (`reports/derlem_ozeti.csv`): Tanzimat 3 yazar (Ahmet Mithat 13 pasaj · Recaizade · Nabizade Nazım),
-Servet-i Fünun 3 (Halit Ziya — Mai ve Siyah 1–3 YZ çevrimyazısı · Mehmet Rauf — Eylül TDK · Safvet Ziya — Salon
-Köşelerinde 1. tefrika, YZ, 20 pasaj), Millî Edebiyat 0 (11 Ara: Ahmet Hikmet kullanıcı kararıyla Servet-i Fünun; Çağlayanlar dışlandı, SF hikâyeleri Opus'ta), Erken Cumhuriyet 3 (hepsi
-YKY). Çalıkuşu hazır ama 1 Ocak 2027'ye kadar telifli. Köken sözlüğü **sürüm 6** (777 girdi).
+Yol haritasında Faz C'nin tarihi 22–23 Ara idi; **3 gün öndeyiz**. Laboratuvar 24–25, Dedektif 26–27 Ara planlı.
 
-**Son sonuç** (`reports/degerlendirme.md`, yazar dışarıda, yazar başına ≤ 60 pasaj, tohum 2027):
+**Derlem:**
 
-| model | makro-F1 | %95 GA | oylama |
-|---|---|---|---|
-| `lr` (ana, önceden belirlendi) | **0,626** | 0,502–0,733 | 7/9 |
-| `lr_noktalamasiz` | 0,622 | 0,474–0,740 | 7/9 |
-| `lr_izafetsiz` | 0,591 | 0,473–0,692 | 7/9 |
-| `lr_baskiya_duyarsiz` (sonradan eklendi) | 0,483 | 0,357–0,610 | 7/9 |
-| `agac` · `karakter` | 0,553 · 0,563 | | 6/9 · 6/9 |
-| `sans` (beklenen) · `cogunluk` | 0,332 · 0,000 (yapısal, yanıltıcı) | | |
+| Dönem | Yazarlar (değerlendirmede pasaj) |
+|---|---|
+| Tanzimat | Ahmet Mithat 13 · Recaizade 60 · Nabizade Nazım 60 · Samipaşazade Sezai 45 (YZ) |
+| Servet-i Fünun | Halit Ziya 60 (YZ) · Mehmet Rauf 60 (TDK) · Safvet Ziya 60 (YZ) · Tevfik Fikret 27 (YZ) |
+| Erken Cumhuriyet | Esendal 60 · Sabahattin Ali 60 · Sait Faik 60 (hepsi YKY) |
 
-Yanlış yazarlar: Mehmet Rauf (%37) ve Recaizade (%30), ikisi de → Erken Cumhuriyet.
+YZ = Osmanlıca taramadan Claude Opus/Sonnet çevrimyazısı (PLAN §4). Millî Edebiyat ana modelden çıkarıldı (S3).
+Çalıkuşu hazır ama **1 Ocak 2027**'ye kadar telifli → o gün dış test (rapora ek).
 
-## 3. Açık uyarılar (raporda sınırlılık olacak)
+**Sonuçlar** (`reports/degerlendirme.md`; yazar dışarıda, yazar başına ≤ 60 pasaj, tohum 2027, 565 pasaj):
 
-1. **Edisyon karışması:** edisyon tahmini artık sınanabilir (YKY 3 yazar, YZ çevrimyazısı 2 yazar): ham 0,817,
-   **dönem artığı 1,000**. Edisyon dönemle tam çakışık olduğundan test yazar ile edisyonu ayıramıyor (YKY = tüm EC;
-   dönem artığı fiilen "Halit+Safvet Rauf'tan aynı yönde mi ayrılıyor"). Somut fark: **Eylül TDK'da ayrı 'idi' yok
-   denecek kadar az** (68.728 kelimede 17; bitişik ~2.500), YZ çevrimyazılarında ve Araba Sevdası Özgür'de ~1:1.
-   Rauf'un yanlışlığı `lr_baskiya_duyarsiz`'da da sürüyor (%32) → tek neden bu değil.
-2. **YZ çevrimyazısı hata oranları** (PLAN §4): Mai ve Siyah 1 %0,55; Mai ve Siyah 2 (Sonnet 5.5) %1,7; Mai ve Siyah 3
-   (Opus 5.5) %1,7; Salon Köşelerinde (Opus 5.5) %1,49. Son üçü **kullanıcı kararıyla** %1 kuralına rağmen derlemde.
-3. **Can baskıları dili güncelliyor** (idi/ile/ise birleştirme, kelime değiştirme): Eylül ~%6,5, Araba Sevdası ~%8,7
-   kelime farkı. Derlemde Can kalmadı; bulgu raporlanır (`reports/edisyon_cift_*.csv`).
-4. Tanzimat sonucu baskının ayrı yazılmış idi/ile/ise'yi korumasına duyarlı (Can ↔ Özgür etki: ise 1,5 · ile 0,73 · idi 0,56).
-5. Az veri: Ahmet Mithat 13, Safvet Ziya 20 pasaj; Millî Edebiyat tek yazar.
+| Analiz | makro-F1 [%95 GA] | yazar oylaması |
+|---|---|---|
+| `lr` (ana model, önceden sabit) | **0,606** [0,516–0,678], şans 0,333 | 9/11 |
+| `lr_noktalamasiz` · `lr_izafetsiz` · `lr_baskiya_duyarsiz` (sonradan) | 0,505 · 0,581 · 0,442 | 7 · 9 · 6 /11 |
+| `agac` · `karakter` | 0,775 · 0,606 | 11 · 8 /11 |
+| Eski/yeni iki sınıf | 0,729 [0,624–0,826], şans 0,483 | 9/11 |
+| Tavan 30 · tavan yok | 0,620 · 0,559 | 10 · 9 /11 |
+| YZ çevrimyazısız | 0,782 — **karşılaştırılamaz**: Servet-i Fünun'da yalnız Rauf kalıyor, iki sınıf | 6/6 |
+
+LR'de yanlış yazarlar: Ahmet Mithat (→ EC) ve Sezai (→ SF; geçiş yazarı). Karar ağacının 0,55 → 0,78 sıçraması
+sonuca bakıp model değiştirme gerekçesi **değil** (kullanıcıya bu yüzden ana model LR diye söylendi).
+
+## 3. Açık uyarılar (raporda sınırlılık)
+
+1. **Edisyon karışması:** edisyon tahmini (YKY ↔ YZ çevrimyazısı) dönem artığında **0,631** (önceki 1,000). YZ artık iki
+   dönemde (Sezai Tanzimat) ama EC'nin tamamı YKY → uyarı sürüyor.
+2. **YZ çevrimyazısı hata oranları** (PLAN §4): Mai ve Siyah 1 %0,55 · 2 ve 3 %1,7 · Salon 1. tefrika %1,49 (bu üçü
+   **kullanıcı kararıyla** %1 kuralına rağmen derlemde) · Fikret %0,89 · Sezai %0,80 · Salon 2.–3. %0,45.
+   Karşılaştırmaları da YZ yaptı; Osmanlıca bilen bir kişinin birkaç sayfaya bakması raporda isteniyor (kullanıcıda).
+3. YZ'siz duyarlılık Servet-i Fünun için yapılamıyor (yukarıda).
+4. Can baskıları dili güncelliyor (Eylül ~%6,5, Araba Sevdası ~%8,7) → derlemde Can yok; bulgu raporlanır.
+5. Danışmana sorulacaklar (S2): "Claude seçti" dönem etiketleri (`data/authors.csv` `not` sütunu; Fikret, Sezai,
+   Safvet Ziya, Nabizade, Esendal…), Tarlada / Meftur-ı Gayret'teki **"Es'ad Necîb"** imzasının Fikret'e ait olduğu,
+   YZ çevrimyazısı yöntemi.
+6. Tasarım notu (değiştirilmedi): pasajda paragraflar tek `\n` ile birleşiyor, cümle bölme `\n\n`'e bakıyor → noktasız
+   biten diyalog satırı sonraki paragrafla tek cümle sayılabilir. Değiştirmek sonuçları ve TS'yi değiştirir; dondurmadan
+   sonra yapılmamalı, sınırlılık olarak yazılabilir.
 
 ## 4. Dosya yerleri
 
 | Yer | İçerik |
 |---|---|
-| `PLAN.md` | Plan sürüm 2: §1 güncel durum, §3 fazlar ve "Bitti" ölçütleri, §4 YZ protokolü, §5 riskler, §6 açık sorular, §7 karar günlüğü |
-| `CLAUDE.md` | Kalıcı kurallar (telif, sızıntı, etiket uydurmama, Python↔TS eşdeğerliği) |
-| `KITAP_LISTESI.md` | Dönem bazlı kaynak durumu, kullanıcıdan istenen kitaplar |
-| `data/works.csv` · `data/authors.csv` | Eser künyesi (`kaynak`, `kaynak_kimlik`, `edisyon`, `paylaşım`, `not`, `dışla`) · yazar, ölüm + kaynağı, dönem, "Claude seçti" notları |
-| `data/duzeltmeler.csv` | Ham dosyaya dokunmadan eser bazlı regex/OCR düzeltmeleri |
-| `data/koken_adaylar.csv`, `koken_govdeler.csv` | Köken sözlüğü adayları (hangi eserden; katman sözlüğü için) |
-| `data/yerel/raw/{pdf,docx,tdk}/` | Ham yerel kaynaklar (git dışı); `tdk/` TDK sorgu önbelleği |
-| `data/yerel/processed/<eser>.txt` · `data/yerel/ozellikler.csv` · `corpus_tam.csv` | Hazırlanmış metinler · 2.835 × 55 özellik · tüm pasajlar |
-| `data/yerel/ocr/` | OCR sayfa önbelleği |
-| `shared/` | `spec/` (metin kuralları, özellik tanımları), `features.json`, `lexicons/` (işlev 38, köken), `fixtures/` |
-| `analysis/src/uslup/` | `sources` (hazırlama), `pdftext`, `docxtext`, `ocr`, `fixes`, `corpus`, `copyright`, `metadata`, `text`, `features`, `lexicon`, `evaluate`, `edition` (edisyon tahmini), `edition_pair` (iki baskı hizalama) |
-| `analysis/tests/` | pytest (161); `test_evaluate.py` sızıntı denetimleri **silinmez** |
-| `reports/` | `degerlendirme.md` (tüm sonuçlar, otomatik), `degerlendirme_*.csv`, `edisyon_*.csv`, `derlem_ozeti.csv`, `derlem_dislananlar.csv`, `lr_katsayilar.csv` |
-| `C:\Users\kerem\Downloads\` | Kullanıcının taramaları: `Mai ve Siyah.pdf` (PDF s. n = kitap s. 2n−2/2n−1), `salon koselerinde.pdf` (46 sayfa; pdf s.1 = dergi s. 335 sol + 334 sağ, s.2 = 336) |
+| `PLAN.md` | §1 durum ve sonuçlar, §3 yol haritası + fazlar, §4 YZ protokolü, §5 riskler, §6 açık sorular, §7 günlük |
+| `KITAP_LISTESI.md` | Kaynak durumu; Opus'a çevrilecekler (Ahmet Hikmet, Faik Âli, Ali Ekrem… → Faz F, dondurma geçti) |
+| `reports/basvuru/rapor_taslak.md` | Başvuru raporu taslağı: `[ÖĞRENCİ]` bölümleri kullanıcının, `[DONDURMA]` sayılar Claude'un |
+| `reports/degerlendirme.md` | Bütün sayıların tek kaynağı (otomatik); `degerlendirme_*.csv`, `duyarlilik.csv`, `edisyon_*.csv` |
+| `reports/sekiller/` | `sekil1_karisiklik`, `sekil2_yazar_dogrulugu`, `sekil3_katsayilar`, `sekil4_dagilim` (.png) |
+| `data/works.csv` · `authors.csv` · `duzeltmeler.csv` | Künye · yazar/dönem · ham dosyaya dokunmadan düzeltmeler |
+| `data/yerel/` (git dışı) | `raw/` ham kaynaklar (`elle/` YZ çevrimyazıları, `tdk/` sözlük önbelleği), `processed/`, `corpus_tam.csv`, `ozellikler.csv`, `opus_paketi/` |
+| `shared/` | `spec/`, `features.json` (özellik adları, açıklamalar, edebî karşılık), `lexicons/` (işlev, köken **sürüm 7**, 1.042 girdi), `fixtures/` |
+| `analysis/src/uslup/` | `sources`, `pdftext`, `docxtext` (`plain_to_text`: `elle` dergi metinleri), `ocr`, `fixes`, `corpus`, `segment`, `copyright`, `metadata`, `text`, `features`, `lexicon`, `evaluate`, `edition`, `edition_pair`, **`sensitivity`**, **`figures`**, **`export`** |
+| `models/donem_lr_v1.json` | Son LR (C=0,01; 565 pasaj; tam köken sözlüğü): ortalama, ölçek, katsayılar, sabit, sınıflar |
+| `web/src/lib/` | `text.ts`, `features.ts` (Python'la eşdeğer), `model.ts` (`predict(features)` → `{period, probabilities, reasons}`) |
 
-## 5. Komutlar (`analysis/` içinde, PowerShell)
+## 5. Komutlar (`analysis/` içinde, PowerShell; `$py = ".\.venv\Scripts\python -I -X utf8"`)
 
 ```powershell
-.\.venv\Scripts\python -I -X utf8 -m pytest -q
-.\.venv\Scripts\python -I -X utf8 -m uslup.sources prepare --eser ID
+.\.venv\Scripts\python -I -X utf8 -m pytest -q          # 166 test
 .\.venv\Scripts\python -I -X utf8 -m uslup.corpus build
-.\.venv\Scripts\python -I -X utf8 -m uslup.lexicon adaylar ; ... getir (ağ, uzun → arka planda) ; ... kur
-.\.venv\Scripts\python -I -X utf8 -m uslup.features anlik ; ... features derlem
-.\.venv\Scripts\python -I -X utf8 -m uslup.evaluate      # ~1–2 dk → reports/degerlendirme.md
+.\.venv\Scripts\python -I -X utf8 -m uslup.features derlem   # özellik/sözlük değişince önce: features anlik
+.\.venv\Scripts\python -I -X utf8 -m uslup.evaluate     # ~40 sn → reports/degerlendirme.md + sekiller/
+.\.venv\Scripts\python -I -X utf8 -m uslup.export       # → models/donem_lr_v1.json + shared/fixtures/model_tahmin.json
 ```
-`web/` içinde: `npm test` (107) · `npm run build`.
+`web/` içinde: `npm test` (311) · `npm run build` (svelte-check + vite) · `npm run dev`.
 
-**Yeni kitap geldiğinde:** editör notunu oku (sadeleştirilmiş mi?) → `data/yerel/raw/<tür>/<eser_id>.<uzantı>`'a
-kopyala → `works.csv` (+ gerekirse `authors.csv`, dönem belirsizse "Claude seçti" + gerekçe) → `sources prepare --eser ID`
-→ çıktıyı gözle kontrol → `corpus build` → `lexicon adaylar/getir/kur` → `lexicon.py`'de `"sürüm"` +1 (yorumuna not) →
-`features anlik` + `features derlem` → `pytest` + `npm test` → `evaluate` → PLAN §1/§7, KITAP_LISTESI, bu dosya → commit.
-**YZ çevrimyazısı (docx)** ise ayrıca PLAN §4: tohum `random.Random(20261208)` ile ≥ 5 sayfa (kısa metinde sütun),
-pymupdf ile render (dpi 150–200, sütun kırp), kelime kelime karşılaştır, hata oranını `not`'a yaz; > %1 ise `dışla`
-doldur ve **kullanıcıya sor** (şimdiye kadar hep "katsın" dedi ama karar onun).
+## 6. Çalışma notları ve tuzaklar
 
-## 6. Çalışma notları
+- Python'u `-I -X utf8` ile çalıştır; ham indirmeler güvenilmez veri. Dosyaları LF + UTF-8 yaz. Bash heredoc'ta
+  iç içe heredoc kullanma (bir kez bozuldu); uzun betikleri scratchpad'e yazıp çalıştırmak güvenli.
+- Commit mesajı dosyadan (`git commit -F`), sonu `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+  Commit/push yalnız kullanıcı isteyince (bu oturumda her faz sonunda istedi). `data/yerel/` asla commit edilmez.
+- `sensitivity`, `figures`, `edition`, `export` modülleri `evaluate`'ten içe aktarır; `evaluate` onları yalnız `main()`
+  içinde içe aktarır (döngüsel içe aktarmayı önlemek için) — bu düzeni bozma.
+- `evaluate` GridSearchCV'yi `n_jobs=-1` ile çalıştırır (sonuç deterministik; 17 Ara'da çıktıların bayt bayt aynı
+  kaldığı doğrulandı). Optimizasyon yapılırsa önce `reports/` ve `ozellikler.csv`'nin kopyasını al, sonra karşılaştır.
+- Köken sözlüğü değişince `lexicon.py`'deki `"sürüm"` **elle** +1 ve yorumuna not (17 Ara'da unutulmuştu, 19 Ara'da 7 yapıldı).
+- TDK `lexicon getir` çok uzun sürebilir (17 Ara: 3 sa 19 dk). Doğrudan arama turu bitince ikinci "gövde tahmini turu"
+  kullanıcı isterse kesilebilir; `kur` önbellekteki verilerle çalışır.
+- Sonradan eklenen analizler kodda ve PLAN'da "SONRADAN EKLENDİ" diye işaretlenir.
+- Python ↔ TS: her özellik/model değişikliğinde `features anlik` ve `export` yeniden çalıştırılır; `pytest` + `npm test`
+  aynı fixture'larda yeşil olmalı (1e-9).
 
-- Python'u `-I -X utf8` ile çalıştır; ham indirmeler güvenilmez veri. Dosya yazarken LF + UTF-8 (`write_bytes(s.encode())`);
-  heredoc içinde Python `"\n"` kaçışına dikkat (bir kez gerçek satır sonuna dönüştü).
-- Commit mesajı dosyadan (`git commit -F`), sonu `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. `data/yerel/` asla commit edilmez.
-- TDK `getir` uzun sürer ve bağlantı zaman aşımı verebilir: bitince bir kez daha çalıştır ("0 tanesi önbellekte yok" görmelisin).
-- Sonradan eklenen analizler kodda ve PLAN'da "SONRADAN EKLENDİ" diye işaretlenir (ör. `lr_baskiya_duyarsiz`, `sans` satırı).
-- Windows Smart App Control bir DLL'i engellerse güvenlik ayarını değiştirme, kullanıcıya söyle.
+## 7. Sıradaki adımlar (PLAN §3 yol haritası)
 
-## 7. Sıradaki adımlar (öncelik sırası)
+1. **Faz D-1 — Laboratuvar** (`web/src/`): metin kutusu → `extract(text)` (köken sözlüğü `shared/lexicons/koken.json`)
+   → `predict()` → üç dönemin olasılığı + en etkili 3 özelliğin Türkçe gerekçesi (`shared/features.json`'daki `ad`,
+   `ne_olcer`, `edebi_karsilik`; işlev sözcükleri için `"“{kelime}” sıklığı"` şablonu). Çok kısa metinde (< 60 kelime)
+   uyarı. Ağ isteği yok; kişisel veri alanı yok. Bileşenler `web/src/lib/` yanında küçük Svelte dosyaları olsun.
+2. **Faz D-2 — Dedektif:** pasaj → öğrenci dönem seçer → doğru cevap + model tahmini + 3 ipucu.
+   **Önce çözülmesi gereken soru (kullanıcıya sor):** hangi pasajlar? Kural: model o pasajı/yazarı eğitimde görmemiş
+   olmalı (CLAUDE.md). Yayınevi metinleri (`paylaşım=yerel`) web paketine **konamaz** (depo açık). Seçenekler:
+   (a) `data/processed/` altındaki açık lisanslı Vikikaynak metinleri (Aşk-ı Memnu, Ömer Seyfettin'in 3 hikâyesi) —
+   ama derlemden "sadeleştirilmiş baskı olabilir (bilinmiyor)" diye dışlandılar; Halit Ziya eğitimde olduğundan
+   "görülmemiş eser" ama "görülmüş yazar", Ömer Seyfettin Millî Edebiyat (sınıfı yok) — dürüstçe etiketle; (b) 1 Ocak'tan sonra Çalıkuşu
+   (Millî Edebiyat → modelde sınıfı yok); (c) kamu malı metinlerden yerel olmayan başka kaynaklar.
+   Tahmin, pasajın yazarını görmemiş katman modelinden olmalı (ana modelden değil) ya da açıkça belirtilmeli.
+3. 28 Ara: `npm run build` çıktısının ağ kapalıyken çalıştığını doğrula, ekran görüntüleri al.
+4. **Rapor:** Bulgular bölümü (Tablo 4: modeller, Tablo 5: ablation/duyarlılık, Tablo 6: iki baskı; Şekil 1–4) —
+   sayılar yalnız `degerlendirme.md`'den. Özetteki sayılar 17 Ara sonuçlarıyla güncel. Sınırlılıklara §3'teki maddeler.
+5. 1 Oca: Çalıkuşu dış testi (`corpus build --tarih 2027-01-01`), rapora ek. 2 Oca: PDF (2–20 sayfa, özet 150–250 kelime).
 
-1. **Kullanıcı kitap gönderirse önce onu işle** (Faz A, 20 Ara'ya kadar). 9 Ara: Servet-i Fünun veritabanından 262 sayfa indirildi
-   (`data/yerel/raw/servetifunun/birlesik/`, KITAP_LISTESI §5); kullanıcı Opus'a çevirtip gönderecek. Gelince §4 kontrolü + `works.csv`. Değerli adaylar: Salon Köşelerinde'nin
-   sonraki tefrikaları (Safvet Ziya'yı 20 pasajdan büyütür), 
-   Tanzimat'ı uzatacak metinler, Millî Edebiyat 2. yazar.
-2. ✅ **Eylül 'idi' sorusu** (9 Ara): Osmanlıca tefrika ~%4 ayrı, TDK ~%0,7 → Rauf zaten bitişik yazıyor, TDK kalanı
-   birleştirmiş (`reports/eylul_osmanlica_idi.md`). YZ çevrimyazılarındaki ~1:1 oran
-   taramayla doğrulandı (15/15 vaka aynı) → Halit/Safvet gerçekten ayrı yazıyor. Sonuçlar README.md'de.
-3. **Faz B kalanlar** (PLAN §3 Faz B; hepsi `evaluate` tek komutuyla üretilmeli):
-   a. Duyarlılık: YZ çevrimyazıları çıkarılınca (Halit Ziya + Safvet Ziya çıkınca Servet-i Fünun tek yazara iner →
-      değerlendirilemez; bunu raporda açıkça söyle, belki "yalnız Mai ve Siyah 1 (%0,55) kalsın" varyantı) · Ahmet
-      Hikmet Servet-i Fünun sayılınca · yazar başına tavan 30/60/sınırsız.
-   b. "eski (Tanzimat+SF) / yeni (EC)" iki sınıflı aynı değerlendirme.
-   c. Grafikler (`reports/`; önce `dataviz` becerisini oku): karışıklık matrisi, katsayılar, dönemlere göre 4–5 özellik
-      kutu grafiği, yazar başına doğruluk.
-   d. Tahmin başına en etkili 3 özellik + Türkçe cümle şablonu (`shared/features.json`'dan).
-4. 20 Ara: dondurma (`corpus build` + `features derlem` + `evaluate`, `git tag derlem-v1`).
-5. Faz C (model JSON + TS tahmini, 1e-9 eşdeğerlik) → Faz D (web: Dedektif + Laboratuvar, çevrimdışı) → Faz E (rapor).
+**Kullanıcının elindeki işler:** danışman görüşmesi (§3.5), raporun `[ÖĞRENCİ]` bölümleri (amaç, giriş, iş-zaman,
+kaynakça, sonuç-tartışma, öneriler), isteğe bağlı ≤ 3 dk video, 4 Ocak öğleden önce yükleme.
 
-**Yeni sohbet için öneri:** "HANDOFF.md'yi oku" diye başla. Kitap yoksa doğrudan "Faz B duyarlılık analizleriyle devam
-et" denebilir. 3a'daki YZ duyarlılık analizinin nasıl kurulacağı (Servet-i Fünun tek yazara iniyor) kullanıcıya kısaca
-sorulmalı ya da varyant önerilmeli.
+**Yeni oturum için:** "HANDOFF.md'yi oku, Faz D Laboratuvar ile devam et" demek yeterli.
